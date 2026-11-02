@@ -1,0 +1,21 @@
+{
+  "allocation_version": "sydney-ml-v2",
+  "student_id": "3170205",
+  "allocation_seed": 3170205,
+  "model_seed": 3170205,
+  "source_sha256": "39350cb09da227bd289581347f3f20466eb326b5dc88b547a263a8e69b126289",
+  "dataset_sha256": "79cfee05119e958ad99e4782eda5013dd8af887cdfc69fc7fe9964d766ae6f55",
+  "source_rows": 10499,
+  "unique_source_rows": 10499,
+  "exact_duplicates_removed": 0,
+  "allocated_rows": 3000,
+  "rating_group_counts": {
+    "1_below_2.5": 60,
+    "2_2.5_to_3.4": 1286,
+    "3_3.5_to_3.9": 547,
+    "4_4.0_to_4.4": 145,
+    "5_4.5_and_above": 15,
+    "__MISSING__": 947
+  },
+  "verification_code": "SYD-8C3AD4EF7DE030E53F14AD34"
+}
