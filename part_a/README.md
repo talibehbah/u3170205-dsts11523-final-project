@@ -70,14 +70,14 @@ jupyter nbconvert --to notebook --execute --inplace part_a/notebooks/part_a_rest
 The saved regression pipeline is `part_a/models/gradient_boosting_regression_pipeline.joblib`. Run standalone prediction from the repository root with:
 
 ```bash
-python part_a/src/predict.py --input part_a/outputs/examples/normal_input.csv --model part_a/models/gradient_boosting_regression_pipeline.joblib --output /tmp/part_a_predictions.csv
+python part_a/src/predict.py --input part_a/examples/normal_input.csv --model part_a/models/gradient_boosting_regression_pipeline.joblib --output /tmp/part_a_predictions.csv
 ```
 
 The same script also runs from `part_a/`:
 
 ```bash
 cd part_a
-python src/predict.py --input outputs/examples/normal_input.csv --model models/gradient_boosting_regression_pipeline.joblib --output /tmp/part_a_predictions.csv
+python src/predict.py --input examples/normal_input.csv --model models/gradient_boosting_regression_pipeline.joblib --output /tmp/part_a_predictions.csv
 ```
 
 The requirements file records the tested Python package versions. The local workflow uses the notebook for analysis and the prediction script for model loading and prediction; it does not retrain the model during prediction.
