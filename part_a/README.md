@@ -14,6 +14,8 @@ cd part_a
 
 Run all commands below from `part_a/`.
 
+The Part A `.env` file sets `COMPOSE_IGNORE_ORPHANS=1` so Compose does not show an orphan-container warning when the stopped pipeline container remains for inspection. It contains no secrets, credentials or API codes.
+
 ### 1. Build the image
 
 ```bash
@@ -33,7 +35,7 @@ The reset script creates `docker_run/` with five subfolders: `allocation`, `outp
 ### 3. Run the full pipeline
 
 ```bash
-docker compose run --rm pipeline
+docker compose run pipeline
 ```
 
 The pipeline allocates the data, cleans it, creates the train/test split, trains the models and saves the results. Both modelling tasks use the same split. The container can read the raw data but cannot change it.
@@ -59,7 +61,7 @@ Results are saved under `docker_run/`: cleaned data, figures, HTML plots and tab
 ### 4. Run prediction only
 
 ```bash
-docker compose run --rm predict
+docker compose run predict
 ```
 
 For prediction, I use the saved gradient-boosting regression pipeline in `models/`. This command reads `examples/normal_input.csv` and predicts with that model, without training again. It can run without running the pipeline command first.
@@ -73,7 +75,7 @@ The console shows the restaurant inputs, actual ratings, predictions and errors:
 
 Predictions are saved in `docker_run/predictions/normal_predictions.csv`. The actual ratings are read separately from `examples/normal_reference.csv` to calculate the errors. They are not passed to the model. The console rounds the values; the CSV saves the full predictions.
 
-`--rm` removes the container when it finishes. It keeps the image and the files saved in mounted folders.
+The containers remain after they finish, so the lecturer can inspect them in Docker Desktop or with Docker commands. Run the reset script to remove the Part A containers before another demonstration.
 
 ## Prediction checks
 
@@ -82,7 +84,7 @@ I checked prediction with a missing cost, an unseen subzone and a missing cost c
 ### Missing cost value
 
 ```bash
-docker compose run --rm predict /app/src/predict.py --input /input/examples/missing_cost_input.csv --model /input/model/gradient_boosting_regression_pipeline.joblib --output /output/missing_cost_predictions.csv
+docker compose run predict /app/src/predict.py --input /input/examples/missing_cost_input.csv --model /input/model/gradient_boosting_regression_pipeline.joblib --output /output/missing_cost_predictions.csv
 ```
 
 The prediction is approximately **3.132362**. The missing cost is filled using the value learned by the imputer during training.
@@ -90,7 +92,7 @@ The prediction is approximately **3.132362**. The missing cost is filled using t
 ### Unseen subzone
 
 ```bash
-docker compose run --rm predict /app/src/predict.py --input /input/examples/unseen_subzone_input.csv --model /input/model/gradient_boosting_regression_pipeline.joblib --output /output/unseen_subzone_predictions.csv
+docker compose run predict /app/src/predict.py --input /input/examples/unseen_subzone_input.csv --model /input/model/gradient_boosting_regression_pipeline.joblib --output /output/unseen_subzone_predictions.csv
 ```
 
 The prediction is approximately **3.239854**. The encoder handles the new subzone without stopping the prediction.
@@ -98,7 +100,7 @@ The prediction is approximately **3.239854**. The encoder handles the new subzon
 ### Missing cost column
 
 ```bash
-docker compose run --rm predict /app/src/predict.py --input /input/examples/missing_cost_column_input.csv --model /input/model/gradient_boosting_regression_pipeline.joblib --output /output/missing_cost_column_predictions.csv
+docker compose run predict /app/src/predict.py --input /input/examples/missing_cost_column_input.csv --model /input/model/gradient_boosting_regression_pipeline.joblib --output /output/missing_cost_column_predictions.csv
 ```
 
 The script stops with exit status **1** and an error naming the missing `cost` column. No prediction file is created.
@@ -124,7 +126,7 @@ To repeat the comparison, use the same input and saved model locally and in Dock
 ```bash
 python reset_docker_run.py
 python src/predict.py --input examples/normal_input.csv --model models/gradient_boosting_regression_pipeline.joblib --reference examples/normal_reference.csv --output docker_run/predictions/local_predictions.csv
-docker compose run --rm predict
+docker compose run predict
 python -c "import numpy as np; import pandas as pd; a=pd.read_csv('docker_run/predictions/local_predictions.csv')['prediction']; b=pd.read_csv('docker_run/predictions/normal_predictions.csv')['prediction']; print('Maximum absolute difference:', np.max(np.abs(a.to_numpy()-b.to_numpy()))); np.testing.assert_allclose(a,b,atol=1e-10,rtol=0)"
 ```
 
@@ -141,7 +143,7 @@ The full pipeline and prediction can also run directly with Docker. Use either t
 ### Full pipeline
 
 ```bash
-docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp/home --tmpfs /tmp \
+docker run --name 3170205-part-a-pipeline --user "$(id -u):$(id -g)" --env HOME=/tmp/home --tmpfs /tmp \
   -v "$PWD/data/raw:/input/raw:ro" \
   -v "$PWD/docker_run/allocation:/work/allocation" \
   -v "$PWD/docker_run/outputs:/work/outputs" \
@@ -157,7 +159,7 @@ docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp/home --tmpfs /tmp \
 ### Prediction only
 
 ```bash
-docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp/home --tmpfs /tmp \
+docker run --name 3170205-part-a-predict --user "$(id -u):$(id -g)" --env HOME=/tmp/home --tmpfs /tmp \
   -v "$PWD/models:/input/model:ro" \
   -v "$PWD/examples:/input/examples:ro" \
   -v "$PWD/docker_run/predictions:/output" \
@@ -171,8 +173,8 @@ docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp/home --tmpfs /tmp \
 On Linux/WSL, if the generated files have ownership problems, run Compose with your user and group IDs:
 
 ```bash
-PART_A_UID=$(id -u) PART_A_GID=$(id -g) docker compose run --rm pipeline
-PART_A_UID=$(id -u) PART_A_GID=$(id -g) docker compose run --rm predict
+PART_A_UID=$(id -u) PART_A_GID=$(id -g) docker compose run pipeline
+PART_A_UID=$(id -u) PART_A_GID=$(id -g) docker compose run predict
 ```
 
 ## Limitations
