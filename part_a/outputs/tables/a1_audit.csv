@@ -1,0 +1,11 @@
+,dtype,missing_n,missing_pct,unique_nonmissing
+record_id,str,0,0.0,3000
+title,str,0,0.0,2993
+subzone,str,0,0.0,462
+cuisine,str,0,0.0,705
+type,str,7,0.23333333333333336,52
+cost,float64,108,3.5999999999999996,48
+lat,float64,97,3.2333333333333334,2579
+lng,float64,97,3.2333333333333334,2577
+coordinate_quality,str,0,0.0,3
+rating_number_historical,float64,947,31.566666666666666,32

@@ -16,8 +16,19 @@ part_a/
 │       └── zomato_rating_ml.csv
 ├── notebooks/
 │   └── part_a_restaurant_analysis.ipynb
+├── models/
+│   ├── gradient_boosting_regression_metadata.json
+│   └── gradient_boosting_regression_pipeline.joblib
+├── outputs/
+│   ├── examples/
+│   ├── figures/
+│   ├── html/
+│   └── tables/
 ├── src/
-│   └── allocate_data.py
+│   ├── allocate_data.py
+│   ├── part_a_workflow.py
+│   └── predict.py
+├── requirements.txt
 └── .gitattributes
 ```
 
@@ -47,6 +58,29 @@ Training-set cross-validation selects gradient boosting for regression and rando
 ## Opening the notebook
 
 Open [part_a/notebooks/part_a_restaurant_analysis.ipynb](notebooks/part_a_restaurant_analysis.ipynb) from the repository in VS Code or JupyterLab. The saved outputs show the current analysis and results.
+
+## Local commands
+
+Run the notebook from the repository root with:
+
+```bash
+jupyter nbconvert --to notebook --execute --inplace part_a/notebooks/part_a_restaurant_analysis.ipynb --ExecutePreprocessor.timeout=900 --ExecutePreprocessor.kernel_name=python3
+```
+
+The saved regression pipeline is `part_a/models/gradient_boosting_regression_pipeline.joblib`. Run standalone prediction from the repository root with:
+
+```bash
+python part_a/src/predict.py --input part_a/outputs/examples/normal_input.csv --model part_a/models/gradient_boosting_regression_pipeline.joblib --output /tmp/part_a_predictions.csv
+```
+
+The same script also runs from `part_a/`:
+
+```bash
+cd part_a
+python src/predict.py --input outputs/examples/normal_input.csv --model models/gradient_boosting_regression_pipeline.joblib --output /tmp/part_a_predictions.csv
+```
+
+The requirements file records the tested Python package versions.
 
 ## Limitations
 

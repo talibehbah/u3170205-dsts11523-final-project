@@ -1,0 +1,6 @@
+model,train_macro_F1,CV_macro_F1,CV_SD,parameters
+Random forest,0.7043071040865789,0.6288591084004562,0.031229323799103217,"{'model__class_weight': 'balanced', 'model__max_depth': None, 'model__min_samples_leaf': 4}"
+Logistic regression,0.7808990343404414,0.593667733774765,0.01753840685090557,"{'model__C': 1.0, 'model__class_weight': None}"
+K-nearest neighbours,0.6382857025833498,0.5696009706893447,0.0158084342082996,"{'model__n_neighbors': 21, 'model__weights': 'uniform'}"
+Gradient boosting,0.6541371194235934,0.561014712475861,0.02250562487327619,"{'model__max_depth': 2, 'model__n_estimators': 160}"
+Majority baseline,0.39610148682287993,0.3961011708652238,0.00018706292999106134,{}

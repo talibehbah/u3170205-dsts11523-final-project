@@ -1,0 +1,27 @@
+{
+  "model": "Gradient boosting",
+  "selected_parameters": {
+    "model__max_depth": "3",
+    "model__n_estimators": "80"
+  },
+  "model_seed": 3170205,
+  "required_input_columns": [
+    "cost",
+    "cuisine",
+    "type",
+    "subzone",
+    "lat",
+    "lng"
+  ],
+  "test_metrics": {
+    "MSE": 0.17236107112487767,
+    "RMSE": 0.41516390874554315,
+    "R2": 0.1758089925877494
+  },
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

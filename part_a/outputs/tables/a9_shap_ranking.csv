@@ -1,0 +1,478 @@
+feature,mean_abs_SHAP
+numeric__lng,0.05564397408501254
+numeric__cost,0.041966609900334156
+numeric__lat,0.028085358696035633
+labels__c1=Food Court,0.0123867134072359
+labels__c0=Italian,0.011343770214953015
+labels__c0=Chinese,0.008530710704685564
+labels__c1=Casual Dining,0.007094198447038099
+subzone__subzone_Surry Hills,0.006348453753862367
+labels__c0=Desserts,0.00564219614139977
+labels__c0=Thai,0.005086574274092058
+labels__c1=Fast Food,0.004823269913826807
+count__n_cuisines,0.004360655922356602
+numeric__missingindicator_cost,0.0037451690979975923
+labels__c1=Wine Bar,0.0026786416204558
+labels__c0=Pub Food,0.0026248353019749484
+subzone__subzone_Annandale,0.0022768135997742367
+subzone__subzone_Glebe,0.002122459948858068
+numeric__missingindicator_lng,0.0020051923773901454
+subzone__subzone_Newtown,0.0019355093796826423
+labels__c1=Café,0.0018990880414432542
+subzone__subzone_Darling Harbour,0.0016603574047588897
+subzone__subzone_Cronulla,0.0014317557456899842
+subzone__subzone_Ultimo,0.0013793313744979462
+subzone__subzone_Balmain,0.0012927675705986575
+"subzone__subzone_Harbourside Shopping Centre, Darling Harbour",0.001223194601059453
+labels__c0=Salad,0.0010897996251360237
+labels__c0=Sushi,0.0010222474949645479
+"subzone__subzone_Macquarie Centre, Macquarie Park",0.0009995866666792908
+subzone__subzone_Waterloo,0.000892538096124307
+labels__c0=Modern Australian,0.0008644678001248573
+labels__c0=Grill,0.0008477054093837673
+labels__c0=Vegetarian,0.0008412789113048438
+subzone__subzone_Little Saigon Plaza,0.0007278975745295348
+subzone__subzone_Gymea,0.0007128721036705572
+labels__c0=Seafood,0.0006939752565936315
+labels__c0=Tapas,0.0006880441052012716
+labels__c1=Fine Dining,0.0006718301223899952
+subzone__subzone_The Rocks,0.000662394124079445
+labels__c0=Australian,0.000654429041483779
+labels__c0=Vegan,0.0006083461189444148
+labels__c0=French,0.0005803156262967396
+subzone__subzone_Cremorne,0.0005718001113405178
+labels__c0=Malaysian,0.0005482250345363839
+subzone__subzone_Lane Cove,0.0005380220335167683
+subzone__subzone_Circular Quay,0.0005351409688702036
+"subzone__subzone_Westfield Bondi Junction, Bondi Junction",0.0005178490694310156
+subzone__subzone_Bankstown,0.00047521752486901815
+labels__c0=Burger,0.0004319773030972001
+labels__c0=Asian,0.00042478593186421254
+subzone__subzone_CBD,0.00042181053884713976
+subzone__subzone_Alexandria,0.00040906791330103413
+subzone__subzone_Epping,0.00040483884744268984
+subzone__subzone_Enmore,0.0003968181873477545
+"subzone__subzone_Westfield Pitt Street Mall, CBD",0.0003331584728589068
+subzone__subzone_Wahroonga,0.00032443108743156326
+subzone__subzone_Leichhardt,0.0003046712571212235
+subzone__subzone_Randwick,0.00030040223860898903
+subzone__subzone_Newington,0.0002390668472752395
+labels__c0=Cafe,0.00022080879589296483
+labels__c0=Cantonese,0.00021930833484427777
+labels__c0=Sandwich,0.0002134967732074573
+"subzone__subzone_Novotel Rockford, Darling Harbour",0.00020842427801357873
+labels__c0=Japanese,0.0001838852354900976
+subzone__subzone_T1 Sydney International Airport,0.00018221044377785797
+subzone__subzone_Coogee,0.00016219709946066046
+subzone__subzone_The Cannery Rosebery,0.000151166482311901
+"subzone__subzone_Holiday Inn Darling Harbour, Chinatown",0.00014376708887713142
+subzone__subzone_Taren Point,0.00013907735322652256
+subzone__subzone_T3 Sydney Domestic Airport,0.00013765258357105453
+subzone__subzone_T2 Sydney Domestic Airport,0.00013137006612110264
+labels__c0=Pizza,0.00013134209449493833
+"subzone__subzone_Shangri-la Hotel, The Rocks",0.00013080042793225672
+subzone__subzone_Rushcutters Bay,0.00011755151279251266
+subzone__subzone_North Sydney,0.00011172052877296927
+"subzone__subzone_Castlereagh Boutitque Hotel, CBD",0.00011065003573918873
+subzone__subzone_Leura,0.00011050939263535662
+labels__c0=Street Food,0.0001015455321499286
+"subzone__subzone_Westfield Hurstville, Hurstville",9.669614625134134e-05
+labels__c0=Indian,9.156098011575749e-05
+subzone__subzone_La Perouse,9.053385217613282e-05
+subzone__subzone_St Leonards,7.733027418703086e-05
+"subzone__subzone_Greenwood Plaza, North Sydney",7.729693344396125e-05
+subzone__subzone_Rockdale,6.029391409812551e-05
+labels__c0=Coffee and Tea,5.860727201131832e-05
+labels__c0=Sichuan,5.782633917297658e-05
+subzone__subzone_Riverwood,5.109631684393261e-05
+subzone__subzone_Old Toongabbie,4.965511826997598e-05
+labels__c1=Bar,4.906074429424561e-05
+subzone__subzone_Chinatown,4.581140300986845e-05
+"subzone__subzone_Marketplace, West Ryde",4.472893545248413e-05
+"subzone__subzone_Supa Centa, Moore Park",4.348604926155249e-05
+"subzone__subzone_MLC Building, North Sydney",4.129918213367722e-05
+"subzone__subzone_Newington Marketplace, Newington",4.0949481867165904e-05
+"subzone__subzone_The Concourse, Chatswood",4.073213412427066e-05
+labels__c0=Latin American,3.2588951838380406e-05
+subzone__subzone_Palm Beach,3.2344721858001346e-05
+labels__c0=Healthy Food,2.578896748393999e-05
+labels__c0=British,2.3677583831170543e-05
+labels__c0=Korean BBQ,2.1070984169039423e-05
+labels__c1=Pub,1.0907457077690847e-05
+labels__c0=Fast Food,6.0393410077018525e-06
+labels__c0=American,4.153947402430393e-06
+labels__c1=Bakery,3.0834024247505524e-06
+"subzone__subzone_The Republic Hotel, CBD",0.0
+"subzone__subzone_The Quay, Chinatown",0.0
+"subzone__subzone_The Quadrant, Ultimo",0.0
+"subzone__subzone_The Langham, CBD",0.0
+"subzone__subzone_The Gateway Plaza, The Hills",0.0
+"subzone__subzone_The Galeries, CBD",0.0
+subzone__subzone_Terrey Hills,0.0
+subzone__subzone_The Greengate Hotel,0.0
+subzone__subzone_Balgowlah,0.0
+subzone__subzone_Vaucluse,0.0
+subzone__subzone_Rhodes,0.0
+"subzone__subzone_Bankstown Central, Bankstown",0.0
+"subzone__subzone_Bankstown Sports Club, Bankstown",0.0
+"subzone__subzone_UNSW Campus, Kensington",0.0
+subzone__subzone_Richmond,0.0
+subzone__subzone_Turramurra,0.0
+"subzone__subzone_Tramsheds, Harold Park",0.0
+"subzone__subzone_Rockdale Shopping Plaza, Rockdale",0.0
+"subzone__subzone_The York Hotel, CBD",0.0
+"subzone__subzone_The Westin Sydney, CBD",0.0
+subzone__subzone_Barangaroo,0.0
+"subzone__subzone_The Sydney Boulevard Hotel, Darlinghurst",0.0
+"subzone__subzone_The Strand Arcade, CBD",0.0
+"subzone__subzone_The Star, Pyrmont",0.0
+"subzone__subzone_The Russell Hotel, The Rocks",0.0
+subzone__subzone_Baulkham Hills,0.0
+"subzone__subzone_The Rocks Centre, The Rocks",0.0
+subzone__subzone_Beecroft,0.0
+"subzone__subzone_Top Ryde Shopping Centre, Ryde",0.0
+subzone__subzone_St. Peters,0.0
+subzone__subzone_St Marys,0.0
+subzone__subzone_Bella Vista,0.0
+subzone__subzone_St Martins Tower,0.0
+subzone__subzone_St Ives,0.0
+subzone__subzone_Springwood,0.0
+"subzone__subzone_Southgate Shopping Centre, Sylvania",0.0
+"subzone__subzone_Sofitel Sydney, CBD",0.0
+"subzone__subzone_Sydney Central, Chinatown",0.0
+subzone__subzone_Smithfield,0.0
+subzone__subzone_Ryde,0.0
+"subzone__subzone_Sir Stamford Circular Quay, The Rocks",0.0
+"subzone__subzone_Rydges Airport Hotel, Sydney Airport",0.0
+"subzone__subzone_Sheraton on the Park, CBD",0.0
+subzone__subzone_Sans Souci,0.0
+subzone__subzone_Seven Hills,0.0
+subzone__subzone_Seaforth,0.0
+subzone__subzone_Sofitel Sydney Darling Harbour,0.0
+subzone__subzone_Rose Bay,0.0
+subzone__subzone_Rosebery,0.0
+subzone__subzone_Roseville,0.0
+subzone__subzone_Rouse Hill,0.0
+subzone__subzone_Sylvania,0.0
+subzone__subzone_Sydney Olympic Park,0.0
+"subzone__subzone_Sydney Fish Market, Pyrmont",0.0
+subzone__subzone_Swissotel Sydney CBD,0.0
+subzone__subzone_Rydalmere,0.0
+subzone__subzone_Sutherland,0.0
+subzone__subzone_Rozelle,0.0
+"subzone__subzone_Sussex Centre, Chinatown",0.0
+subzone__subzone_Belfield,0.0
+subzone__subzone_Summer Hill,0.0
+"subzone__subzone_Strathfield Plaza, Strathfield",0.0
+subzone__subzone_Strathfield,0.0
+"subzone__subzone_Stockland Square, Cammeray",0.0
+subzone__subzone_Stanmore,0.0
+subzone__subzone_Rouse Hill Town Centre,0.0
+labels__c0=Hot Pot,0.0
+labels__c0=Satay,0.0
+labels__c0=Shanghai,0.0
+labels__c0=Greek,0.0
+labels__c0=German,0.0
+labels__c0=Fusion,0.0
+labels__c0=Singaporean,0.0
+labels__c0=Fish and Chips,0.0
+labels__c0=Spanish,0.0
+labels__c0=Filipino,0.0
+subzone__subzone_Revesby,0.0
+labels__c0=Egyptian,0.0
+labels__c0=Eastern European,0.0
+labels__c0=Dumplings,0.0
+labels__c0=Drinks Only,0.0
+labels__c0=Sri Lankan,0.0
+labels__c0=Deli,0.0
+labels__c0=Czech,0.0
+labels__c0=Croatian,0.0
+labels__c0=Crepes,0.0
+labels__c0=Continental,0.0
+labels__c0=European,0.0
+labels__c0=Pho,0.0
+labels__c0=Peruvian,0.0
+labels__c0=Patisserie,0.0
+labels__c0=Pastry,0.0
+labels__c0=Pakistani,0.0
+labels__c0=Nepalese,0.0
+labels__c0=Moroccan,0.0
+labels__c0=Modern European,0.0
+labels__c0=Middle Eastern,0.0
+labels__c0=Mexican,0.0
+labels__c0=Ice Cream,0.0
+labels__c0=Meat Pie,0.0
+labels__c0=Portuguese,0.0
+labels__c0=Lebanese,0.0
+labels__c0=Korean,0.0
+labels__c0=Kebab,0.0
+labels__c0=Juices,0.0
+labels__c0=Japanese BBQ,0.0
+labels__c0=Ramen,0.0
+labels__c0=Irish,0.0
+labels__c0=Iranian,0.0
+labels__c0=Indonesian,0.0
+labels__c0=Mediterranean,0.0
+subzone__subzone_Woollahra,0.0
+subzone__subzone_Wollstonecraft,0.0
+"subzone__subzone_Wintergarden, CBD",0.0
+subzone__subzone_Windsor,0.0
+subzone__subzone_Willoughby,0.0
+"subzone__subzone_Westpoint Shopping Centre, Blacktown",0.0
+"subzone__subzone_Westfield Sydney Central Plaza, CBD",0.0
+subzone__subzone_Auburn,0.0
+"subzone__subzone_Westfield Parramatta, Parramatta",0.0
+"subzone__subzone_Westfield Miranda, Miranda",0.0
+labels__c0=Contemporary,0.0
+"subzone__subzone_Westfield Hornsby, Hornsby",0.0
+"subzone__subzone_Westfield Eastgardens, Eastgardens",0.0
+"subzone__subzone_Westfield Chatswood, Chatswood",0.0
+"subzone__subzone_Westfield Burwood, Burwood",0.0
+"subzone__subzone_Auburn Central, Auburn",0.0
+subzone__subzone_West Ryde,0.0
+"subzone__subzone_Wentworth Building, Newton",0.0
+subzone__subzone_Waverley,0.0
+subzone__subzone_Watsons Bay,0.0
+subzone__subzone_Avalon,0.0
+"subzone__subzone_Westfield Liverpool, Liverpool",0.0
+labels__c0=Vietnamese,0.0
+labels__c0=Charcoal Chicken,0.0
+labels__c0=Cambodian,0.0
+labels__c1=Beverage Shop,0.0
+labels__c0=Brazilian,0.0
+labels__c0=Brasserie,0.0
+labels__c0=Beverages,0.0
+labels__c0=Bar Food,0.0
+labels__c0=Bangladeshi,0.0
+labels__c0=Bakery,0.0
+subzone__subzone_Woolloomooloo,0.0
+labels__c1=Club,0.0
+labels__c1=Dessert Parlour,0.0
+labels__c1=Food Truck,0.0
+labels__c0=Afghani,0.0
+subzone__subzone_Yarrawarrah,0.0
+"subzone__subzone_Wynyard Station, CBD",0.0
+subzone__subzone_Woronora,0.0
+"subzone__subzone_World Square Shopping Centre, CBD",0.0
+subzone__subzone_Workers Blacktown,0.0
+labels__c1=__MISSING__,0.0
+subzone__subzone_Wooloware,0.0
+labels__c0=BBQ,0.0
+"subzone__subzone_Darling Park, Darling Harbour",0.0
+"subzone__subzone_Danks Street Shopping Plaza, Waterloo",0.0
+"subzone__subzone_DFO Homebush, Homebush",0.0
+subzone__subzone_Curl Curl,0.0
+subzone__subzone_Croydon,0.0
+subzone__subzone_Crows Nest,0.0
+subzone__subzone_Crowne Plaza Coogee,0.0
+"subzone__subzone_Crown Square Plaza, Waterloo",0.0
+"subzone__subzone_Cosmopolitan Centre, Double Bay",0.0
+subzone__subzone_Concord,0.0
+subzone__subzone_Como,0.0
+subzone__subzone_Collaroy,0.0
+subzone__subzone_Bellevue Hill,0.0
+subzone__subzone_Clovelly,0.0
+"subzone__subzone_Circular Quay Wharf, CBD",0.0
+"subzone__subzone_Circa Retail Shopping Centre, Bella Vista",0.0
+subzone__subzone_Chippendale,0.0
+"subzone__subzone_Chifley Plaza, CBD",0.0
+subzone__subzone_Chester Hill,0.0
+"subzone__subzone_Cherrybrook Village Shopping Centre, Cherrybrook",0.0
+subzone__subzone_Chatswood Rsl,0.0
+"subzone__subzone_Chatswood Interchange, Chatswood",0.0
+"subzone__subzone_Chatswood Chase, Chatswood",0.0
+subzone__subzone_Chatswood,0.0
+"subzone__subzone_Central Station, Chinatown",0.0
+"subzone__subzone_Central Park, Chippendale",0.0
+subzone__subzone_Cockle Bay Wharf,0.0
+"subzone__subzone_GPO Grand, CBD",0.0
+"subzone__subzone_Freshwater Village Plaza, Freshwater",0.0
+subzone__subzone_Freshwater,0.0
+subzone__subzone_Frenchs Forest,0.0
+"subzone__subzone_Forum Plaza, St Leonards",0.0
+"subzone__subzone_Food@259, CBD",0.0
+subzone__subzone_Five Dock,0.0
+subzone__subzone_Fairmont Resort Blue Mountains,0.0
+"subzone__subzone_Fairfield RSL, Fairfield",0.0
+subzone__subzone_Fairfield,0.0
+"subzone__subzone_Establishment, CBD",0.0
+subzone__subzone_Erskineville,0.0
+subzone__subzone_Darlinghurst,0.0
+"subzone__subzone_Elizabeth Plaza, North Sydney",0.0
+subzone__subzone_Eastwood,0.0
+"subzone__subzone_Eastlakes Shopping Centre, Eastlakes",0.0
+subzone__subzone_Eastgardens,0.0
+"subzone__subzone_East Village Shopping Centre, Zetland",0.0
+subzone__subzone_Earlwood,0.0
+subzone__subzone_Dural,0.0
+subzone__subzone_Dulwich Hill,0.0
+subzone__subzone_Drummoyne,0.0
+subzone__subzone_Double Bay,0.0
+"subzone__subzone_Dixon House Food Court, CBD",0.0
+subzone__subzone_Dee Why,0.0
+subzone__subzone_Darlington,0.0
+subzone__subzone_Engadine,0.0
+subzone__subzone_Blakehurst,0.0
+subzone__subzone_Blacktown,0.0
+"subzone__subzone_Birkenhead Point Shopping Centre, Drummoyne",0.0
+subzone__subzone_Big Bear Shopping Centre,0.0
+subzone__subzone_Bexley,0.0
+subzone__subzone_Beverly Hills,0.0
+subzone__subzone_Beverley Park,0.0
+subzone__subzone_Berowra,0.0
+subzone__subzone_Ashfield,0.0
+labels__c0=Turkish,0.0
+labels__c0=Tibetan,0.0
+labels__c0=Tex-Mex,0.0
+"subzone__subzone_Centennial Plaza, Surry Hills",0.0
+labels__c0=Teppanyaki,0.0
+labels__c0=Tea,0.0
+labels__c0=Taiwanese,0.0
+labels__c0=Swedish,0.0
+labels__c0=Yum Cha,0.0
+subzone__subzone_Belmore,0.0
+labels__c0=Steak,0.0
+subzone__subzone_Artarmon,0.0
+subzone__subzone_ArtHouse Hotel,0.0
+subzone__subzone_Art Gallery of New South Wales,0.0
+subzone__subzone_Arncliffe,0.0
+subzone__subzone_Abbotsford,0.0
+numeric__missingindicator_lat,0.0
+labels__c0=Teriyaki,0.0
+"subzone__subzone_Centennial Parkland Dining, Moore Park",0.0
+"subzone__subzone_Castle Towers, Castle Hill",0.0
+subzone__subzone_Castle Hill,0.0
+subzone__subzone_Carlingford,0.0
+subzone__subzone_Caringbah,0.0
+subzone__subzone_Canterbury,0.0
+subzone__subzone_Canley Vale,0.0
+subzone__subzone_Canley Heights,0.0
+subzone__subzone_Campsie,0.0
+subzone__subzone_Camperdown,0.0
+subzone__subzone_Campbelltown,0.0
+subzone__subzone_Cammeray,0.0
+subzone__subzone_Camden,0.0
+subzone__subzone_Blaxland,0.0
+"subzone__subzone_Cabra-Vale Diggers, Canley Vale",0.0
+subzone__subzone_Burwood,0.0
+subzone__subzone_Brookvale,0.0
+subzone__subzone_Bronte,0.0
+"subzone__subzone_Broadway Shopping Centre, Glebe",0.0
+subzone__subzone_Brighton-Le-Sands,0.0
+subzone__subzone_Breakfast Point,0.0
+subzone__subzone_Botany Bay,0.0
+subzone__subzone_Bonnyrigg,0.0
+"subzone__subzone_Bondi Pavilion, Bondi Beach",0.0
+subzone__subzone_Bondi Junction,0.0
+subzone__subzone_Bondi Beach,0.0
+subzone__subzone_Bondi,0.0
+subzone__subzone_Cabramatta,0.0
+subzone__subzone_North Ryde,0.0
+"subzone__subzone_North Rocks Shopping Centre, North Rocks",0.0
+subzone__subzone_North Parramatta,0.0
+"subzone__subzone_Newport Village Arcade, Newport",0.0
+subzone__subzone_Newport,0.0
+subzone__subzone_Neutral Bay,0.0
+subzone__subzone_Narrabeen,0.0
+subzone__subzone_Narellan,0.0
+"subzone__subzone_Myahgah Mews, Mosman",0.0
+subzone__subzone_Mount Druitt,0.0
+subzone__subzone_Mosman,0.0
+"subzone__subzone_Moorebank Shopping Village, Moorebank",0.0
+"subzone__subzone_Gateway, Circular Quay",0.0
+subzone__subzone_Monterey,0.0
+subzone__subzone_Mona Vale,0.0
+subzone__subzone_Miranda,0.0
+subzone__subzone_Milsons Point,0.0
+"subzone__subzone_MetCentre, CBD",0.0
+subzone__subzone_Merrylands,0.0
+subzone__subzone_Menai,0.0
+subzone__subzone_Medlow Bath,0.0
+subzone__subzone_Meadowbank,0.0
+subzone__subzone_McMahons Point,0.0
+subzone__subzone_Matraville,0.0
+"subzone__subzone_Mathews Arcade, Kensington",0.0
+subzone__subzone_Mascot,0.0
+subzone__subzone_Moorebank,0.0
+subzone__subzone_Redfern,0.0
+subzone__subzone_Quakers Hill,0.0
+"subzone__subzone_QVB, CBD",0.0
+"subzone__subzone_QT Sydney, CBD",0.0
+subzone__subzone_Pyrmont,0.0
+subzone__subzone_Pymble,0.0
+"subzone__subzone_Prince Centre, Chinatown",0.0
+subzone__subzone_Primus Hotel,0.0
+subzone__subzone_Potts Point,0.0
+"subzone__subzone_Pittwater Place, Mona Vale",0.0
+subzone__subzone_Petersham,0.0
+subzone__subzone_Penshurst,0.0
+subzone__subzone_North Strathfield,0.0
+subzone__subzone_Penrith,0.0
+subzone__subzone_Pennant Hills,0.0
+"subzone__subzone_Parramatta Leagues Club, Parramatta",0.0
+subzone__subzone_Parramatta,0.0
+subzone__subzone_ParkRoyal Parramatta,0.0
+subzone__subzone_Padstow,0.0
+subzone__subzone_Paddington,0.0
+"subzone__subzone_Pacific Square, Maroubra",0.0
+"subzone__subzone_Oxford Square, Darlinghurst",0.0
+subzone__subzone_Oatley,0.0
+subzone__subzone_Novotel Sydney Olympic Park,0.0
+subzone__subzone_Northmead,0.0
+subzone__subzone_Northbridge,0.0
+"subzone__subzone_Penrith Panthers, Penrith",0.0
+subzone__subzone_Kensington,0.0
+subzone__subzone_Kellyville,0.0
+subzone__subzone_Katoomba,0.0
+subzone__subzone_Jannali,0.0
+"subzone__subzone_Ivy, CBD",0.0
+"subzone__subzone_InterContinental Sydney, CBD",0.0
+subzone__subzone_Ingleburn,0.0
+"subzone__subzone_Hurstville Central, Hurstville",0.0
+subzone__subzone_Hurstville,0.0
+subzone__subzone_Hunters Hill,0.0
+"subzone__subzone_Hunter Connection, CBD",0.0
+"subzone__subzone_Hotel Sweeny's, CBD",0.0
+subzone__subzone_Marsden Park Home,0.0
+subzone__subzone_Hornsby,0.0
+subzone__subzone_Homebush,0.0
+"subzone__subzone_Hilton Sydney, CBD",0.0
+subzone__subzone_Heathcote,0.0
+"subzone__subzone_Harbour Rocks Hotel, The Rocks",0.0
+"subzone__subzone_Harbour Plaza, Chinatown",0.0
+subzone__subzone_Haberfield,0.0
+subzone__subzone_Guildford,0.0
+subzone__subzone_Granville,0.0
+subzone__subzone_Gordon,0.0
+subzone__subzone_Glenbrook,0.0
+subzone__subzone_Gladesville,0.0
+subzone__subzone_Girraween,0.0
+"subzone__subzone_Hotel CBD, CBD",0.0
+"subzone__subzone_Marrickville Metro Shopping Centre, Marrickville",0.0
+subzone__subzone_Marrickville,0.0
+subzone__subzone_Maroubra,0.0
+"subzone__subzone_Market City, Chinatown",0.0
+subzone__subzone_Manly,0.0
+"subzone__subzone_Mandarin Centre, Chatswood",0.0
+subzone__subzone_Malabar,0.0
+subzone__subzone_Macquarie Park,0.0
+"subzone__subzone_Macarthur Square Shopping Centre, Campbeltown",0.0
+"subzone__subzone_MLC Tower, CBD",0.0
+"subzone__subzone_Lord Wolseley Hotel, Ultimo",0.0
+subzone__subzone_Liverpool,0.0
+subzone__subzone_Little Hartley,0.0
+"subzone__subzone_Kensington Street, Chippendale",0.0
+subzone__subzone_Lindfield,0.0
+"subzone__subzone_Lidcombe Shopping Centre, Lidcombe",0.0
+subzone__subzone_Lidcombe,0.0
+"subzone__subzone_Lemon Grove Shopping Centre, Chatswood",0.0
+"subzone__subzone_Le Sands Pavillion, Brighton-Le-Sands",0.0
+subzone__subzone_Lakemba,0.0
+subzone__subzone_Kyle Bay,0.0
+"subzone__subzone_Kogarah Town Centre, Kogarah",0.0
+subzone__subzone_Kogarah,0.0
+subzone__subzone_Kirribilli,0.0
+subzone__subzone_Kirrawee,0.0
+subzone__subzone_Kingsgrove,0.0
+subzone__subzone_Kingsford,0.0
+subzone__subzone_Little Bay,0.0
