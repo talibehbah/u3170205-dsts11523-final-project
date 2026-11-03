@@ -324,6 +324,41 @@ def predict_with_pipeline(frame, model, required_columns=FEATURE_COLUMNS):
     return predictions
 
 
+def write_prediction_examples(x_test, y_test, test_record_ids, model, examples_dir):
+    """Write screened prediction examples and the normal-case reference ratings."""
+    examples_dir = Path(examples_dir)
+    examples_dir.mkdir(parents=True, exist_ok=True)
+    test_record_ids = np.asarray(test_record_ids)
+    if len(test_record_ids) != len(x_test) or len(y_test) != len(x_test):
+        raise ValueError("Test features, targets and record IDs must have the same length.")
+
+    example_positions = {"normal": [0, 1], "missing_cost": [0], "unseen_subzone": [0]}
+    example_frames = {}
+    for name, positions in example_positions.items():
+        frame = x_test.iloc[positions].copy()
+        frame.insert(0, "record_id", test_record_ids[positions])
+        if name == "missing_cost":
+            frame["cost"] = np.nan
+        if name == "unseen_subzone":
+            frame["subzone"] = "__UNSEEN_SUBZONE_3170205__"
+        input_path = examples_dir / f"{name}_input.csv"
+        output_path = examples_dir / f"{name}_predictions.csv"
+        frame.to_csv(input_path, index=False)
+        output_path.write_text(pd.DataFrame({"prediction": predict_with_pipeline(frame, model)}).to_csv(index=False))
+        example_frames[name] = frame
+
+    reference = pd.DataFrame(
+        {
+            "record_id": example_frames["normal"]["record_id"].to_numpy(),
+            "actual_rating": np.asarray(y_test)[[0, 1]],
+        }
+    )
+    reference.to_csv(examples_dir / "normal_reference.csv", index=False)
+    missing = example_frames["missing_cost"].drop(columns="cost")
+    missing.to_csv(examples_dir / "missing_cost_column_input.csv", index=False)
+    return example_frames
+
+
 def rating_band_labels(series):
     """Return the assignment rating-band labels for a numeric series."""
     labels = ["Below 2.5", "2.5–3.4", "3.5–3.9", "4.0–4.4", "4.5+"]
