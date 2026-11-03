@@ -1,0 +1,71 @@
+services:
+  pipeline:
+    image: 3170205-part-a:v1.0
+    user: "${PART_A_UID:-1000}:${PART_A_GID:-1000}"
+    environment:
+      HOME: /tmp/home
+      MPLCONFIGDIR: /tmp/matplotlib
+      XDG_CACHE_HOME: /tmp/cache
+    tmpfs:
+      - /tmp
+    volumes:
+      - type: bind
+        source: ./data/raw
+        target: /input/raw
+        read_only: true
+      - type: bind
+        source: ./docker_run/allocation
+        target: /work/allocation
+      - type: bind
+        source: ./docker_run/outputs
+        target: /work/outputs
+      - type: bind
+        source: ./docker_run/models
+        target: /work/models
+      - type: bind
+        source: ./docker_run/examples
+        target: /work/examples
+    command:
+      - /app/src/run_pipeline.py
+      - --raw-data
+      - /input/raw/zomato_rating_ml.csv
+      - --geojson
+      - /input/raw/sydney.geojson
+      - --allocation-dir
+      - /work/allocation
+      - --output-dir
+      - /work/outputs
+      - --model-dir
+      - /work/models
+      - --examples-dir
+      - /work/examples
+
+  predict:
+    image: 3170205-part-a:v1.0
+    user: "${PART_A_UID:-1000}:${PART_A_GID:-1000}"
+    environment:
+      HOME: /tmp/home
+      MPLCONFIGDIR: /tmp/matplotlib
+      XDG_CACHE_HOME: /tmp/cache
+    tmpfs:
+      - /tmp
+    volumes:
+      - type: bind
+        source: ./models
+        target: /input/model
+        read_only: true
+      - type: bind
+        source: ./examples
+        target: /input/examples
+        read_only: true
+      - type: bind
+        source: ./docker_run/predictions
+        target: /output
+    command:
+      - /app/src/predict.py
+      - --input
+      - /input/examples/normal_input.csv
+      - --model
+      - /input/model/gradient_boosting_regression_pipeline.joblib
+      - --output
+      - /output/normal_predictions.csv

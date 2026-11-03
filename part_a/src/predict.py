@@ -28,7 +28,9 @@ def main():
     model = joblib.load(args.model)
     predictions = predict_with_pipeline(frame, model, REQUIRED_COLUMNS)
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame({"prediction": predictions}).to_csv(args.output, index=False)
+    prediction_frame = pd.DataFrame({"prediction": predictions})
+    print(prediction_frame.to_string(index=False))
+    prediction_frame.to_csv(args.output, index=False)
     print(f"Wrote {len(predictions)} predictions to {args.output}")
 
 
