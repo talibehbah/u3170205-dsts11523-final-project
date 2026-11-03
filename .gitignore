@@ -22,6 +22,9 @@ env/
 # Docker Compose demonstration outputs
 /part_a/docker_run/
 
+# Assignment instructions
+/DSTS_11523_Final_Project.html
+
 # Operating system files
 .DS_Store
 Thumbs.db

@@ -57,6 +57,7 @@ from part_a_workflow import (
     prepare_model_split,
     predict_with_pipeline,
     rating_band_labels,
+    write_prediction_examples,
 )
 
 warnings.filterwarnings("ignore")
@@ -295,6 +296,26 @@ def write_model_outputs(split, reg_searches, reg_cv, reg_winner, class_searches,
     plt.figure(figsize=(8, 4)); plt.plot(gd.loss_history_); plt.xlabel("Full-batch iteration"); plt.ylabel("Training MSE"); plt.title("NumPy gradient descent: loss at every iteration"); save_plot(figure_dir, "a6_gradient_descent_loss.png")
     final_reg = reg_searches[reg_winner].best_estimator_
     pred = reg_predictions[reg_winner]
+    test_predictions = pd.DataFrame(
+        {
+            "record_id": split["rated"].iloc[split["test_idx"]]["record_id"].to_numpy(),
+            "actual_rating": split["y_test"].to_numpy(),
+            "predicted_rating": pred,
+        }
+    )
+    test_predictions["absolute_error"] = (
+        test_predictions["actual_rating"] - test_predictions["predicted_rating"]
+    ).abs()
+    test_predictions.to_csv(table_dir / "a6_test_predictions.csv", index=False)
+    console_predictions = test_predictions.head(10).copy()
+    print("\nHeld-out test ratings: actual versus predicted")
+    print(
+        console_predictions.assign(
+            actual_rating=console_predictions["actual_rating"].round(3),
+            predicted_rating=console_predictions["predicted_rating"].round(3),
+            absolute_error=console_predictions["absolute_error"].round(3),
+        ).to_string(index=False)
+    )
     residual = split["y_test"].to_numpy() - pred
     fig, axes = plt.subplots(1, 2, figsize=(12, 4)); axes[0].scatter(split["y_test"], pred, alpha=0.45, s=20); axes[0].plot([1.8, 4.9], [1.8, 4.9], "r--"); axes[0].set(xlabel="Observed rating", ylabel="Predicted rating", title=f"Observed vs predicted: {reg_winner}"); axes[1].scatter(pred, residual, alpha=0.45, s=20); axes[1].axhline(0, color="red", linestyle="--"); axes[1].set(xlabel="Predicted rating", ylabel="Observed − predicted", title="Residual diagnostic"); save_plot(figure_dir, "a6_residuals.png")
 
@@ -351,12 +372,8 @@ def write_model_outputs(split, reg_searches, reg_cv, reg_winner, class_searches,
     joblib.dump(final_reg, model_path)
     metadata = {"model": reg_winner, "selected_parameters": {key: str(value) for key, value in reg_searches[reg_winner].best_params_.items()}, "model_seed": int(model_seed), "required_input_columns": FEATURE_COLUMNS, "test_metrics": {key: float(value) for key, value in reg_test.loc[reg_winner].items()}, "packages": {name: package_metadata.version(name) for name in ["numpy", "pandas", "scikit-learn", "joblib"]}}
     (model_dir / "gradient_boosting_regression_metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
-    for name, frame in {"normal": split["X_test"].iloc[[0, 1]].copy(), "missing_cost": split["X_test"].iloc[[0]].copy(), "unseen_subzone": split["X_test"].iloc[[0]].copy()}.items():
-        if name == "missing_cost": frame["cost"] = np.nan
-        if name == "unseen_subzone": frame["subzone"] = "__UNSEEN_SUBZONE_3170205__"
-        input_path = examples_dir / f"{name}_input.csv"; output_path = examples_dir / f"{name}_predictions.csv"; frame.to_csv(input_path, index=False)
-        output_path.write_text(pd.DataFrame({"prediction": predict_with_pipeline(frame, final_reg)}).to_csv(index=False))
-    missing = split["X_test"].iloc[[0]].drop(columns="cost"); missing.to_csv(examples_dir / "missing_cost_column_input.csv", index=False)
+    test_record_ids = split["rated"].iloc[split["test_idx"]]["record_id"].to_numpy()
+    write_prediction_examples(split["X_test"], split["y_test"], test_record_ids, final_reg, examples_dir)
     return reg_test, class_test, reg_winner, class_winner, model_path
 
 

@@ -67,5 +67,7 @@ services:
       - /input/examples/normal_input.csv
       - --model
       - /input/model/gradient_boosting_regression_pipeline.joblib
+      - --reference
+      - /input/examples/normal_reference.csv
       - --output
       - /output/normal_predictions.csv

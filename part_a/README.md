@@ -1,146 +1,152 @@
 # Part A: Sydney Restaurant Ratings
 
-Part A analyses historical Sydney restaurant listings for student ID 3170205. The allocation contains 3,000 listings, including 2,053 rated listings used for modelling. The data describes historical listings rather than Sydney restaurants today.
+Student ID: **3170205**
 
-## Current structure
+I analysed 3,000 historical Sydney restaurant listings and used the 2,053 rated listings to build regression and classification models.
 
-```text
-part_a/
-├── data/
-│   ├── allocated/
-│   │   ├── allocation_manifest.json
-│   │   ├── student_restaurants_3170205.csv
-│   └── raw/
-│       ├── sydney.geojson
-│       └── zomato_rating_ml.csv
-├── notebooks/
-│   └── part_a_restaurant_analysis.ipynb
-├── examples/
-│   ├── normal_input.csv
-│   ├── missing_cost_input.csv
-│   └── unseen_subzone_input.csv
-├── models/
-│   ├── gradient_boosting_regression_metadata.json
-│   └── gradient_boosting_regression_pipeline.joblib
-├── outputs/
-│   ├── cleaned_analysis.csv
-│   ├── figures/
-│   ├── html/
-│   └── tables/
-├── docker_run/
-│   ├── allocation/
-│   ├── outputs/
-│   ├── models/
-│   ├── examples/
-│   └── predictions/
-├── src/
-│   ├── allocate_data.py
-│   ├── part_a_workflow.py
-│   ├── predict.py
-│   └── run_pipeline.py
-├── requirements.txt
-├── requirements-notebook.txt
-├── Dockerfile
-├── .dockerignore
-└── .gitattributes
-```
+## Run with Docker Compose
 
-The raw CSV, GeoJSON and allocation script are the supplied files. The raw-data Git rule is in `part_a/.gitattributes`.
-
-## Notebook analysis
-
-The notebook covers A1–A9:
-
-- data audit and exploratory analysis;
-- coordinate checks and suburb mapping;
-- interactive plots, including a 3D chart;
-- regression and classification;
-- PCA, feature importance and SHAP.
-
-The notebook uses the allocated data and model seed `3170205` recorded in `allocation_manifest.json`. Its saved outputs show a shared stratified split of 1,642 training listings and 411 test listings.
-
-## Selected models
-
-Training-set cross-validation selects gradient boosting for regression and random forest for classification.
-
-| Task | Selected model | Saved test result |
-|---|---|---:|
-| Regression | Gradient boosting | RMSE 0.4152; R² 0.1758 |
-| Classification | Random forest | Macro-F1 0.6477; recall 64.8% |
-
-## Opening the notebook
-
-Open [part_a/notebooks/part_a_restaurant_analysis.ipynb](notebooks/part_a_restaurant_analysis.ipynb) from the repository in VS Code or JupyterLab. The saved outputs show the current analysis and results.
-
-## Local commands
-
-Run the notebook from the repository root with:
-
-```bash
-jupyter nbconvert --to notebook --execute --inplace part_a/notebooks/part_a_restaurant_analysis.ipynb --ExecutePreprocessor.timeout=900 --ExecutePreprocessor.kernel_name=python3
-```
-
-The standalone workflow uses the same allocation, coordinate screening, split, model candidates and exports without running the notebook:
-
-```bash
-python part_a/src/run_pipeline.py
-```
-
-The command accepts `--raw-data`, `--geojson`, `--allocation-dir`, `--output-dir`, `--model-dir` and `--examples-dir` for mounted or temporary locations.
-
-The saved regression pipeline is `part_a/models/gradient_boosting_regression_pipeline.joblib`. Run standalone prediction from the repository root with:
-
-```bash
-python part_a/src/predict.py --input part_a/examples/normal_input.csv --model part_a/models/gradient_boosting_regression_pipeline.joblib --output /tmp/part_a_predictions.csv
-```
-
-The same script also runs from `part_a/`:
+Start Docker and open a terminal in the repository root. Python is also needed to run the reset script.
 
 ```bash
 cd part_a
-python src/predict.py --input examples/normal_input.csv --model models/gradient_boosting_regression_pipeline.joblib --output /tmp/part_a_predictions.csv
 ```
 
-The requirements file records the tested Python package versions. The local workflow uses the notebook for analysis and the prediction script for model loading and prediction; it does not retrain the model during prediction.
+Run all commands below from `part_a/`.
 
-The tested local environment uses Python 3.14.7. Runtime packages are in `requirements.txt`; notebook packages are added in `requirements-notebook.txt`.
-
-## Docker commands
-
-The Compose services provide the short demonstration commands. Run them from `part_a/`:
+### 1. Build the image
 
 ```bash
-docker compose run --rm pipeline
-docker compose run --rm predict
+docker build --tag 3170205-part-a:v1.0 .
 ```
 
-Compose uses a default container user of `1000:1000`, so these commands need no Linux-specific setup on Docker Desktop. On Linux or WSL, `PART_A_UID=$(id -u) PART_A_GID=$(id -g)` can be set before the commands when host ownership requires it.
+The image uses Python 3.14.7 and the package versions in `requirements.txt`. Only the scripts and packages needed to run the system are included. Data and results are shared through mounted folders.
 
-The pipeline writes allocation files, outputs, models and examples under `docker_run/`. The prediction service uses the existing `models/` and `examples/` files and writes `docker_run/predictions/normal_predictions.csv`; it does not require the pipeline or raw data. Clear only the generated demonstration contents with:
+### 2. Prepare the output folders
 
 ```bash
 python reset_docker_run.py
 ```
 
-Build the standalone image from `part_a/`:
+The reset script creates `docker_run/` with five subfolders: `allocation`, `outputs`, `models`, `examples` and `predictions`. Running it again clears the files from previous Docker runs. The other project folders are left unchanged. `docker_run/` is ignored by Git.
+
+### 3. Run the full pipeline
 
 ```bash
-cd part_a
-docker build --tag 3170205-part-a:v1.0 .
+docker compose run --rm pipeline
 ```
 
-Run the full pipeline with raw data read-only and empty writable destinations:
+The pipeline allocates the data, cleans it, creates the train/test split, trains the models and saves the results. Both modelling tasks use the same split. The container can read the raw data but cannot change it.
+
+The completed run produces these results:
+
+| Item | Result |
+|---|---:|
+| Allocated listings | 3,000 |
+| Rated listings | 2,053 |
+| Training / test listings | 1,642 / 411 |
+| Model seed | 3170205 |
+| Selected regressor | Gradient boosting |
+| Test RMSE | 0.4151639087 |
+| Test R² | 0.1758089926 |
+| Selected classifier | Random forest |
+| Test macro-F1 | 0.6477142857 |
+
+The console shows actual and predicted ratings for the first 10 test listings. These listings were kept out of training. All 411 test predictions are saved in `docker_run/outputs/tables/a6_test_predictions.csv`.
+
+Results are saved under `docker_run/`: cleaned data, figures, HTML plots and tables in `outputs/`, the saved model in `models/`, and example inputs in `examples/`.
+
+### 4. Run prediction only
 
 ```bash
-PART_A=/path/to/u3170205-dsts11523-final-project/part_a
-RUN_DIR=$(mktemp -d /tmp/part_a-run.XXXXXX)
-mkdir -p "$RUN_DIR/allocation" "$RUN_DIR/outputs" "$RUN_DIR/models" "$RUN_DIR/examples"
+docker compose run --rm predict
+```
+
+For prediction, I use the saved gradient-boosting regression pipeline in `models/`. This command reads `examples/normal_input.csv` and predicts with that model, without training again. It can run without running the pipeline command first.
+
+The console shows the restaurant inputs, actual ratings, predictions and errors:
+
+| Subzone | Actual rating | Predicted rating | Absolute error |
+|---|---:|---:|---:|
+| Mascot | 3.200 | 3.240 | 0.040 |
+| Freshwater | 3.400 | 3.247 | 0.153 |
+
+Predictions are saved in `docker_run/predictions/normal_predictions.csv`. The actual ratings are read separately from `examples/normal_reference.csv` to calculate the errors. They are not passed to the model. The console rounds the values; the CSV saves the full predictions.
+
+`--rm` removes the container when it finishes. It keeps the image and the files saved in mounted folders.
+
+## Prediction checks
+
+I checked prediction with a missing cost, an unseen subzone and a missing cost column. The commands below repeat these checks using the saved model.
+
+### Missing cost value
+
+```bash
+docker compose run --rm predict /app/src/predict.py --input /input/examples/missing_cost_input.csv --model /input/model/gradient_boosting_regression_pipeline.joblib --output /output/missing_cost_predictions.csv
+```
+
+The prediction is approximately **3.132362**. The missing cost is filled using the value learned by the imputer during training.
+
+### Unseen subzone
+
+```bash
+docker compose run --rm predict /app/src/predict.py --input /input/examples/unseen_subzone_input.csv --model /input/model/gradient_boosting_regression_pipeline.joblib --output /output/unseen_subzone_predictions.csv
+```
+
+The prediction is approximately **3.239854**. The encoder handles the new subzone without stopping the prediction.
+
+### Missing cost column
+
+```bash
+docker compose run --rm predict /app/src/predict.py --input /input/examples/missing_cost_column_input.csv --model /input/model/gradient_boosting_regression_pipeline.joblib --output /output/missing_cost_column_predictions.csv
+```
+
+The script stops with exit status **1** and an error naming the missing `cost` column. No prediction file is created.
+
+## Run locally and compare predictions
+
+For a local run, use Python 3.14.7 and install the packages:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Run the full pipeline locally with:
+
+```bash
+python src/run_pipeline.py
+```
+
+The local run saves files in `data/allocated/`, `outputs/`, `models/` and `examples/`.
+
+To repeat the comparison, use the same input and saved model locally and in Docker:
+
+```bash
+python reset_docker_run.py
+python src/predict.py --input examples/normal_input.csv --model models/gradient_boosting_regression_pipeline.joblib --reference examples/normal_reference.csv --output docker_run/predictions/local_predictions.csv
+docker compose run --rm predict
+python -c "import numpy as np; import pandas as pd; a=pd.read_csv('docker_run/predictions/local_predictions.csv')['prediction']; b=pd.read_csv('docker_run/predictions/normal_predictions.csv')['prediction']; print('Maximum absolute difference:', np.max(np.abs(a.to_numpy()-b.to_numpy()))); np.testing.assert_allclose(a,b,atol=1e-10,rtol=0)"
+```
+
+The local and Docker predictions matched exactly: the maximum absolute difference was **0.0**. The comparison uses `atol=1e-10` and `rtol=0`.
+
+## Notebook analysis
+
+All analysis is in the [restaurant analysis notebook](notebooks/part_a_restaurant_analysis.ipynb), covering the data audit, EDA, maps, modelling, PCA, feature importance and SHAP. It can be opened and run in VS Code or JupyterLab using the packages in `requirements-notebook.txt`. The Docker pipeline runs independently of the notebook.
+
+## Direct Docker commands
+
+The full pipeline and prediction can also run directly with Docker. Use either these commands or Docker Compose. These commands use Linux/WSL syntax. Build the image and run `python reset_docker_run.py` first, as shown above.
+
+### Full pipeline
+
+```bash
 docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp/home --tmpfs /tmp \
-  -v "$PART_A/data/raw:/input/raw:ro" \
-  -v "$RUN_DIR/allocation:/work/allocation" \
-  -v "$RUN_DIR/outputs:/work/outputs" \
-  -v "$RUN_DIR/models:/work/models" \
-  -v "$RUN_DIR/examples:/work/examples" \
+  -v "$PWD/data/raw:/input/raw:ro" \
+  -v "$PWD/docker_run/allocation:/work/allocation" \
+  -v "$PWD/docker_run/outputs:/work/outputs" \
+  -v "$PWD/docker_run/models:/work/models" \
+  -v "$PWD/docker_run/examples:/work/examples" \
   3170205-part-a:v1.0 /app/src/run_pipeline.py \
   --raw-data /input/raw/zomato_rating_ml.csv \
   --geojson /input/raw/sydney.geojson \
@@ -148,22 +154,27 @@ docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp/home --tmpfs /tmp \
   --model-dir /work/models --examples-dir /work/examples
 ```
 
-Run prediction only with the saved model and one input file:
+### Prediction only
 
 ```bash
-PRED_DIR=$(mktemp -d /tmp/part_a-prediction.XXXXXX)
 docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp/home --tmpfs /tmp \
-  -v "$PART_A/models:/input/model:ro" \
-  -v "$PART_A/examples/normal_input.csv:/input/normal.csv:ro" \
-  -v "$PRED_DIR:/output" \
+  -v "$PWD/models:/input/model:ro" \
+  -v "$PWD/examples:/input/examples:ro" \
+  -v "$PWD/docker_run/predictions:/output" \
   3170205-part-a:v1.0 /app/src/predict.py \
-  --input /input/normal.csv \
+  --input /input/examples/normal_input.csv \
   --model /input/model/gradient_boosting_regression_pipeline.joblib \
+  --reference /input/examples/normal_reference.csv \
   --output /output/normal_predictions.csv
 ```
 
-The same prediction command accepts the missing-cost, unseen-subzone and missing-column example files. The measured local-versus-Docker maximum prediction difference is `0.0` with `atol=1e-10` and `rtol=0`.
+On Linux/WSL, if the generated files have ownership problems, run Compose with your user and group IDs:
+
+```bash
+PART_A_UID=$(id -u) PART_A_GID=$(id -g) docker compose run --rm pipeline
+PART_A_UID=$(id -u) PART_A_GID=$(id -g) docker compose run --rm predict
+```
 
 ## Limitations
 
-The data is historical and the allocation does not represent the current Sydney restaurant market. Coordinate screening uses available map and area evidence, so some coordinate uncertainty remains. The extreme rating bands contain limited examples, and model errors are larger for rare extreme ratings.
+The data is historical, so the findings do not describe Sydney restaurants today. Some locations remain uncertain, and there are few listings at the rating extremes. Feature importance and SHAP show what the model uses, not what causes a higher rating.
