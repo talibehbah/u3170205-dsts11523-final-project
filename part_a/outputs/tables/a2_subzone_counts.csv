@@ -1,0 +1,463 @@
+subzone,records
+CBD,131
+Surry Hills,76
+Chinatown,58
+Darlinghurst,56
+Parramatta,53
+Newtown,38
+Manly,36
+Hurstville,35
+Blacktown,35
+Penrith,33
+Bankstown,33
+Potts Point,32
+North Sydney,31
+Glebe,30
+Liverpool,29
+Randwick,27
+Bondi Beach,27
+Balmain,27
+Marrickville,27
+Chatswood,26
+Crows Nest,25
+Paddington,25
+Pyrmont,25
+Leichhardt,24
+Neutral Bay,24
+Cabramatta,24
+Campbelltown,23
+Mosman,22
+Alexandria,22
+Burwood,20
+Mona Vale,20
+The Rocks,20
+Lane Cove,19
+Cronulla,19
+Camden,18
+Mascot,18
+Campsie,18
+Chippendale,18
+Rockdale,17
+Dee Why,17
+Auburn,17
+Eastwood,17
+Baulkham Hills,16
+Fairfield,16
+Bondi Junction,16
+Caringbah,16
+Redfern,16
+Enmore,16
+Ultimo,16
+Circular Quay,16
+Maroubra,15
+Strathfield,15
+Bondi,14
+Hornsby,13
+Rozelle,13
+St Marys,13
+Five Dock,13
+Epping,13
+Waterloo,13
+Lidcombe,13
+Narrabeen,13
+Kingsford,13
+Penshurst,13
+Petersham,13
+Wahroonga,12
+Concord,12
+Dural,12
+Sans Souci,12
+Castle Hill,12
+Homebush,12
+"Macquarie Centre, Macquarie Park",12
+Lakemba,11
+Willoughby,11
+Katoomba,11
+Canley Heights,11
+Dulwich Hill,11
+"Hunter Connection, CBD",11
+Avalon,11
+Leura,11
+Erskineville,11
+Darling Harbour,11
+Turramurra,10
+Ashfield,10
+Camperdown,10
+Rosebery,10
+Padstow,10
+Collaroy,10
+Kogarah,10
+Miranda,10
+Annandale,10
+Botany Bay,10
+Gladesville,9
+Gymea,9
+Kirribilli,9
+North Ryde,9
+Coogee,9
+Cremorne,9
+Freshwater,9
+"Westfield Parramatta, Parramatta",9
+Brookvale,9
+Sylvania,9
+Drummoyne,9
+Newport,9
+Pennant Hills,9
+"Harbourside Shopping Centre, Darling Harbour",9
+Matraville,9
+St Leonards,8
+Barangaroo,8
+Brighton-Le-Sands,8
+Hunters Hill,8
+Kellyville,8
+Merrylands,8
+West Ryde,8
+Kingsgrove,8
+Double Bay,8
+Rouse Hill,8
+Belmore,8
+Lindfield,8
+Moorebank,8
+Ryde,7
+Arncliffe,7
+Richmond,7
+McMahons Point,7
+Jannali,7
+Frenchs Forest,7
+Springwood,7
+Croydon,7
+Summer Hill,7
+"Westfield Pitt Street Mall, CBD",7
+Beverly Hills,7
+Sutherland,7
+"Westfield Chatswood, Chatswood",7
+Bexley,7
+Blaxland,7
+Berowra,7
+"Top Ryde Shopping Centre, Ryde",7
+Macquarie Park,7
+Sydney Olympic Park,7
+Rose Bay,6
+"Castle Towers, Castle Hill",6
+Mount Druitt,6
+Revesby,6
+Milsons Point,6
+Waverley,6
+Woolloomooloo,6
+"Sussex Centre, Chinatown",6
+Windsor,6
+T1 Sydney International Airport,6
+Roseville,6
+"QVB, CBD",6
+Abbotsford,6
+Wetherill Park,6
+Ermington,6
+Menai,6
+Riverwood,6
+Seaforth,5
+Clovelly,5
+Engadine,5
+"Kensington Street, Chippendale",5
+"Westfield Sydney Central Plaza, CBD",5
+Bella Vista,5
+Gordon,5
+"Hurstville Central, Hurstville",5
+"World Square Shopping Centre, CBD",5
+Kensington,5
+Smithfield,5
+Earlwood,5
+T2 Sydney Domestic Airport,5
+"GPO Grand, CBD",5
+Chester Hill,5
+"Westfield Bondi Junction, Bondi Junction",5
+Rhodes,5
+Ingleburn,5
+Terrey Hills,5
+"Westfield Hornsby, Hornsby",5
+Rydalmere,5
+Artarmon,5
+Bronte,4
+Granville,4
+"Strathfield Plaza, Strathfield",4
+"The Star, Pyrmont",4
+St Ives,4
+Wooloware,4
+"Kogarah Town Centre, Kogarah",4
+Old Toongabbie,4
+"MLC Tower, CBD",4
+"Greenwood Plaza, North Sydney",4
+Stanmore,4
+Narellan,4
+T3 Sydney Domestic Airport,4
+Taren Point,4
+Riverstone,4
+Oatley,4
+Northmead,4
+Bonnyrigg,4
+"Prince Centre, Chinatown",4
+"Bankstown Central, Bankstown",4
+Darlington,4
+"Westfield Miranda, Miranda",4
+Woollahra,4
+"Bankstown Sports Club, Bankstown",4
+"Macarthur Square Shopping Centre, Campbeltown",4
+"Westfield Warringah Mall, Warringah",4
+Greenacre,4
+Kirrawee,4
+"The Rocks Centre, The Rocks",4
+Haberfield,3
+Vaucluse,3
+"Wintergarden, CBD",3
+Rushcutters Bay,3
+St Ives Shopping Village,3
+"David Jones Foodhall, CBD",3
+Guildford,3
+"Crown Square Plaza, Waterloo",3
+St. Peters,3
+"Cherrybrook Village Shopping Centre, Cherrybrook",3
+"Southgate Shopping Centre, Sylvania",3
+Balgowlah,3
+Glenbrook,3
+Cockle Bay Wharf,3
+"Mandarin Centre, Chatswood",3
+Silverwater,3
+"Central Station, Chinatown",3
+"Tramsheds, Harold Park",3
+"Westpoint Shopping Centre, Blacktown",3
+"Auburn Central, Auburn",3
+"Broadway Shopping Centre, Glebe",3
+Belfield,3
+"Central Park, Chippendale",3
+Newington,3
+"Westfield Burwood, Burwood",3
+Peakhurst,3
+Berala,3
+Beecroft,3
+Seven Hills,3
+"Centennial Plaza, Surry Hills",3
+Heathcote,3
+"Market City, Chinatown",3
+"Chatswood Chase, Chatswood",3
+"UNSW Campus, Kensington",2
+"Dixon House Food Court, CBD",2
+"Establishment, CBD",2
+"Circa Retail Shopping Centre, Bella Vista",2
+North Parramatta,2
+"Elizabeth Plaza, North Sydney",2
+"Capitol Square, Chinatown",2
+Little Bay,2
+"East Village Shopping Centre, Zetland",2
+Bellevue Hill,2
+"Lemon Grove Shopping Centre, Chatswood",2
+"Hotel Steyne, Manly",2
+Macquarie University,2
+The Cannery Rosebery,2
+"MLC Building, North Sydney",2
+"Myahgah Mews, Mosman",2
+"Colonial Centre, CBD",2
+Carlingford,2
+"Gordon Centre, Gordon",2
+"Chatswood Interchange, Chatswood",2
+"Forum Plaza, St Leonards",2
+"Food@259, CBD",2
+"Westfield Liverpool, Liverpool",2
+Workers Blacktown,2
+revesby workers',2
+"Cosmopolitan Centre, Double Bay",2
+"Westfield Eastgardens, Eastgardens",2
+"Ivy, CBD",2
+Meadowbank,2
+Girraween,2
+"Hilton Sydney, CBD",2
+Lugarno,2
+North Strathfield,2
+"Burwood Plaza, Burwood",2
+"The Russell Hotel, The Rocks",2
+North Rocks,2
+"Novotel Sydney Central, Chinatown",2
+Watsons Bay,2
+Como,2
+"Manning House, Cammperdown",2
+Macquarie Fields,2
+"Circular Quay Wharf, CBD",2
+Malabar,2
+Fairmont Resort Blue Mountains,2
+Bilpin,2
+"Roselands Shopping Centre, Roseland",2
+"Neeta City Shopping Centre, Fairfield",2
+"Chifley Plaza, CBD",2
+"Sydney Fish Market, Pyrmont",2
+"Castle Mall, The Hills",2
+"Parramatta Leagues Club, Parramatta",2
+Warriewood,2
+Kyle Bay,2
+"Marketplace, West Ryde",2
+"Pittwater Place, Mona Vale",2
+"Rockdale Shopping Plaza, Rockdale",2
+"Marrickville Metro Shopping Centre, Marrickville",2
+"Hotel CBD, CBD",2
+Palm Beach,2
+Breakfast Point,2
+"Moorebank Shopping Village, Moorebank",2
+"Lidcombe Shopping Centre, Lidcombe",2
+Cammeray,2
+"Stockland Shopping Centre, Balgowlah",2
+"The Galeries, CBD",2
+Canterbury,2
+Tradies Gymea,2
+"Wentworth Building, Newton",2
+Little Saigon Plaza,2
+"Le Sands Pavillion, Brighton-Le-Sands",2
+Kurnell,2
+"Pacific Square, Maroubra",2
+Wollstonecraft,2
+Quakers Hill,2
+Crowne Plaza Coogee,2
+"Shangri-la Hotel, The Rocks",2
+Northbridge,2
+"Surry Hills Shopping Village, Surry Hills",1
+Edgecliff,1
+Brooklyn,1
+Big Bear Shopping Centre,1
+"Stockland Merrylands Shopping Centre, Holroyd",1
+"Parra Mall, Parramatta",1
+"GPO Building, Gordon",1
+Pemulwuy Marketplace,1
+"The Entertainment Quarter, Moore Park",1
+"Nepean Village, Penrith",1
+Erskine Park,1
+"Parkside Plaza, Miranda",1
+"Wynyard Station, CBD",1
+"The Republic Hotel, CBD",1
+"Penrith Panthers, Penrith",1
+Minto,1
+Penrith RSL,1
+"Taiwanese Night Market, Eastwood",1
+"The York Hotel, CBD",1
+ParkRoyal Parramatta,1
+"Australia Square Food Court, CBD",1
+Curl Curl,1
+Casula,1
+"MarketPlace Leichhardt, Leichhardt",1
+Little Hartley,1
+"Fairfield RSL, Fairfield",1
+Blakehurst,1
+Sydney Airport,1
+Marsden Park Home,1
+"Town Hall Square, CBD",1
+"The Gateway Plaza, The Hills",1
+Pittwater,1
+Woronora,1
+"Park Hyatt, The Rocks",1
+"Harbour Rocks Hotel, The Rocks",1
+Pymble,1
+"Mayfair Plaza, Parramatta",1
+Naremburn,1
+Dee Why RSL Club,1
+"The Piazza, Sydney Olympic Park",1
+Meriton Dining Precinct Parramatta,1
+"Sheraton on the Park, CBD",1
+"The Strand Arcade, CBD",1
+Canley Vale,1
+"Mathews Arcade, Kensington",1
+"Stockland Wetherill Park Shopping Centre, Wetherill Park",1
+"Illawong Shopping Village, Illawong",1
+"Pullman Quay Grand Sydney Harbour, CBD",1
+Medlow Bath,1
+"Novotel Rockford, Darling Harbour",1
+"Lord Wolseley Hotel, Ultimo",1
+Yarrawarrah,1
+Oatlands,1
+"Carlingford Court Shopping Centre, Carlingford",1
+"InterContinental Sydney, CBD",1
+"Cabra-Vale Diggers, Canley Vale",1
+Primus Hotel,1
+"The Langham, CBD",1
+"Sir Stamford Circular Quay, The Rocks",1
+"Mercure Sydney International Airport, Mascot",1
+Panania,1
+"Regent Place Arcade, CBD",1
+"Rhodes Waterside, Rhodes",1
+"Oxford Square, Darlinghurst",1
+"Castlereagh Boutitque Hotel, CBD",1
+Minto Marketplace,1
+"Eastwood Shopping Centre, Eastwood",1
+"The Holiday Inn, Sydney Airport",1
+"Novotel Brighton, Brighton-Le-Sands",1
+"Chullora Marketplace, Greenacre",1
+Mount Victoria,1
+"Eastlakes Shopping Centre, Eastlakes",1
+Killara,1
+Chatswood Rsl,1
+"Stockland Shopping Centre, The Hills",1
+"Tower Square, North Sydney",1
+SOL Living Lifestyle Precinct,1
+"Rydges Airport Hotel, Sydney Airport",1
+Moore Park,1
+"Bangor Shopping Centre, Bangor",1
+"The Westin Sydney, CBD",1
+Kyeemagh,1
+"Westfield Hurstville, Hurstville",1
+"Coogee Pavilion, Coogee",1
+Novotel Sydney Olympic Park,1
+"Sofitel Sydney, CBD",1
+"The Quadrant, Ultimo",1
+"Centennial Parkland Dining, Moore Park",1
+"Stockland Square, Cammeray",1
+"Danks Street Shopping Plaza, Waterloo",1
+"Rydges North Sydney, North Sydney",1
+"The Sydney Boulevard Hotel, Darlinghurst",1
+Lithgow,1
+Art Gallery of New South Wales,1
+The Hills,1
+Manly Vale,1
+"Newington Marketplace, Newington",1
+Westfield Mount Druitt,1
+"Ravesi's Bondi, Bondi",1
+"Knightsbridge Shopping Centre, The Hills",1
+"Harbour Plaza, Chinatown",1
+"Ashfield Mall, Ashfield",1
+ArtHouse Hotel,1
+Monterey,1
+"QT Sydney, CBD",1
+"North Rocks Shopping Centre, North Rocks",1
+Beverley Park,1
+"Mercure Sydney, Ultimo",1
+The Greengate Hotel,1
+"Gateway, Circular Quay",1
+Kareela,1
+Glenrose Villge Shopping Centre,1
+Eastgardens,1
+"Darling Park, Darling Harbour",1
+"Hotel Sweeny's, CBD",1
+"Supa Centa, Moore Park",1
+Rouse Hill Town Centre,1
+"Bondi Pavilion, Bondi Beach",1
+"Birkenhead Point Shopping Centre, Drummoyne",1
+"Freshwater Village Plaza, Freshwater",1
+"Manly Wharf, Manly",1
+"Norwest Marketown, Baulkham",1
+Chullora,1
+"Holiday Inn Darling Harbour, Chinatown",1
+"The Quay, Chinatown",1
+"DFO Homebush, Homebush",1
+"Newport Village Arcade, Newport",1
+St Martins Tower,1
+Sofitel Sydney Darling Harbour,1
+Balgowlah RSL,1
+"Event Cinemas, CBD",1
+"MetCentre, CBD",1
+La Perouse,1
+"Sydney Central, Chinatown",1
+Woodpark,1
+"Fairfield Chase, Fairfield",1
+Oyster Bay,1
+"North Ryde RSL, North Ryde",1
+"Grace Hotel ,CBD",1
+Swissotel Sydney CBD,1
+"Eastgate, Bondi Junction",1
+Illawong,1
+"Northbridge Plaza, Northbridge",1
+"The Concourse, Chatswood",1
+"Dee Why Grand Shopping Centre, Dee Why",1
+"Q Station, Manly",1
