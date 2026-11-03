@@ -15,12 +15,15 @@ part_a/
 │       └── zomato_rating_ml.csv
 ├── notebooks/
 │   └── part_a_restaurant_analysis.ipynb
+├── examples/
+│   ├── normal_input.csv
+│   ├── missing_cost_input.csv
+│   └── unseen_subzone_input.csv
 ├── models/
 │   ├── gradient_boosting_regression_metadata.json
 │   └── gradient_boosting_regression_pipeline.joblib
 ├── outputs/
 │   ├── cleaned_analysis.csv
-│   ├── examples/
 │   ├── figures/
 │   ├── html/
 │   └── tables/
