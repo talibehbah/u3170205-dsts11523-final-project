@@ -10,7 +10,6 @@ venv/
 env/
 
 # Private settings
-.env
 .env.*
 !.env.example
 
