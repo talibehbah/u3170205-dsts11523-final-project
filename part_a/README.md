@@ -27,6 +27,12 @@ part_a/
 │   ├── figures/
 │   ├── html/
 │   └── tables/
+├── docker_run/
+│   ├── allocation/
+│   ├── outputs/
+│   ├── models/
+│   ├── examples/
+│   └── predictions/
 ├── src/
 │   ├── allocate_data.py
 │   ├── part_a_workflow.py
@@ -100,6 +106,21 @@ The requirements file records the tested Python package versions. The local work
 The tested local environment uses Python 3.14.7. Runtime packages are in `requirements.txt`; notebook packages are added in `requirements-notebook.txt`.
 
 ## Docker commands
+
+The Compose services provide the short demonstration commands. Run them from `part_a/`:
+
+```bash
+docker compose run --rm pipeline
+docker compose run --rm predict
+```
+
+Compose uses a default container user of `1000:1000`, so these commands need no Linux-specific setup on Docker Desktop. On Linux or WSL, `PART_A_UID=$(id -u) PART_A_GID=$(id -g)` can be set before the commands when host ownership requires it.
+
+The pipeline writes allocation files, outputs, models and examples under `docker_run/`. The prediction service uses the existing `models/` and `examples/` files and writes `docker_run/predictions/normal_predictions.csv`; it does not require the pipeline or raw data. Clear only the generated demonstration contents with:
+
+```bash
+python reset_docker_run.py
+```
 
 Build the standalone image from `part_a/`:
 

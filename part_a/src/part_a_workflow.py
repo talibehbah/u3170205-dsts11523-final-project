@@ -157,7 +157,12 @@ def ensure_verified_allocation(
     allocation_dir = Path(allocation_dir or part_a_dir / "data/allocated")
     if allocation_dir.exists() and not allocation_dir.is_dir():
         raise ValueError(f"Allocation path is not a directory: {allocation_dir}")
-    if not allocation_dir.exists() or not any(allocation_dir.iterdir()):
+    existing_entries = (
+        [path for path in allocation_dir.iterdir() if path.name != ".gitkeep"]
+        if allocation_dir.is_dir()
+        else []
+    )
+    if not allocation_dir.exists() or not existing_entries:
         for path in [raw_path, geo_path]:
             if not path.is_file():
                 raise FileNotFoundError(f"Required supplied input is missing: {path}")

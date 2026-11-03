@@ -19,6 +19,9 @@ env/
 .ruff_cache/
 .cache/
 
+# Docker Compose demonstration outputs
+/part_a/docker_run/
+
 # Operating system files
 .DS_Store
 Thumbs.db

@@ -411,7 +411,9 @@ def main():
     print(f"Allocated rows: {len(df)} | Rated rows: {len(split['rated'])} | Model seed: {manifest['model_seed']}")
     print(f"Regression selected by CV: {reg_winner}; test RMSE={reg_test.loc[reg_winner, 'RMSE']:.10f}; R2={reg_test.loc[reg_winner, 'R2']:.10f}")
     print(f"Classification selected by CV: {class_winner}; test macro-F1={class_test.loc[class_winner, 'macro_F1']:.10f}")
+    print(f"Saved outputs: {args.output_dir}")
     print(f"Saved model: {model_path}")
+    print(f"Saved examples: {args.examples_dir}")
 
 
 if __name__ == "__main__":
