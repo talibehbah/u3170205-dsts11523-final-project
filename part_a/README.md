@@ -10,7 +10,6 @@ part_a/
 │   ├── allocated/
 │   │   ├── allocation_manifest.json
 │   │   ├── student_restaurants_3170205.csv
-│   │   └── verification_code.txt
 │   └── raw/
 │       ├── sydney.geojson
 │       └── zomato_rating_ml.csv
@@ -20,6 +19,7 @@ part_a/
 │   ├── gradient_boosting_regression_metadata.json
 │   └── gradient_boosting_regression_pipeline.joblib
 ├── outputs/
+│   ├── cleaned_analysis.csv
 │   ├── examples/
 │   ├── figures/
 │   ├── html/
@@ -44,7 +44,7 @@ The notebook covers A1–A9:
 - regression and classification;
 - PCA, feature importance and SHAP.
 
-The notebook uses the allocated data and the model seed recorded in `allocation_manifest.json`. Its saved outputs show a shared stratified split of 1,642 training listings and 411 test listings.
+The notebook uses the allocated data and model seed `3170205` recorded in `allocation_manifest.json`. Its saved outputs show a shared stratified split of 1,642 training listings and 411 test listings.
 
 ## Selected models
 
@@ -80,7 +80,7 @@ cd part_a
 python src/predict.py --input outputs/examples/normal_input.csv --model models/gradient_boosting_regression_pipeline.joblib --output /tmp/part_a_predictions.csv
 ```
 
-The requirements file records the tested Python package versions.
+The requirements file records the tested Python package versions. The local workflow uses the notebook for analysis and the prediction script for model loading and prediction; it does not retrain the model during prediction.
 
 ## Limitations
 
