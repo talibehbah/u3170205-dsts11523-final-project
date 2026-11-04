@@ -1,0 +1,3 @@
+setting,size,overlap,chunks,min_chars,max_chars,mean_chars
+large,800,150,224,114,800,712.96875
+small,400,80,448,87,399,374.06919642857144
