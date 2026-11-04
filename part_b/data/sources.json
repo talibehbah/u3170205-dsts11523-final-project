@@ -1,0 +1,74 @@
+[
+  {
+    "doc_id": "energy_001",
+    "file": "5_bright_ideas_saving_energy_money.pdf",
+    "title": "5 bright ideas for saving energy and money in your home",
+    "publisher": "Australian Government, Department of Climate Change and Energy Efficiency",
+    "pages": 1,
+    "licence": "CC BY 4.0 (publisher text; exclusions apply)",
+    "source_url": "https://www.energy.gov.au/sites/default/files/5_bright_ideas_for_saving_energy_and_money_in_your_home.pdf",
+    "jurisdiction": "Australia",
+    "licence_url": "https://www.energy.gov.au/copyright",
+    "sha256": "222e4b48c276a445d0d30b652276f37a1b113090efe4b3f50cf0831e776fc858"
+  },
+  {
+    "doc_id": "energy_002",
+    "file": "seniors_guide_saving_energy.pdf",
+    "title": "Seniors guide to saving energy",
+    "publisher": "Australian Government, Department of Climate Change and Energy Efficiency",
+    "pages": 5,
+    "licence": "CC BY 4.0 (publisher text; exclusions apply)",
+    "source_url": "https://www.energy.gov.au/sites/default/files/seniors_guide_to_saving_energy.pdf",
+    "jurisdiction": "Australia",
+    "licence_url": "https://www.energy.gov.au/copyright",
+    "sha256": "0f57a52732a7cdab08036c2f7297fcf44d7c6e8dc8a63eafdadaa6f455eca811"
+  },
+  {
+    "doc_id": "energy_003",
+    "file": "act_heating_cooling_reverse_cycle_guide.pdf",
+    "title": "Heating and cooling your home: a guide to reverse cycle systems",
+    "publisher": "ACT Government, Sustainable Household Scheme",
+    "pages": 6,
+    "licence": "CC BY 4.0 (publisher text; exclusions apply)",
+    "source_url": "https://www.climatechoices.act.gov.au/__data/assets/pdf_file/0005/1862663/Sustainable-Household-Scheme-A-guide-to-reverse-cycle-systems.pdf",
+    "jurisdiction": "ACT",
+    "licence_url": "https://www.climatechoices.act.gov.au/copyright",
+    "sha256": "0386279c4769a91e90c696f9aac0b5ce990f3dfac50653e0e89de74c98acb13c"
+  },
+  {
+    "doc_id": "energy_004",
+    "file": "autumn_energy_saving_guide.pdf",
+    "title": "Autumn",
+    "publisher": "Australian Government, Department of Climate Change and Energy Efficiency",
+    "pages": 6,
+    "licence": "CC BY 4.0 (publisher text; exclusions apply)",
+    "source_url": "https://www.energy.gov.au/sites/default/files/autumn.pdf",
+    "jurisdiction": "Australia",
+    "licence_url": "https://www.energy.gov.au/copyright",
+    "sha256": "d3d022b3262f1be1548e5b1c479e8668f40401c372ba4b2cdadf50af139c9b88"
+  },
+  {
+    "doc_id": "energy_005",
+    "file": "spring_energy_saving_guide.pdf",
+    "title": "Spring",
+    "publisher": "Australian Government, Department of Climate Change and Energy Efficiency",
+    "pages": 6,
+    "licence": "CC BY 4.0 (publisher text; exclusions apply)",
+    "source_url": "https://www.energy.gov.au/sites/default/files/spring_guide.pdf",
+    "jurisdiction": "Australia",
+    "licence_url": "https://www.energy.gov.au/copyright",
+    "sha256": "907e53f31e09f0bfab7ad1364d4da680e5d5a8f23bc780a934e7f8fcb3bb713f"
+  },
+  {
+    "doc_id": "energy_006",
+    "file": "guide_australian_energy_statistics_2026.pdf",
+    "title": "Guide to the Australian Energy Statistics 2026",
+    "publisher": "Australian Government, Department of Climate Change, Energy, the Environment and Water, 2026",
+    "pages": 31,
+    "licence": "CC BY 4.0 (publisher text; exclusions apply)",
+    "source_url": "https://www.energy.gov.au/sites/default/files/Guide_to_the_Australian_Energy_Statistics_2026.pdf",
+    "jurisdiction": "Australia",
+    "licence_url": "https://www.energy.gov.au/copyright",
+    "sha256": "5813386a7d5bc3258b636f5e2079baafc724a423393f08e8805a331f97fc8738"
+  }
+]
