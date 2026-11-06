@@ -28,8 +28,14 @@ with st.sidebar:  # Keep this operation within its context.
             st.session_state.demo_step = step + 1  # Advance after the button is pressed.
         else:  # Handle the alternative case.
             st.info('No further recorded demo messages. Clear the conversation to restart.')  # Do not invent extra demo output.
-    st.markdown('[Source documents](https://www.energy.gov.au/)')  # Link to the main publisher.
-    examples = ['Hi', 'What proportion of an average household energy bill can hot water represent?', 'What is my exact electricity bill for next month?']  # Use examples recorded during the pipeline.
+    st.markdown('[Energy.gov.au](https://www.energy.gov.au/) · [ACT Climate Choices](https://www.climatechoices.act.gov.au/)')  # Link to the two source publishers.
+    examples = [
+        'What proportion of an average household energy bill can hot water represent?',
+        'What is my exact electricity bill for next month?',
+        'According to the ACT guide, how does a reverse-cycle heating system heat a home?',
+        'What share of household energy use can appliances account for?',
+        'Which household products can use standby power?',
+    ]  # Offer three additional source-supported questions, including an ACT example.
     for number, example in enumerate(examples):  # Create one button for each example.
         if st.button(example, key=f'example_{number}'):  # Send the selected example as a question.
             st.session_state.pending = example  # Send button questions through the same app engine.

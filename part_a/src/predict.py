@@ -100,15 +100,20 @@ def main():
     parser.add_argument("--reference", type=Path, help="Optional CSV with record_id and actual_rating for display")
     args = parser.parse_args()
 
-    frame = pd.read_csv(args.input, dtype={"record_id": "string"})
-    actual_ratings = load_reference_ratings(frame, args.reference) if args.reference else None
-    model = joblib.load(args.model)
-    predictions = predict_with_pipeline(frame, model, REQUIRED_COLUMNS)
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    prediction_frame = pd.DataFrame({"prediction": predictions})
-    prediction_frame.to_csv(args.output, index=False)
-    print_predictions(frame, predictions, args.output, actual_ratings)
+    try:
+        frame = pd.read_csv(args.input, dtype={"record_id": "string"})
+        actual_ratings = load_reference_ratings(frame, args.reference) if args.reference else None
+        model = joblib.load(args.model)
+        predictions = predict_with_pipeline(frame, model, REQUIRED_COLUMNS)
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        prediction_frame = pd.DataFrame({"prediction": predictions})
+        prediction_frame.to_csv(args.output, index=False)
+        print_predictions(frame, predictions, args.output, actual_ratings)
+    except (OSError, ValueError) as error:
+        print(f"Prediction error: {error}", file=sys.stderr)
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
