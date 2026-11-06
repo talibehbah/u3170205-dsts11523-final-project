@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    image: 3170205-part-b:v1.0
+    # WSL Ollama is listening on the WSL host loopback interface.
+    network_mode: host
+    environment:
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://localhost:11434}
+      CHAT_MODEL: ${CHAT_MODEL:-qwen2.5:3b}
+      EMBED_MODEL: ${EMBED_MODEL:-nomic-embed-text}
+      USE_RECORDED: ${USE_RECORDED:-1}

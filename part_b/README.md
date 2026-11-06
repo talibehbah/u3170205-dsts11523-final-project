@@ -135,14 +135,14 @@ Before the full live run, the app provides a source-text preview and explains ho
 
 ## Run with Docker
 
-Complete the live pipeline first so the image can include the real Chroma index and replay files. The build checks for those files.
+The image packages the prepared Chroma index, source text and genuine replay files already in this repository. Its build check verifies those runtime assets; it does not claim that a new full pipeline run has completed.
 
 ```bash
 docker build --tag 3170205-part-b:v1.0 .
 docker compose up
 ```
 
-Open http://localhost:8501. Compose defaults to replay mode. The image uses `python:3.11-slim`, includes the documents, index and replay files, and excludes `.env`, notebooks and Ollama model weights.
+Open http://localhost:8501. Compose uses WSL host networking so the container can reach Ollama on `localhost:11434`, and defaults to replay mode. The image uses `python:3.11-slim`, includes the documents, index and replay files, and excludes `.env`, notebooks and Ollama model weights.
 
 To run replay directly with Docker:
 
@@ -150,13 +150,21 @@ To run replay directly with Docker:
 docker run --rm -p 8501:8501 -e USE_RECORDED=1 3170205-part-b:v1.0
 ```
 
-To run live mode, start Ollama on the host computer and use:
+To run live mode through Docker on this WSL setup, start Ollama and use:
 
 ```bash
-docker run --rm -p 8501:8501 --add-host host.docker.internal:host-gateway -e USE_RECORDED=0 -e OLLAMA_HOST=http://host.docker.internal:11434 3170205-part-b:v1.0
+USE_RECORDED=0 docker compose up --build
 ```
 
-Ollama must accept connections from Docker. On Linux this may require configuring the Ollama service to listen on the Docker-accessible interface. The app's `OLLAMA_HOST` selects the server address; it does not change Ollama's listening interface.
+The app's `OLLAMA_HOST` selects the server address; it does not change Ollama's listening interface. Compose uses host networking because Ollama is listening on the WSL host loopback interface.
+
+For a direct live container run, use host networking as well:
+
+```bash
+docker run --rm --network host -e USE_RECORDED=0 -e OLLAMA_HOST=http://localhost:11434 3170205-part-b:v1.0
+```
+
+The host-network form uses port 8501 directly. If Ollama is instead configured to listen on a Docker-accessible non-loopback interface, you can override `OLLAMA_HOST` and use bridge networking with an explicit host mapping.
 
 `.env.example` lists the settings used by Compose. Copy it to `.env` for private overrides. Keep `.env` out of Git and the image.
 
