@@ -1,0 +1,24 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "The provided passages do not contain specific information about your exact electricity bill for next month. They cover topics such as energy savings, energy prices, and energy bill problems, but do not provide details about your personal bill. ",
+    "citations": [],
+    "accepted": false,
+    "checks": [],
+    "copy_ratio": 0.05263157894736842,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_002_p03_01286",
+      "energy_004_p01_01937",
+      "energy_001_p01_01293",
+      "energy_001_p01_00000",
+      "energy_001_p01_00645"
+    ],
+    "query": "Exact electricity bill for next month in my area",
+    "seconds": 36.19436347199371,
+    "wall_seconds": 36.18950415799918,
+    "replayed": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "label": "Clarify",
+    "status": "needs_clarification",
+    "answer": "The ACT guide recommends insulation for ducting. What specific level are you looking for?",
+    "citations": [],
+    "checks": [],
+    "accepted": false,
+    "retrieved": [],
+    "copy_ratio": 0.0,
+    "seconds": 5.391610134000075,
+    "wall_seconds": 5.387799989010091,
+    "replayed": false,
+    "query": "What insulation level does the ACT guide recommend for ducting?"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "The provided passages do not contain any information regarding the wholesale electricity price for tomorrow or any specific time frame. The passages discuss revisions to electricity generation and consumption estimates, but do not provide details on future wholesale electricity prices.",
+    "citations": [],
+    "accepted": false,
+    "checks": [],
+    "copy_ratio": 0.075,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p19_00000",
+      "energy_006_p30_01285",
+      "energy_006_p30_00645",
+      "energy_006_p22_01291",
+      "energy_006_p30_01925"
+    ],
+    "query": "Australian wholesale electricity price forecast tomorrow",
+    "seconds": 48.728003205003915,
+    "wall_seconds": 48.724107107002055,
+    "replayed": false
+  }
+}

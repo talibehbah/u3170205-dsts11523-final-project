@@ -1,0 +1,48 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "Households should consult an expert to find out what's best for their home, climate, and individual circumstances when considering insulation installation.",
+    "citations": [
+      {
+        "chunk_id": "energy_004_p02_02571",
+        "quote": "Start by doing some research about insulation and installation options; then talk to an expert to find out what's best for your home, climate and individual circumstances."
+      },
+      {
+        "chunk_id": "energy_004_p02_01924",
+        "quote": "It's important to have insulation installed safely according to Australian standards and by someone with expert knowledge."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Start by doing some research about insulation and installation options; then talk to an expert to find out what's best for your home, climate and individual circumstances.",
+        "similarity": 1.0,
+        "chunk_id": "energy_004_p02_02571",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "It's important to have insulation installed safely according to Australian standards and by someone with expert knowledge.",
+        "similarity": 0.32558139534883723,
+        "chunk_id": "energy_004_p02_01924",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.38095238095238093,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_004_p02_02571",
+      "energy_004_p02_01924",
+      "energy_002_p05_00000",
+      "energy_004_p02_00000",
+      "energy_002_p04_00000"
+    ],
+    "query": "who should households consult for insulation installation in Australia",
+    "seconds": 54.10226158000296,
+    "wall_seconds": 54.09822873999656,
+    "replayed": false
+  }
+}

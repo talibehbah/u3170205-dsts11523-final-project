@@ -1,0 +1,37 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "According to the ACT guide, a reverse-cycle heating system heats a home by extracting heat energy from outside ambient air and transferring this energy into your home in the form of heating. This is achieved with a heat pump, which uses a compressor, expansion valve, and heat exchangers to absorb and transfer this heat energy into your house. When cooling is needed, the heating cycle simply works in reverse – giving the system its name of a 'reverse cycle system'.",
+    "citations": [
+      {
+        "chunk_id": "energy_003_p01_00639",
+        "quote": "A reverse cycle heating system can heat your house quickly and easily and will cost less to run than gas heating or other electric heating systems. Reverse cycle systems are efficient as they extract heat energy from outside ambient air and transfer this energy into your home in the form of heating, rather than directly heating the air (like a resistance heater would)."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "A reverse cycle heating system can heat your house quickly and easily and will cost less to run than gas heating or other electric heating systems. Reverse cycle systems are efficient as they extract heat energy from outside ambient air and transfer this energy into your home in the form of heating, rather than directly heating the air (like a resistance heater would).",
+        "similarity": 1.0,
+        "chunk_id": "energy_003_p01_00639",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.375,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_003_p01_00639",
+      "energy_003_p01_00000",
+      "energy_003_p05_01286",
+      "energy_003_p02_00000",
+      "energy_003_p01_01282"
+    ],
+    "query": "How does a reverse-cycle heating system work in an ACT home?",
+    "seconds": 60.57644005100883,
+    "wall_seconds": 60.5715304910118,
+    "replayed": false
+  }
+}

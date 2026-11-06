@@ -1,0 +1,59 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "Standby power can account for more than 10% of your household electricity use. Household products that can use standby power include microwaves, televisions, and gaming consoles.",
+    "citations": [
+      {
+        "chunk_id": "energy_002_p02_01920",
+        "quote": "the en- ergy and water efficiency star rating labels on the machine. Use appliances efficiently Washing clothes with cold water can save up to 10 times more energy than a warm wash. By making simple changes you can reduce costs. Reduce standby power Many appliances use power when left on, even if not in use. This can account for 3% of household electricity consumption, so most can be switched off at the power point. Note: Do not switch off fridges, freezers, security and medical equipment. Lighting Lighting uses around 10% of the average household electricity budget. Use natural light If it’s light outside, open the curtains or blinds rather than switching on a light. Lighter coloured furnishings and reflective surfaces also reduce the need for artificial lighting. Use lights efficiently"
+      },
+      {
+        "chunk_id": "energy_001_p01_01293",
+        "quote": "Using appliances wisely 'Standby power' used by products like microwaves, televisions and gaming consoles can account for 10% of your electricity bill. If it's got a little light or clock - it's using power. Running costs can be reduced by turning off appliances at the wall when they are not in use, getting rid of any additional fridges and freezers that are not needed, and drying clothes on the line rather than the dryer."
+      },
+      {
+        "chunk_id": "energy_001_p01_00645",
+        "quote": "Using appliances wisely 'Standby power' used by products like microwaves, televisions"
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "the en- ergy and water efficiency star rating labels on the machine. Use appliances efficiently Washing clothes with cold water can save up to 10 times more energy than a warm wash. By making simple changes you can reduce costs. Reduce standby power Many appliances use power when left on, even if not in use. This can account for 3% of household electricity consumption, so most can be switched off at the power point. Note: Do not switch off fridges, freezers, security and medical equipment. Lighting Lighting uses around 10% of the average household electricity budget. Use natural light If it’s light outside, open the curtains or blinds rather than switching on a light. Lighter coloured furnishings and reflective surfaces also reduce the need for artificial lighting. Use lights efficiently",
+        "similarity": 1.0,
+        "chunk_id": "energy_002_p02_01920",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "Using appliances wisely 'Standby power' used by products like microwaves, televisions and gaming consoles can account for 10% of your electricity bill. If it's got a little light or clock - it's using power. Running costs can be reduced by turning off appliances at the wall when they are not in use, getting rid of any additional fridges and freezers that are not needed, and drying clothes on the line rather than the dryer.",
+        "similarity": 1.0,
+        "chunk_id": "energy_001_p01_01293",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "Using appliances wisely 'Standby power' used by products like microwaves, televisions",
+        "similarity": 1.0,
+        "chunk_id": "energy_001_p01_00645",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.23076923076923078,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_002_p02_01920",
+      "energy_001_p01_01293",
+      "energy_001_p01_00645",
+      "energy_004_p01_01293",
+      "energy_002_p02_01276"
+    ],
+    "query": "household products that use standby power, alternatives to reduce energy consumption in standby mode, standby power usage comparison table, benefits of turning off electronics when not in use, standby power consumption calculator, energy-efficient standby power devices comparison, how to identify if",
+    "seconds": 82.01628841900674,
+    "wall_seconds": 82.01350473701314,
+    "replayed": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "I could not verify an answer in the retrieved documents.",
+    "citations": [],
+    "accepted": false,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "There are many types of insulation available and their suitability depends on where you live, the type of roof, and whether you need to keep winter heat in or summer heat out or both.",
+        "similarity": 1.0,
+        "chunk_id": "energy_004_p02_02571",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "There are many types of insulation available and their suitability depends on where you live, the type of roof, and whether you need to keep winter heat in or summer heat out or both.",
+        "similarity": 0.6739130434782609,
+        "chunk_id": "energy_004_p02_01924",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.2714285714285714,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_004_p02_02571",
+      "energy_004_p02_01924",
+      "energy_004_p02_00000",
+      "energy_001_p01_01933",
+      "energy_004_p01_01293"
+    ],
+    "query": "factors affecting insulation suitability",
+    "seconds": 34.70757461700123,
+    "wall_seconds": 34.70155808600248,
+    "replayed": false
+  }
+}

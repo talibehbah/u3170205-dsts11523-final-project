@@ -1,0 +1,24 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "The provided passages do not contain any information regarding the current bank account balance of an energy retailer. They cover topics such as energy bill problems, energy balance, and information for renters and landlords, but do not discuss the balance or account details of energy retailers.",
+    "citations": [],
+    "accepted": false,
+    "checks": [],
+    "copy_ratio": 0.08695652173913043,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_002_p03_01924",
+      "energy_002_p04_00639",
+      "energy_002_p03_01286",
+      "energy_006_p15_01283",
+      "energy_002_p05_00000"
+    ],
+    "query": "current bank account balance energy retailer Australia personal information check",
+    "seconds": 58.7303521510039,
+    "wall_seconds": 58.72630516100617,
+    "replayed": false
+  }
+}

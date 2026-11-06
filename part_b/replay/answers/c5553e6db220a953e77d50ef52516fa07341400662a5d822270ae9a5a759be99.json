@@ -1,0 +1,37 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "According to the ACT guide, the 'H2' rating suits Canberra winters. The guide recommends looking for 'H2' CoP2 units which are well suited to Canberra’s winters.",
+    "citations": [
+      {
+        "chunk_id": "energy_003_p03_01911",
+        "quote": "Smaller systems have excellent efficiency. Look for ‘H2’ CoP2 which means the unit is well suited to Canberra’s winters"
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Smaller systems have excellent efficiency. Look for ‘H2’ CoP2 which means the unit is well suited to Canberra’s winters",
+        "similarity": 1.0,
+        "chunk_id": "energy_003_p03_01911",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.15384615384615385,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_003_p04_00643",
+      "energy_003_p03_01911",
+      "energy_003_p02_00642",
+      "energy_003_p06_00000",
+      "energy_003_p04_01923"
+    ],
+    "query": "ACT guide Canberra winter energy rating suitability",
+    "seconds": 42.57131420400401,
+    "wall_seconds": 42.56766143599816,
+    "replayed": false
+  }
+}

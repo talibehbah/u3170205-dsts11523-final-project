@@ -1,0 +1,24 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "needs_clarification",
+    "answer": "The provided passages do not specifically mention the rating that suits Canberra winters. They discuss energy efficiency ratings for reverse cycle systems, but do not provide information about which rating is best for Canberra's winter climate.",
+    "citations": [],
+    "accepted": false,
+    "checks": [],
+    "copy_ratio": 0.08333333333333333,
+    "consistent": true,
+    "label": "Clarify",
+    "retrieved": [
+      "energy_003_p04_01923",
+      "energy_003_p06_00000",
+      "energy_003_p04_01281",
+      "energy_003_p05_01286",
+      "energy_003_p05_00647"
+    ],
+    "query": "ACT winter energy rating guide",
+    "seconds": 41.94966358000238,
+    "wall_seconds": 41.94586272300512,
+    "replayed": false
+  }
+}

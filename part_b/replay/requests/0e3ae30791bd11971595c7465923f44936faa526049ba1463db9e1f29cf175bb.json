@@ -1,0 +1,88 @@
+{
+  "origin": "ollama_live",
+  "endpoint": "/api/chat",
+  "request": {
+    "model": "qwen2.5:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Label the main subject of the supplied passage with one topic, up to five exact terms, and one exact evidence quote. Topic meanings: heating_cooling covers heating or cooling rooms, insulation and draught-proofing; hot_water covers heating water, showers and hot-water systems; appliances covers household appliances and their energy ratings; statistics covers national energy datasets, definitions, production, consumption and trade; other covers passages whose main subject does not fit those categories."
+      },
+      {
+        "role": "user",
+        "content": "1 5 bright ideas for saving energy and money in your home | energy.gov.au 5 bright ideas for saving energy and money in your home As power prices rise, many of us are looking for ways to use less energy at home. The good news is there are many simple, no-cost things you can do right now. By trying some of these ideas and making a few changes to everyday habits, you could save money and help the environment without sacrificing comfort. Minimising hot water use Hot water is responsible for around 25% of the average household energy bill. Ways to reduce this include washing clothes in cold water and waiting until there is a full load, only running the dishwasher when it's full, fitting a low-flow showerhead (it will pay for itself in no time) and keeping showers short. Choosing efficient"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "description": "The main subject of the passage.",
+          "enum": [
+            "heating_cooling",
+            "hot_water",
+            "appliances",
+            "statistics",
+            "other"
+          ],
+          "title": "Topic",
+          "type": "string"
+        },
+        "terms": {
+          "description": "Exact phrases from the passage; an empty list is allowed, but empty strings are not.",
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Terms",
+          "type": "array"
+        },
+        "evidence": {
+          "description": "One exact quote copied from the supplied passage.",
+          "maxLength": 350,
+          "minLength": 12,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "terms",
+        "evidence"
+      ],
+      "title": "Metadata",
+      "type": "object"
+    },
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 3170205,
+      "num_ctx": 8192,
+      "num_predict": 900
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-11-05T18:22:43.867738437Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"topic\": \"hot_water\",\n  \"terms\": [\"hot water\", \"energy bill\", \"efficient appliances\"],\n  \"evidence\": \"Hot water is responsible for around 25% of the average household energy bill.\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6415649679,
+    "load_duration": 1183406,
+    "prompt_eval_count": 271,
+    "prompt_eval_cached_count": 94,
+    "prompt_eval_duration": 3197147000,
+    "eval_count": 50,
+    "eval_duration": 3202751000
+  },
+  "seconds": 6.417752139997901,
+  "model_info": {
+    "model": "qwen2.5:3b",
+    "parameter_size": "3.1B",
+    "digest": "49cc1c2b0c1159c0f8111fd6d3ddf748313545cc511c468404d0336dd4de85dd"
+  }
+}

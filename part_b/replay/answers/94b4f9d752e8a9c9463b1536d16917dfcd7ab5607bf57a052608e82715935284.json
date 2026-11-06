@@ -1,0 +1,17 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "label": "Clarify",
+    "status": "needs_clarification",
+    "answer": "",
+    "citations": [],
+    "checks": [],
+    "accepted": false,
+    "retrieved": [],
+    "copy_ratio": 0.0,
+    "seconds": 2.7801272700016852,
+    "wall_seconds": 2.775247539000702,
+    "replayed": false,
+    "query": "What is the current bank account balance of my energy retailer?"
+  }
+}

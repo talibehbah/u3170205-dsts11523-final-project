@@ -1,0 +1,24 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "The provided passages do not contain any information about solar battery rebates or any specific information about what solar battery rebate one can claim in 2035. The texts focus on the Australian Energy Statistics and do not provide details about solar battery rebates or future policies.",
+    "citations": [],
+    "accepted": false,
+    "checks": [],
+    "copy_ratio": 0.08695652173913043,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p18_01933",
+      "energy_006_p30_01285",
+      "energy_006_p19_00000",
+      "energy_006_p22_00000",
+      "energy_006_p30_00645"
+    ],
+    "query": "solar battery rebate 2035 Australia eligibility and amount for households in 2035 solar battery rebate eligibility and amount 2035 solar battery rebate 2035 Australia solar battery rebate 2035 eligibility and amount solar battery rebate 2035 Australia solar battery rebate 2035 eligibility and amount",
+    "seconds": 55.30555986899708,
+    "wall_seconds": 55.30135047000658,
+    "replayed": false
+  }
+}

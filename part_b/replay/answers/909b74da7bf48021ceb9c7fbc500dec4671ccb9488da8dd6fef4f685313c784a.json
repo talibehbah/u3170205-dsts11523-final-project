@@ -1,0 +1,32 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "I could not verify an answer in the retrieved documents.",
+    "citations": [],
+    "accepted": false,
+    "checks": [
+      {
+        "type": "not found",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of energy statistics for Australia, to support decision making and international reporting, and to help understand how our energy supply and use is changing. It is updated each year and consists of detailed data on historical energy consumption; production and trade statistics; and energy balances. It covers all types of energy and all parts of the economy.",
+        "similarity": 0.48655913978494625,
+        "chunk_id": "energy_006_p03_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.10714285714285714,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p03_00000",
+      "energy_006_p07_00000",
+      "energy_006_p09_00000",
+      "energy_006_p12_00000",
+      "energy_006_p31_00000"
+    ],
+    "query": "classification of energy information in Australian Energy Statistics dataset",
+    "seconds": 81.65851501299767,
+    "wall_seconds": 81.65505737399508,
+    "replayed": false
+  }
+}

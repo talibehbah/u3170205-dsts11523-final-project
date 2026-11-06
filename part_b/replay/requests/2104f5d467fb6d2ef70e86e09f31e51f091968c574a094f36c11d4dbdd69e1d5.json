@@ -1,0 +1,84 @@
+{
+  "origin": "ollama_live",
+  "endpoint": "/api/chat",
+  "request": {
+    "model": "qwen2.5:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Label the passage with topic, terms (up to five exact phrases), and evidence (one exact quote). Topics: heating_cooling, hot_water, appliances, statistics, other."
+      },
+      {
+        "role": "user",
+        "content": "to reduce the reporting required by businesses. The data sources and methods outlined in the following sections are the current data sources and methods used in the AES. Over time, these may change as new and improved data and information sources become available, other sources are discontinued when estimation techniques are further developed, and as the market itself changes. Accordingly, historical data series may be compiled using different sources and methods. Energy production sources Coal State-level saleable black coal production data in physical units are sourced from state governments and the Department of Industry, Science and Resources estimates, as published in the Resources and Energy Quarterly . These are converted to energy units using the conversions in the Units and"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "enum": [
+            "heating_cooling",
+            "hot_water",
+            "appliances",
+            "statistics",
+            "other"
+          ],
+          "title": "Topic",
+          "type": "string"
+        },
+        "terms": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Terms",
+          "type": "array"
+        },
+        "evidence": {
+          "maxLength": 350,
+          "minLength": 12,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "terms",
+        "evidence"
+      ],
+      "title": "Metadata",
+      "type": "object"
+    },
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 3170205,
+      "num_ctx": 8192,
+      "num_predict": 900
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-11-05T00:41:53.913111721Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n\"topic\": \"heating_cooling\",\n\"terms\": [\"coal production\", \"state-level data\", \"industry science resources\"],\n\"evidence\": \"Coal State-level saleable black coal production data in physical units are sourced from state governments and the Department of Industry, Science and Resources estimates, as published in the Resources and Energy Quarterly .\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8694484039,
+    "load_duration": 1709740,
+    "prompt_eval_count": 182,
+    "prompt_eval_cached_count": 45,
+    "prompt_eval_duration": 3629053000,
+    "eval_count": 73,
+    "eval_duration": 5052519000
+  },
+  "seconds": 8.696535837999363,
+  "model_info": {
+    "model": "qwen2.5:3b",
+    "parameter_size": "3.1B",
+    "digest": "49cc1c2b0c1159c0f8111fd6d3ddf748313545cc511c468404d0336dd4de85dd"
+  }
+}

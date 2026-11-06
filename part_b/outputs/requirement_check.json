@@ -1,0 +1,59 @@
+{
+  "requirements": [
+    {
+      "task": "B1",
+      "state": "implemented",
+      "evidence": "README problem, users and five questions"
+    },
+    {
+      "task": "B2",
+      "state": "tested",
+      "evidence": "55 pages; 133488 cleaned characters; exact gold quote audit"
+    },
+    {
+      "task": "B3",
+      "state": "tested",
+      "evidence": "Two page-bounded chunk settings and chunk_comparison.csv"
+    },
+    {
+      "task": "B4",
+      "state": "needs_local_Ollama",
+      "evidence": "Three prompts, validation, field scores, class scores, confusion matrices and frozen prompt implemented"
+    },
+    {
+      "task": "B5",
+      "state": "needs_local_Ollama",
+      "evidence": "Nomic embeddings, Chroma persistence and both filter examples implemented"
+    },
+    {
+      "task": "B6",
+      "state": "BM25_tested_dense_hybrid_need_Ollama",
+      "evidence": "BM25, dense and RRF(k=60) implementations"
+    },
+    {
+      "task": "B7",
+      "state": "BM25_measured_full_grid_needs_Ollama",
+      "evidence": "24 answerable and 6 unanswerable questions"
+    },
+    {
+      "task": "B8",
+      "state": "implemented",
+      "evidence": "Model routing, four reply labels, checked citations, three-turn memory and strict replay"
+    },
+    {
+      "task": "B9",
+      "state": "needs_local_Ollama_and_human_review",
+      "evidence": "Answer evaluator and five-answer review export implemented"
+    },
+    {
+      "task": "B10",
+      "state": "configured_not_Docker_tested",
+      "evidence": "python:3.11-slim, port 8501, corpus/index/replay COPY rules, no .env or model weights"
+    }
+  ],
+  "active_reference_path": "gold/questions_corrected.json",
+  "human_question_review_complete": false,
+  "human_metadata_review_complete": true,
+  "full_pipeline_recordings_present": false,
+  "docker_execution_tested_here": false
+}

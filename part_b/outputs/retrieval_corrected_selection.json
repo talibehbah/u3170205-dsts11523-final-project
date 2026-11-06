@@ -1,0 +1,12 @@
+{
+  "selected": {
+    "setting": "large",
+    "method": "dense",
+    "filtered": true
+  },
+  "selection_rule": "highest MRR, then hit@5, hit@3 and hit@1; ties prefer large chunks, dense then BM25 then hybrid, then filtered",
+  "before_mrr": 0.6979166666666666,
+  "after_mrr": 0.65625,
+  "configuration_changed": false,
+  "note": "Corrected source quotations were scored against saved ranked results; original retrieval_summary.csv was preserved."
+}

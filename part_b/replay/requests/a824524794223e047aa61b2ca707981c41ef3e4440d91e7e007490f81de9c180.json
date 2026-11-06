@@ -1,0 +1,84 @@
+{
+  "origin": "ollama_live",
+  "endpoint": "/api/chat",
+  "request": {
+    "model": "qwen2.5:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Label the passage with topic, terms (up to five exact phrases), and evidence (one exact quote). Topics: heating_cooling, hot_water, appliances, statistics, other."
+      },
+      {
+        "role": "user",
+        "content": "2 Seniors guide to saving energy Hot water Heating water accounts for around 15%–27% of household energy use. Get the temperature right The recommended setting for thermostats is 60°C for storage hot water systems and no more than 50°C on instantane- ous systems. Give your hot water a holiday If away for more than a week, turning off your storage hot water system saves money and energy. When turning it back on, allow time for the water to become hot enough to kill any bacteria that may have grown. The water must remain above 60°C for at least 35 minutes before you can safely use it. It could take several hours to reach this temperature. Don’t use the shower to warm up Staying in the shower uses up to 20 times as much energy as getting out and standing under two heat lamps. Install a"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "enum": [
+            "heating_cooling",
+            "hot_water",
+            "appliances",
+            "statistics",
+            "other"
+          ],
+          "title": "Topic",
+          "type": "string"
+        },
+        "terms": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Terms",
+          "type": "array"
+        },
+        "evidence": {
+          "maxLength": 350,
+          "minLength": 12,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "terms",
+        "evidence"
+      ],
+      "title": "Metadata",
+      "type": "object"
+    },
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 3170205,
+      "num_ctx": 8192,
+      "num_predict": 900
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-11-05T00:41:15.86847946Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"topic\": \"heating_cooling\",\n  \"terms\": [\"hot_water\", \"appliances\", \"statistics\", \"other\"],\n  \"evidence\": \"Hot water accounts for around 15%–27% of household energy use.\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7970757161,
+    "load_duration": 1323411,
+    "prompt_eval_count": 232,
+    "prompt_eval_cached_count": 45,
+    "prompt_eval_duration": 4026013000,
+    "eval_count": 56,
+    "eval_duration": 3934658000
+  },
+  "seconds": 7.973056531000111,
+  "model_info": {
+    "model": "qwen2.5:3b",
+    "parameter_size": "3.1B",
+    "digest": "49cc1c2b0c1159c0f8111fd6d3ddf748313545cc511c468404d0336dd4de85dd"
+  }
+}

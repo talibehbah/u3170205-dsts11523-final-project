@@ -1,0 +1,48 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "Historical Australian energy statistics can use different data sources or methods due to revisions and changes in data availability. The passage mentions that the introduction of NGERS led to the discontinuation of the Fuel and Electricity Survey (FES), which was the primary data source prior to NGERS. The text also states that the AES can be revised to correct errors or to account for changes in estimation techniques, which can sometimes create structural breaks in existing data series. This indicates that the use of different data sources or methods is a result of changes in the primary data source and the need to revise and update the data to ensure accuracy. Additionally, the passage mentions that the AES uses a variety of data sources including facility level reporting from NGERS, the Australian Petroleum Statistics (APS), and datasets and estimates from other Australian and state government agencies. This variety of data sources contributes to the flexibility and adaptability of the Australian Energy Statistics.",
+    "citations": [
+      {
+        "chunk_id": "energy_006_p17_00000",
+        "quote": "Prior to the introduction of NGERS, the primary data source for the AES was the Fuel and Electricity Survey (FES) compiled by ABARES, and its predecessors. The FES was a nationwide annual survey of around 1,400 energy users and producers, and asked questions on the quantity of fuels and electricity they produced and consumed. The survey respondents represented around 60 per cent of total Australian energy consumption. With the introduction of NGERS, survey year 2008 –09 became the final year that the FES was conducted. The FES was discontinued following the establishment of NGERS to reduce the reporting required by businesses."
+      },
+      {
+        "chunk_id": "energy_006_p30_00000",
+        "quote": "Revisions Revisions are made to the AES to update the data in previous years. These revisions ensure that the AES presents an accurate picture of Australian energy production and use, including in historical periods. Often a revision will reflect changes in source d ata, such as the NGERS or APS. The AES can also be revised to correct errors or to account for changes in estimation techniques. Estimation methods are regularly reviewed due to changes in data availability or because of broader structural changes within industries. When new estimation methods are implemented , these can sometimes create structural breaks in existing data series. To reduce the impact of structural breaks, new estimation methods are usually applied or"
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Prior to the introduction of NGERS, the primary data source for the AES was the Fuel and Electricity Survey (FES) compiled by ABARES, and its predecessors. The FES was a nationwide annual survey of around 1,400 energy users and producers, and asked questions on the quantity of fuels and electricity they produced and consumed. The survey respondents represented around 60 per cent of total Australian energy consumption. With the introduction of NGERS, survey year 2008 –09 became the final year that the FES was conducted. The FES was discontinued following the establishment of NGERS to reduce the reporting required by businesses.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p17_00000",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "Revisions Revisions are made to the AES to update the data in previous years. These revisions ensure that the AES presents an accurate picture of Australian energy production and use, including in historical periods. Often a revision will reflect changes in source d ata, such as the NGERS or APS. The AES can also be revised to correct errors or to account for changes in estimation techniques. Estimation methods are regularly reviewed due to changes in data availability or because of broader structural changes within industries. When new estimation methods are implemented , these can sometimes create structural breaks in existing data series. To reduce the impact of structural breaks, new estimation methods are usually applied or",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p30_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.07407407407407407,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p17_00000",
+      "energy_006_p30_00000",
+      "energy_006_p03_00000",
+      "energy_006_p07_00000",
+      "energy_006_p07_00643"
+    ],
+    "query": "historical Australian energy statistics data sources methods differences",
+    "seconds": 100.18518027399841,
+    "wall_seconds": 100.18192032899242,
+    "replayed": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "label": "Clarify",
+    "status": "needs_clarification",
+    "answer": "Are you asking about sealing gaps or installing weatherstripping around door frames?",
+    "citations": [],
+    "checks": [],
+    "accepted": false,
+    "retrieved": [],
+    "copy_ratio": 0.0,
+    "seconds": 4.809771018000902,
+    "wall_seconds": 4.805753062988515,
+    "replayed": false,
+    "query": "How do I reduce draughts around doors in my home?"
+  }
+}

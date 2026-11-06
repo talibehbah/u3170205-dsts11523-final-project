@@ -1,0 +1,17 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "label": "Clarify",
+    "status": "needs_clarification",
+    "answer": "Please provide the model and manufacturer of your air conditioner.",
+    "citations": [],
+    "checks": [],
+    "accepted": false,
+    "retrieved": [],
+    "copy_ratio": 0.0,
+    "seconds": 5.411749146995135,
+    "wall_seconds": 5.407901856000535,
+    "replayed": false,
+    "query": "What is the serial number of my air conditioner model and manufacturer?"
+  }
+}

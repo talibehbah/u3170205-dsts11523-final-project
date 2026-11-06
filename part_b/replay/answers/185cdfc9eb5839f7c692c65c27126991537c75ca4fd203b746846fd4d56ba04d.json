@@ -1,0 +1,17 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "label": "Chat",
+    "status": "answered",
+    "answer": "",
+    "citations": [],
+    "checks": [],
+    "accepted": false,
+    "retrieved": [],
+    "copy_ratio": 0.0,
+    "seconds": 2.938886903997627,
+    "wall_seconds": 2.933882954996079,
+    "replayed": false,
+    "query": "why is ventilation important in rooms"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "energy.gov.au",
+    "citations": [
+      {
+        "chunk_id": "energy_006_p03_00000",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of energy statistics for Australia to support decision making and international reporting, and to help understand how our energy supply and use is changing. It is updated each year and consists of detailed data on historical energy consumption; production and trade statistics; and energy balances. It covers all types of energy and all parts of the economy. This Guide to the Australian Energy Statistics aims to increase the understanding, transparency and accessibility of the AES dataset."
+      },
+      {
+        "chunk_id": "energy_006_p07_00000",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy. It provides information on energy supply and use in Australia, to support decision making in government, industry and more broadly. AES data is also used to meet annual international energy reporting obligations and support the calculation of greenhouse gas emissions. The AES provides detailed statistics and balances of energy consumption, production and trade; by state and territory, fuel and industry; in energy content units and volume or mass units."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of energy statistics for Australia to support decision making and international reporting, and to help understand how our energy supply and use is changing. It is updated each year and consists of detailed data on historical energy consumption; production and trade statistics; and energy balances. It covers all types of energy and all parts of the economy. This Guide to the Australian Energy Statistics aims to increase the understanding, transparency and accessibility of the AES dataset.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p03_00000",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy. It provides information on energy supply and use in Australia, to support decision making in government, industry and more broadly. AES data is also used to meet annual international energy reporting obligations and support the calculation of greenhouse gas emissions. The AES provides detailed statistics and balances of energy consumption, production and trade; by state and territory, fuel and industry; in energy content units and volume or mass units.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p07_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 1.0,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p30_00000",
+      "energy_006_p03_00000",
+      "energy_006_p07_00000",
+      "energy_006_p26_00000",
+      "energy_006_p17_00000"
+    ],
+    "query": "Who publishes the Australian Energy Statistics guide? search first, never invent factual energy questions, including personal, current, future and out-of-corpus questions, set reply to an empty string, write no more than 60 words, use clarify only when the question itself is genuinely ambiguous or a",
+    "seconds": 75.37165316000755,
+    "wall_seconds": 75.36728108799434,
+    "replayed": false
+  }
+}

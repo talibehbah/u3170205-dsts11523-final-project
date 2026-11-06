@@ -1,0 +1,46 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "I could not verify an answer in the retrieved documents.",
+    "citations": [],
+    "accepted": false,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy. It provides information on energy supply and use in Australia, to support decision making in government, industry and more broadly.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p07_00000",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "The AES provides detailed data on historical energy consumption; production and trade statistics; and energy balances. It covers all types of energy and all parts of the economy. This Guide to the Australian Energy Statistics aims to increase the understanding, transparency and accessibility of the AES dataset. It contains information on the publication tables, definitions and concepts, data sources and methodology, conversion factors, confidentiality and revisions.",
+        "similarity": 0.5007974481658692,
+        "chunk_id": "energy_006_p03_00000",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "Industry classifications in the AES generally follow the 2006 edition of the Australian and New Zealand Standard Industry Classification (ANZSIC). However, to better represent energy flows throughout the economy and for consistency with international energy statistics conventions, the AES uses a modified ANZSIC classification structure. This structure contains additional classes in some industries, particularly energy intensive industries, and it aggregates energy use in other classes where appropriate.",
+        "similarity": 0.5464949928469242,
+        "chunk_id": "energy_006_p12_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.40229885057471265,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p07_00000",
+      "energy_006_p03_00000",
+      "energy_006_p09_00000",
+      "energy_006_p31_00000",
+      "energy_006_p12_00000"
+    ],
+    "query": "Australian Energy Statistics dataset classification",
+    "seconds": 48.69571671800804,
+    "wall_seconds": 48.691663930003415,
+    "replayed": false
+  }
+}

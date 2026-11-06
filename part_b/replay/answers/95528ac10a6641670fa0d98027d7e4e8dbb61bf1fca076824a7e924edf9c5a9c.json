@@ -1,0 +1,48 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "Household appliances can account for up to one third of your energy bill, according to the information provided in the passages.",
+    "citations": [
+      {
+        "chunk_id": "energy_001_p01_00645",
+        "quote": "Household appliances can account for up to one third of your energy bill."
+      },
+      {
+        "chunk_id": "energy_001_p01_01293",
+        "quote": "Using appliances wisely 'Standby power' used by products like microwaves, televisions and gaming consoles can account for 10% of your electricity bill."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Household appliances can account for up to one third of your energy bill.",
+        "similarity": 1.0,
+        "chunk_id": "energy_001_p01_00645",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "Using appliances wisely 'Standby power' used by products like microwaves, televisions and gaming consoles can account for 10% of your electricity bill.",
+        "similarity": 1.0,
+        "chunk_id": "energy_001_p01_01293",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.5714285714285714,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_001_p01_00645",
+      "energy_002_p02_01920",
+      "energy_001_p01_01293",
+      "energy_002_p02_01276",
+      "energy_006_p21_02571"
+    ],
+    "query": "share of household energy use by appliances",
+    "seconds": 54.82263390200387,
+    "wall_seconds": 54.81927969001117,
+    "replayed": false
+  }
+}

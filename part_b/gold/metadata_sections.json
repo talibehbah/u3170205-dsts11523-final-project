@@ -1,0 +1,107 @@
+[
+  {
+    "chunk_id": "energy_001_p01_00000",
+    "topic": "hot_water",
+    "terms": ["Hot water"],
+    "evidence": "Hot water is responsible for around 25% of the average household energy bill.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_001_p01_00645",
+    "topic": "appliances",
+    "terms": ["Energy Rating Label"],
+    "evidence": "Household appliances can account for up to one third of your energy bill.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_001_p01_01933",
+    "topic": "heating_cooling",
+    "terms": ["Draught-proofing"],
+    "evidence": "Draught-proofing is a cheap and easy way to keep your home comfortable and save up to a quarter of your heating and cooling costs.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_002_p01_00000",
+    "topic": "other",
+    "terms": ["retirement"],
+    "evidence": "Lifestyle and energy-use patterns change as you move into retirement.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_002_p01_00633",
+    "topic": "heating_cooling",
+    "terms": ["Heating and cooling"],
+    "evidence": "Up to 50% of home energy can be used by cooling and/or heating, depending on the climate zone.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_003_p01_00639",
+    "topic": "heating_cooling",
+    "terms": ["Reverse cycle systems"],
+    "evidence": "Reverse cycle systems are efficient as they extract heat energy from outside ambient air and transfer this energy into your home in the form of heating",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_003_p01_01282",
+    "topic": "heating_cooling",
+    "terms": ["CoP"],
+    "evidence": "This process results in efficiencies of between 250-600%.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_005_p01_00641",
+    "topic": "hot_water",
+    "terms": ["hot water"],
+    "evidence": "Set instantaneous hot water systems to no more than 50 degrees Celsius.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_005_p01_01926",
+    "topic": "appliances",
+    "terms": ["fridge"],
+    "evidence": "Running your fridge too cold uses excess energy, increases running costs, and decreases its potential lifespan.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_002_p02_00000",
+    "topic": "hot_water",
+    "terms": ["Hot water"],
+    "evidence": "Heating water accounts for around 15%–27% of household energy use.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_002_p02_01276",
+    "topic": "appliances",
+    "terms": ["Energy Rating Label"],
+    "evidence": "The Energy Rating Label shows you how efficient a particular appliance is—the more stars the better.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_005_p02_00000",
+    "topic": "other",
+    "terms": ["garden"],
+    "evidence": "Spring is the perfect time to start a vegie garden for your household.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_006_p07_00000",
+    "topic": "statistics",
+    "terms": ["AES"],
+    "evidence": "The AES provides detailed statistics and balances of energy consumption, production and trade;",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_006_p17_00646",
+    "topic": "statistics",
+    "terms": ["data"],
+    "evidence": "Accordingly, historical data series may be compiled using different sources and methods.",
+    "human_reviewed": true
+  },
+  {
+    "chunk_id": "energy_006_p06_00641",
+    "topic": "statistics",
+    "terms": ["Total final energy consumption"],
+    "evidence": "Total final energy consumption - a measure of the total energy consumed within the economy",
+    "human_reviewed": true
+  }
+]

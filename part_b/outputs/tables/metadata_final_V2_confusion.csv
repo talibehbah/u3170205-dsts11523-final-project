@@ -1,0 +1,6 @@
+actual,heating_cooling,hot_water,appliances,statistics,other,invalid
+heating_cooling,0,0,0,0,0,4
+hot_water,0,0,0,0,0,3
+appliances,0,0,1,0,0,2
+statistics,0,0,0,0,0,3
+other,0,0,0,0,0,2

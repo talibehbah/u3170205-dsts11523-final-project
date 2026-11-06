@@ -1,0 +1,84 @@
+{
+  "origin": "ollama_live",
+  "endpoint": "/api/chat",
+  "request": {
+    "model": "qwen2.5:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Label the passage with topic, terms (up to five exact phrases), and evidence (one exact quote). Topics: heating_cooling, hot_water, appliances, statistics, other."
+      },
+      {
+        "role": "user",
+        "content": "1 Seniors guide to saving energy Seniors guide to saving energy About this guide Lifestyle and energy-use patterns change as you move into retirement. Managing energy bills can be challenging, particularly if you’re on a fixed income such as a pension. This guide explains how to reduce bills by changing your energy use and by choosing the most suitable contract. It includes ways to manage payments and what to do if you’re having difficulties or are faced with disconnection. There are resources for homeowners, renters and landlords. Making some of these changes can save money, energy and water as well as making your home more comfortable.. Ways to save The following free and low cost ideas are a good way to reduce energy use. See Rebates to check if assistance is availa- ble. Landlords,"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "enum": [
+            "heating_cooling",
+            "hot_water",
+            "appliances",
+            "statistics",
+            "other"
+          ],
+          "title": "Topic",
+          "type": "string"
+        },
+        "terms": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Terms",
+          "type": "array"
+        },
+        "evidence": {
+          "maxLength": 350,
+          "minLength": 12,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "terms",
+        "evidence"
+      ],
+      "title": "Metadata",
+      "type": "object"
+    },
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 3170205,
+      "num_ctx": 8192,
+      "num_predict": 900
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-11-05T00:40:22.042913689Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"topic\": \"heating_cooling\",\n  \"terms\": [\"energy use\", \"energy bills\", \"fixed income\", \"energy savings\", \"comfortable home\"],\n  \"evidence\": \"Managing energy bills can be challenging, particularly if you’re on a fixed income such as a pension.\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7782490465,
+    "load_duration": 1272614,
+    "prompt_eval_count": 206,
+    "prompt_eval_cached_count": 45,
+    "prompt_eval_duration": 3473349000,
+    "eval_count": 65,
+    "eval_duration": 4291895999
+  },
+  "seconds": 7.784358466999947,
+  "model_info": {
+    "model": "qwen2.5:3b",
+    "parameter_size": "3.1B",
+    "digest": "49cc1c2b0c1159c0f8111fd6d3ddf748313545cc511c468404d0336dd4de85dd"
+  }
+}

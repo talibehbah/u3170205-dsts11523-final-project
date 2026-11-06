@@ -1,0 +1,48 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "The suitability of insulation depends on several factors including where you live, the type of roof, and whether you need to keep winter heat in or summer heat out. Other factors include the climate and individual circumstances of your home. Additionally, insulation effectiveness can be affected by the types of insulation available and their installation according to Australian standards. ",
+    "citations": [
+      {
+        "chunk_id": "energy_004_p02_02571",
+        "quote": "There are many types of insulation available and their suitability depends on where you live, the type of roof, and whether you need to keep winter heat in or summer heat out or both."
+      },
+      {
+        "chunk_id": "energy_004_p02_01924",
+        "quote": "There are many types of insulation available and their suitability depends on where you live, the type of roof, and whether you need to keep winter heat in or summer heat out or both."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "There are many types of insulation available and their suitability depends on where you live, the type of roof, and whether you need to keep winter heat in or summer heat out or both.",
+        "similarity": 1.0,
+        "chunk_id": "energy_004_p02_02571",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "There are many types of insulation available and their suitability depends on where you live, the type of roof, and whether you need to keep winter heat in or summer heat out or both.",
+        "similarity": 0.6739130434782609,
+        "chunk_id": "energy_004_p02_01924",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.3220338983050847,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_004_p02_02571",
+      "energy_004_p02_01924",
+      "energy_004_p02_00000",
+      "energy_001_p01_01933",
+      "energy_004_p01_01293"
+    ],
+    "query": "factors affecting insulation suitability",
+    "seconds": 56.47888582099404,
+    "wall_seconds": 56.474738619988784,
+    "replayed": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "I could not verify an answer in the retrieved documents.",
+    "citations": [],
+    "accepted": false,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Running your fridge too cold uses excess energy, increases running costs, and decreases its potential lifespan. Avoid turning on second fridges unless needed and consider getting rid of additional fridges and freezers to save money and energy.",
+        "similarity": 1.0,
+        "chunk_id": "energy_005_p01_01926",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "The recommended setting for thermostats is 60°C for storage hot water systems and no more than 50°C on instantane-ous systems.",
+        "similarity": 0.35797665369649806,
+        "chunk_id": "energy_005_p01_01926",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "When turning it back on, allow time for the water to become hot enough to kill any bacteria that may have grown. The water must remain above 60°C for at least 35 minutes before you can safely use it. It could take several hours to reach this temperature.",
+        "similarity": 0.22714681440443213,
+        "chunk_id": "energy_005_p01_01926",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.375,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_001_p01_01933",
+      "energy_005_p01_01926",
+      "energy_002_p02_00000",
+      "energy_004_p02_02571",
+      "energy_006_p16_00000"
+    ],
+    "query": "recommended freezer temperature range in Australia",
+    "seconds": 27.600674931003596,
+    "wall_seconds": 27.59794864000287,
+    "replayed": false
+  }
+}

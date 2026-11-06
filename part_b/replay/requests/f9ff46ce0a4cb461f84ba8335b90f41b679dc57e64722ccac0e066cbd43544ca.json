@@ -1,0 +1,84 @@
+{
+  "origin": "ollama_live",
+  "endpoint": "/api/chat",
+  "request": {
+    "model": "qwen2.5:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Label the passage with topic, terms (up to five exact phrases), and evidence (one exact quote). Topics: heating_cooling, hot_water, appliances, statistics, other."
+      },
+      {
+        "role": "user",
+        "content": "their best and reduce bills. • Check the filter on your air conditioner and clean it to manufacturer’s instructions to keep it working more efficiently—it will use less energy and save you money. Dust ceiling fans before turning them on to avoid spreading dust around the house. • Check the thermostat on your storage hot water system to ensure it’s set to above 60 degrees Celsius to prevent growth of harmful bacteria. Don't overheat the water as this wastes energy. Set instantaneous hot water systems to no more than 50 degrees Celsius. Insulate pipes to limit heat loss. • Take shorter, cooler showers where possible to save on water and energy. You can install a simple timer to act as a reminder for your household. • Wash clothes in cold water on the eco setting if possible. Washing in hot"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "enum": [
+            "heating_cooling",
+            "hot_water",
+            "appliances",
+            "statistics",
+            "other"
+          ],
+          "title": "Topic",
+          "type": "string"
+        },
+        "terms": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Terms",
+          "type": "array"
+        },
+        "evidence": {
+          "maxLength": 350,
+          "minLength": 12,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "terms",
+        "evidence"
+      ],
+      "title": "Metadata",
+      "type": "object"
+    },
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 3170205,
+      "num_ctx": 8192,
+      "num_predict": 900
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-11-05T00:41:00.322108758Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"topic\": \"heating_cooling\",\n  \"terms\": [\"air conditioner\", \"ceiling fans\", \"storage hot water system\", \"instantaneous hot water systems\", \"pipes\"],\n  \"evidence\": \"Check the thermostat on your storage hot water system to ensure it’s set to above 60 degrees Celsius to prevent growth of harmful bacteria. Don't overheat the water as this wastes energy. Set instantaneous hot water systems to no more than 50 degrees Celsius.\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10250927685,
+    "load_duration": 1470254,
+    "prompt_eval_count": 211,
+    "prompt_eval_cached_count": 45,
+    "prompt_eval_duration": 3586562000,
+    "eval_count": 103,
+    "eval_duration": 6653421000
+  },
+  "seconds": 10.252962323999782,
+  "model_info": {
+    "model": "qwen2.5:3b",
+    "parameter_size": "3.1B",
+    "digest": "49cc1c2b0c1159c0f8111fd6d3ddf748313545cc511c468404d0336dd4de85dd"
+  }
+}

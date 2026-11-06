@@ -1,0 +1,84 @@
+{
+  "origin": "ollama_live",
+  "endpoint": "/api/chat",
+  "request": {
+    "model": "qwen2.5:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Label the passage with topic, terms (up to five exact phrases), and evidence (one exact quote). Topics: heating_cooling, hot_water, appliances, statistics, other."
+      },
+      {
+        "role": "user",
+        "content": "Guide to the Australian Energy Statistics energy.gov.au 1 About the Australian Energy Statistics The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy. It provides information on energy supply and use in Australia, to support decision making in government, industry and more broadly. AES data is also used to meet annual international energy reporting obligations and support the calculation of greenhouse gas emissions. The AES provides detailed statistics and balances of energy consumption, production and trade; by state and territory, fuel and industry; in energy content units and volume or mass units. Concepts, definitions and presentation align as closely as"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "enum": [
+            "heating_cooling",
+            "hot_water",
+            "appliances",
+            "statistics",
+            "other"
+          ],
+          "title": "Topic",
+          "type": "string"
+        },
+        "terms": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Terms",
+          "type": "array"
+        },
+        "evidence": {
+          "maxLength": 350,
+          "minLength": 12,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "terms",
+        "evidence"
+      ],
+      "title": "Metadata",
+      "type": "object"
+    },
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 3170205,
+      "num_ctx": 8192,
+      "num_predict": 900
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-11-05T00:41:45.215170222Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n\"topic\": \"heating_cooling\",\n\"terms\": [\"energy consumption\", \"production\", \"trade\"],\n\"evidence\": \"It provides information on energy supply and use in Australia, to support decision making in government, industry and more broadly.\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 7876105383,
+    "load_duration": 1968649,
+    "prompt_eval_count": 185,
+    "prompt_eval_cached_count": 45,
+    "prompt_eval_duration": 3693364000,
+    "eval_count": 54,
+    "eval_duration": 4169100999
+  },
+  "seconds": 7.878642972000307,
+  "model_info": {
+    "model": "qwen2.5:3b",
+    "parameter_size": "3.1B",
+    "digest": "49cc1c2b0c1159c0f8111fd6d3ddf748313545cc511c468404d0336dd4de85dd"
+  }
+}

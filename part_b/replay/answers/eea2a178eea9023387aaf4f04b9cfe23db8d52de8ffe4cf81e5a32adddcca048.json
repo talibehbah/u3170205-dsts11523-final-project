@@ -1,0 +1,48 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "50°C",
+    "citations": [
+      {
+        "chunk_id": "energy_005_p01_00641",
+        "quote": "Set instantaneous hot water systems to no more than 50 degrees Celsius."
+      },
+      {
+        "chunk_id": "energy_002_p02_00000",
+        "quote": "The recommended setting for thermostats is 60°C for storage hot water systems and no more than 50°C on instantane- ous systems."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Set instantaneous hot water systems to no more than 50 degrees Celsius.",
+        "similarity": 1.0,
+        "chunk_id": "energy_005_p01_00641",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "The recommended setting for thermostats is 60°C for storage hot water systems and no more than 50°C on instantane- ous systems.",
+        "similarity": 1.0,
+        "chunk_id": "energy_002_p02_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 1.0,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_002_p02_00000",
+      "energy_006_p18_00647",
+      "energy_006_p22_00000",
+      "energy_005_p01_01284",
+      "energy_005_p01_00641"
+    ],
+    "query": "suggested temperature limit for instantaneous hot water systems in Australia energy documents temperature limit instantaneous hot water systems Australia energy documents temperature limit instantaneous hot water systems Australia energy documents temperature limit instantaneous hot water systems in",
+    "seconds": 53.96677491501032,
+    "wall_seconds": 53.96282403099758,
+    "replayed": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "The Australian Energy Statistics (AES) dataset measures energy supply and use in Australia, covering all types of energy and all parts of the economy. It provides detailed statistics and balances of energy consumption, production and trade; by state and territory, fuel and industry; in energy content units and volume or mass units.",
+    "citations": [
+      {
+        "chunk_id": "energy_006_p07_00000",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p07_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.5192307692307693,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p07_00000",
+      "energy_006_p03_00000",
+      "energy_006_p16_00000",
+      "energy_006_p24_00000",
+      "energy_006_p30_00000"
+    ],
+    "query": "Australian Energy Statistics dataset measures what metrics and data points?",
+    "seconds": 31.867311841997434,
+    "wall_seconds": 31.86353904599673,
+    "replayed": false
+  }
+}

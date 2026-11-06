@@ -1,0 +1,70 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "The recommended temperature range for the freezer is between minus 15 to minus 18 degrees Celsius.",
+    "citations": [
+      {
+        "chunk_id": "energy_005_p01_01926",
+        "quote": "Running your fridge too cold uses excess energy, increases running costs, and decreases its potential lifespan. Avoid turning on second fridges unless needed and consider getting rid of additional fridges and freezers to save money and energy."
+      },
+      {
+        "chunk_id": "energy_005_p01_01926",
+        "quote": "The recommended setting for thermostats is 60°C for storage hot water systems and no more than 50°C on instantane-ous systems."
+      },
+      {
+        "chunk_id": "energy_005_p01_01926",
+        "quote": "Give your hot water a holiday If away for more than a week, turning off your storage hot water system saves money and energy. When turning it back on, allow time for the water to become hot enough to kill any bacteria that may have grown. The water must remain above 60°C for at least 35 minutes before you can safely use it. It could take several hours to reach this temperature."
+      },
+      {
+        "chunk_id": "energy_005_p01_01926",
+        "quote": "Don’t use the shower to warm up Staying in the shower uses up to 20 times as much energy as getting out and standing under two heat lamps. Install a"
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Running your fridge too cold uses excess energy, increases running costs, and decreases its potential lifespan. Avoid turning on second fridges unless needed and consider getting rid of additional fridges and freezers to save money and energy.",
+        "similarity": 1.0,
+        "chunk_id": "energy_005_p01_01926",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "The recommended setting for thermostats is 60°C for storage hot water systems and no more than 50°C on instantane-ous systems.",
+        "similarity": 0.35797665369649806,
+        "chunk_id": "energy_005_p01_01926",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "Give your hot water a holiday If away for more than a week, turning off your storage hot water system saves money and energy. When turning it back on, allow time for the water to become hot enough to kill any bacteria that may have grown. The water must remain above 60°C for at least 35 minutes before you can safely use it. It could take several hours to reach this temperature.",
+        "similarity": 0.24439918533604887,
+        "chunk_id": "energy_005_p01_01926",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "Don’t use the shower to warm up Staying in the shower uses up to 20 times as much energy as getting out and standing under two heat lamps. Install a",
+        "similarity": 0.3552123552123552,
+        "chunk_id": "energy_005_p01_01926",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.375,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_001_p01_01933",
+      "energy_005_p01_01926",
+      "energy_002_p02_00000",
+      "energy_004_p02_02571",
+      "energy_006_p16_00000"
+    ],
+    "query": "recommended freezer temperature range in Australia",
+    "seconds": 72.34242031999747,
+    "wall_seconds": 72.33893111700309,
+    "replayed": false
+  }
+}

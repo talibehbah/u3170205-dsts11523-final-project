@@ -1,0 +1,84 @@
+{
+  "origin": "ollama_live",
+  "endpoint": "/api/chat",
+  "request": {
+    "model": "qwen2.5:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Label the passage with topic, terms (up to five exact phrases), and evidence (one exact quote). Topics: heating_cooling, hot_water, appliances, statistics, other."
+      },
+      {
+        "role": "user",
+        "content": "2 Spring | energy.gov.au Spring in the garden It’s a wonderful time of year to re-emerge into the garden, and enjoy time outdoors. As well as getting stuck into planting and pruning, Spring offers an opportunity to do maintenance on the exterior of your home and ensure bushfire precautions are in place. Home grown and community gardens Spring is the perfect time to start a vegie garden for your household. Seeds and seedlings are plentiful and ready for planting, and the warm weather offers the perfect growing conditions to start off those yummy summer greens, beans, and corn. By growing your own you’ll help your household make healthy choices while reducing the amount of energy used in producing and transporting your food. First time gardeners and those living in apartments short on"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "enum": [
+            "heating_cooling",
+            "hot_water",
+            "appliances",
+            "statistics",
+            "other"
+          ],
+          "title": "Topic",
+          "type": "string"
+        },
+        "terms": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Terms",
+          "type": "array"
+        },
+        "evidence": {
+          "maxLength": 350,
+          "minLength": 12,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "terms",
+        "evidence"
+      ],
+      "title": "Metadata",
+      "type": "object"
+    },
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 3170205,
+      "num_ctx": 8192,
+      "num_predict": 900
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-11-05T00:41:37.334967549Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"topic\": \"heating_cooling\",\n  \"terms\": [\"energy\", \"garden\", \"growing conditions\", \"energy used\", \"transporting food\"],\n  \"evidence\": \"By growing your own you’ll help your household make healthy choices while reducing the amount of energy used in producing and transporting your food.\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9158814926,
+    "load_duration": 1823409,
+    "prompt_eval_count": 202,
+    "prompt_eval_cached_count": 45,
+    "prompt_eval_duration": 4124194999,
+    "eval_count": 71,
+    "eval_duration": 5021671000
+  },
+  "seconds": 9.161466778000431,
+  "model_info": {
+    "model": "qwen2.5:3b",
+    "parameter_size": "3.1B",
+    "digest": "49cc1c2b0c1159c0f8111fd6d3ddf748313545cc511c468404d0336dd4de85dd"
+  }
+}

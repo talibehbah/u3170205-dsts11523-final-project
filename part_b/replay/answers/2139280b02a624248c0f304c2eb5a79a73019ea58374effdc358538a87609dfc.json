@@ -1,0 +1,17 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "label": "Clarify",
+    "status": "needs_clarification",
+    "answer": "",
+    "citations": [],
+    "checks": [],
+    "accepted": false,
+    "retrieved": [],
+    "copy_ratio": 0.0,
+    "seconds": 3.1769126750004943,
+    "wall_seconds": 3.173302106006304,
+    "replayed": false,
+    "query": "solar battery rebate for 2035 in australia?"
+  }
+}

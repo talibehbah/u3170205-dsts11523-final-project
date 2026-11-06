@@ -1,0 +1,39 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "I could not verify an answer in the retrieved documents.",
+    "citations": [],
+    "accepted": false,
+    "checks": [
+      {
+        "type": "not found",
+        "quote": "Block the gap at the bottom of doors to the outside with a brush or hinged flap draught-stopper and fill the gaps around doors with the foam strips available from a hardware store. For the inside of the door, you can use a sand-filled or fabric 'sausage' draught-stopper.",
+        "similarity": 0.36049382716049383,
+        "chunk_id": "energy_004_p02_00637",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "Draught-proofing is one of the cheapest and easiest ways to keep your home warm and comfy as well as save energy and money. In fact, draught-proofing can save up to a quarter of your heating bills. Draughts can occur anywhere where there are gaps letting cold air in or warm air escape. Look for",
+        "similarity": 1.0,
+        "chunk_id": "energy_004_p02_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.15,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_004_p02_00637",
+      "energy_004_p02_01283",
+      "energy_002_p01_01270",
+      "energy_001_p01_01933",
+      "energy_004_p02_00000"
+    ],
+    "query": "how to reduce draughts around doors",
+    "seconds": 85.47235460599768,
+    "wall_seconds": 85.46767303699744,
+    "replayed": false
+  }
+}
