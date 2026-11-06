@@ -9,7 +9,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import geopandas as gpd
 from scipy.stats import spearmanr
 from sklearn.base import BaseEstimator, RegressorMixin, TransformerMixin
 from sklearn.compose import ColumnTransformer
@@ -27,7 +26,6 @@ from sklearn.pipeline import Pipeline
 from sklearn.model_selection import GridSearchCV, StratifiedKFold, train_test_split
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
-from shapely.ops import unary_union
 
 NUMERIC_COLUMNS = ["cost", "lat", "lng"]
 FEATURE_COLUMNS = ["cost", "cuisine", "type", "subzone", "lat", "lng"]
@@ -367,6 +365,9 @@ def rating_band_labels(series):
 
 def make_coordinate_review(df, suburbs_source):
     """Match coordinates and apply the existing documented locality screen."""
+    import geopandas as gpd
+    from shapely.ops import unary_union
+
     review = df[["record_id", "title", "subzone", "lat", "lng", "coordinate_quality"]].copy()
     review["decision"] = "pending"
     review["evidence"] = "Awaiting spatial and subzone review"
