@@ -2,7 +2,7 @@
 import os  # Read mode overrides from the sidebar.
 from pathlib import Path  # Keep paths independent of the launch folder.
 import streamlit as st  # Draw the chat interface.
-from src.common import ROOT, read_json, settings, fingerprint  # Share saved app settings.
+from src.common import ROOT, ACTIVE_GOLD_PATH, read_json, settings, fingerprint  # Share saved app settings.
 from src.ollama_client import OllamaClient, MissingRecording  # Use only local models or genuine recordings.
 from src.retrieval import SearchIndex, make_collection  # Reuse evaluated retrieval.
 from src.answers import EnergyAssistant  # Reuse the evaluated answer path.
@@ -17,8 +17,9 @@ with st.sidebar:  # Keep this operation within its context.
         st.session_state.messages = []  # Start a fresh three-turn context.
         st.session_state.demo_step = 0  # Restart the recorded conversation too.
         st.rerun()  # Refresh the chat display.
-    if st.button('Next recorded demo message'):  # Advance through the saved demo conversation.
-        demo = read_json(ROOT / 'replay/demo_conversation.json') if (ROOT / 'replay/demo_conversation.json').exists() else []  # Use only genuine recorded conversations.
+    demo_path = ROOT / 'replay/demo_conversation.json'  # Use the optional genuine conversation recording when it exists.
+    if demo_path.exists() and st.button('Next recorded demo message'):  # Advance only when a saved demo is available.
+        demo = read_json(demo_path)  # Use only genuine recorded conversations.
         step = st.session_state.get('demo_step', 0)  # Track the selected demo sequence.
         if step == 0:  # Start the demo with an empty history.
             st.session_state.messages = []  # Begin with the recorded empty history.
@@ -38,6 +39,11 @@ def load_assistant(recorded):  # Load assistant.
     config = read_json(ROOT / 'outputs/app_config.json')  # Load the evaluated chunk and improvement choices.
     if fingerprint(read_json(ROOT / 'data/cleaned/pages.json')) != config['corpus_hash']:  # Check that the packaged corpus matches evaluation.
         raise ValueError('The corpus changed. Rerun the pipeline before using this index.')  # Do not present stale model results.
+    if fingerprint(read_json(ACTIVE_GOLD_PATH)) != config['gold_hash']:  # Keep the app aligned with the active corrected references.
+        raise ValueError('The active question references differ from the evaluated configuration.')  # Do not mix scores and references.
+    frozen = read_json(ROOT / 'outputs/frozen_prompt.json')  # Load the production metadata provenance.
+    if frozen.get('prompt_hash') != config['metadata_prompt_hash']:  # Check that the saved prompt selection is consistent.
+        raise ValueError('The production metadata prompt differs from the evaluated configuration.')  # Stop on stale prompt provenance.
     client = OllamaClient(recorded=recorded)  # Use the selected mode without hidden fallbacks.
     if not recorded:  # Check model availability only in live mode.
         client.check_models()  # Check the live model's parameter limit.

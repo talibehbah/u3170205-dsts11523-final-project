@@ -17,33 +17,33 @@
     },
     {
       "task": "B4",
-      "state": "needs_local_Ollama",
-      "evidence": "Three prompts, validation, field scores, class scores, confusion matrices and frozen prompt implemented"
+      "state": "evaluated_saved_results",
+      "evidence": "Three prompts, validation, field scores, class scores, confusion matrices and frozen prompt are saved; a current full-run manifest is separate."
     },
     {
       "task": "B5",
-      "state": "needs_local_Ollama",
-      "evidence": "Nomic embeddings, Chroma persistence and both filter examples implemented"
+      "state": "evaluated_saved_indexes",
+      "evidence": "Nomic embedding model manifests, Chroma persistence and both filter examples are saved."
     },
     {
       "task": "B6",
-      "state": "BM25_tested_dense_hybrid_need_Ollama",
-      "evidence": "BM25, dense and RRF(k=60) implementations"
+      "state": "evaluated_saved_results",
+      "evidence": "Dense, BM25 and RRF(k=60) comparison results are saved."
     },
     {
       "task": "B7",
-      "state": "BM25_measured_full_grid_needs_Ollama",
-      "evidence": "24 answerable and 6 unanswerable questions"
+      "state": "evaluated_saved_results",
+      "evidence": "24 answerable and 6 unanswerable questions; corrected 12-way table is saved."
     },
     {
       "task": "B8",
       "state": "implemented",
-      "evidence": "Model routing, four reply labels, checked citations, three-turn memory and strict replay"
+      "evidence": "Model routing, four reply labels, checked citations, three-turn memory and replay smoke-tested."
     },
     {
       "task": "B9",
-      "state": "needs_local_Ollama_and_human_review",
-      "evidence": "Answer evaluator and five-answer review export implemented"
+      "state": "measured_needs_human_review",
+      "evidence": "Saved answer evaluator output covers all active questions; five-answer manual decisions remain separate."
     },
     {
       "task": "B10",
@@ -52,8 +52,12 @@
     }
   ],
   "active_reference_path": "gold/questions_corrected.json",
-  "human_question_review_complete": false,
+  "human_question_review_complete": true,
   "human_metadata_review_complete": true,
+  "saved_metadata_results": true,
+  "saved_indexes": true,
+  "saved_retrieval_results": true,
+  "saved_answer_results": true,
   "full_pipeline_recordings_present": false,
   "docker_execution_tested_here": false
 }

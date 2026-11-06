@@ -7,7 +7,7 @@
     "doc_id": "energy_001",
     "page": 1,
     "gold_quote": "Hot water is responsible for around 25% of the average household energy bill.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -19,7 +19,7 @@
     "doc_id": "energy_001",
     "page": 1,
     "gold_quote": "washing clothes in cold water and waiting until there is a full load",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -31,7 +31,7 @@
     "doc_id": "energy_001",
     "page": 1,
     "gold_quote": "'Standby power' used by products like microwaves, televisions and gaming consoles",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -43,7 +43,7 @@
     "doc_id": "energy_001",
     "page": 1,
     "gold_quote": "For each degree heating or cooling is increased, energy use will increase by about 5% to 10%.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -55,7 +55,7 @@
     "doc_id": "energy_002",
     "page": 1,
     "gold_quote": "Up to 50% of home energy can be used by cooling and/or heating, depending on the climate zone.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -67,7 +67,7 @@
     "doc_id": "energy_002",
     "page": 1,
     "gold_quote": "Sealing gaps and cracks to stop air leaking is a cheap way to cut your energy bill by up to 25%.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -79,7 +79,7 @@
     "doc_id": "energy_002",
     "page": 2,
     "gold_quote": "Heating water accounts for around 15%–27% of household energy use.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -91,7 +91,7 @@
     "doc_id": "energy_002",
     "page": 2,
     "gold_quote": "Appliances account for up to 30% of household energy use.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -103,7 +103,7 @@
     "doc_id": "energy_003",
     "page": 1,
     "gold_quote": "Reverse cycle systems are efficient as they extract heat energy from outside ambient air and transfer this energy into your home in the form of heating",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -115,7 +115,7 @@
     "doc_id": "energy_003",
     "page": 1,
     "gold_quote": "This process results in efficiencies of between 250-600%.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -127,7 +127,7 @@
     "doc_id": "energy_003",
     "page": 4,
     "gold_quote": "a “H2” rating as this will work efficiently in the Canberra winter.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -139,7 +139,7 @@
     "doc_id": "energy_003",
     "page": 4,
     "gold_quote": "at least R1.5 insulation on the ducting",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -151,7 +151,7 @@
     "doc_id": "energy_004",
     "page": 2,
     "gold_quote": "Block the gap at the bottom of doors to the outside with a brush or hinged flap draught-stopper",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -163,7 +163,7 @@
     "doc_id": "energy_004",
     "page": 2,
     "gold_quote": "Be careful in areas which need good ventilation such as rooms with open fires or unflued gas heaters, or rooms where lots of moisture is produced, like kitchens and bathrooms. Ventilation keeps air in your home fresh, dry and healthy so don't block air vents and fans in these rooms.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -175,7 +175,7 @@
     "doc_id": "energy_004",
     "page": 2,
     "gold_quote": "their suitability depends on where you live, the type of roof, and whether you need to keep winter heat in or summer heat out or both.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -187,7 +187,7 @@
     "doc_id": "energy_004",
     "page": 2,
     "gold_quote": "Start by doing some research about insulation and installation options; then talk to an expert to find out what's best for your home, climate and individual circumstances.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -199,7 +199,7 @@
     "doc_id": "energy_005",
     "page": 1,
     "gold_quote": "Check the filter on your air conditioner and clean it to manufacturer’s instructions to keep it working more efficiently—it will use less energy and save you money.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -211,7 +211,7 @@
     "doc_id": "energy_005",
     "page": 1,
     "gold_quote": "Set instantaneous hot water systems to no more than 50 degrees Celsius.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -223,7 +223,7 @@
     "doc_id": "energy_005",
     "page": 1,
     "gold_quote": "between 3 and 4 degrees Celsius for the fridge, and minus 15 to minus 18 degrees Celsius for the freezer.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -235,7 +235,7 @@
     "doc_id": "energy_005",
     "page": 1,
     "gold_quote": "between 3 and 4 degrees Celsius for the fridge, and minus 15 to minus 18 degrees Celsius for the freezer.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -247,7 +247,7 @@
     "doc_id": "energy_006",
     "page": 7,
     "gold_quote": "statistics and balances of energy consumption, production and trade",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -259,7 +259,7 @@
     "doc_id": "energy_006",
     "page": 7,
     "gold_quote": "The AES has been published by the Department of Climate Change, Energy, the Environment and Water (DCCEEW) from 2022",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -271,7 +271,7 @@
     "doc_id": "energy_006",
     "page": 7,
     "gold_quote": "by state and territory, fuel and industry; in energy content units and volume or mass units.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -283,7 +283,7 @@
     "doc_id": "energy_006",
     "page": 17,
     "gold_quote": "Over time, these may change as new and improved data and information sources become available, other sources are discontinued when estimation techniques are further developed, and as the market itself changes. Accordingly, historical data series may be compiled using different sources and methods.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -296,7 +296,7 @@
     "page": 0,
     "gold_quote": "",
     "reason": "Personal usage and tariff information are absent.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -309,7 +309,7 @@
     "page": 0,
     "gold_quote": "",
     "reason": "No current market tariff comparison is provided.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -322,7 +322,7 @@
     "page": 0,
     "gold_quote": "",
     "reason": "The documents do not specify future eligibility.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -335,7 +335,7 @@
     "page": 0,
     "gold_quote": "",
     "reason": "No personal appliance records are included.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -348,7 +348,7 @@
     "page": 0,
     "gold_quote": "",
     "reason": "No price forecasts are included.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   },
@@ -361,7 +361,7 @@
     "page": 0,
     "gold_quote": "",
     "reason": "No retailer banking information is included.",
-    "human_reviewed": false,
+    "human_reviewed": true,
     "automated_reviewed": true,
     "automated_review_passed": true
   }
