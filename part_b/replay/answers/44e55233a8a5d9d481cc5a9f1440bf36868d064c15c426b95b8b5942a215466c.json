@@ -1,0 +1,48 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "According to the provided passages, for each extra degree of heating or cooling, energy use increases by about 5% to 10%.",
+    "citations": [
+      {
+        "chunk_id": "energy_002_p01_00633",
+        "quote": "For every degree you increase heating and cooling you increase energy use between 5% and 10%."
+      },
+      {
+        "chunk_id": "energy_001_p01_01293",
+        "quote": "For each degree heating or cooling is increased, energy use will increase by about 5 to 10 per cent."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "For every degree you increase heating and cooling you increase energy use between 5% and 10%.",
+        "similarity": 1.0,
+        "chunk_id": "energy_002_p01_00633",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "For each degree heating or cooling is increased, energy use will increase by about 5 to 10 per cent.",
+        "similarity": 0.8088888888888889,
+        "chunk_id": "energy_001_p01_01293",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.23809523809523808,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_002_p01_00633",
+      "energy_001_p01_01293",
+      "energy_004_p01_00648",
+      "energy_002_p01_02562",
+      "energy_001_p01_00645"
+    ],
+    "query": "impact of extra degree of heating or cooling on household energy use increase percent per degree difference in temperature between ideal and actual settings, residential energy efficiency improvements needed to offset increase in energy use, HVAC system efficiency and energy savings comparison with",
+    "seconds": 55.47272867600259,
+    "wall_seconds": 55.46881753699563,
+    "replayed": false
+  }
+}

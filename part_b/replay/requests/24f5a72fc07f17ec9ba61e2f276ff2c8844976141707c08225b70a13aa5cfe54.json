@@ -1,0 +1,88 @@
+{
+  "origin": "ollama_live",
+  "endpoint": "/api/chat",
+  "request": {
+    "model": "qwen2.5:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Label the main subject of the supplied passage with one topic, up to five exact terms, and one exact evidence quote. Topic meanings: heating_cooling covers heating or cooling rooms, insulation and draught-proofing; hot_water covers heating water, showers and hot-water systems; appliances covers household appliances and their energy ratings; statistics covers national energy datasets, definitions, production, consumption and trade; other covers passages whose main subject does not fit those categories."
+      },
+      {
+        "role": "user",
+        "content": "to reduce the reporting required by businesses. The data sources and methods outlined in the following sections are the current data sources and methods used in the AES. Over time, these may change as new and improved data and information sources become available, other sources are discontinued when estimation techniques are further developed, and as the market itself changes. Accordingly, historical data series may be compiled using different sources and methods. Energy production sources Coal State-level saleable black coal production data in physical units are sourced from state governments and the Department of Industry, Science and Resources estimates, as published in the Resources and Energy Quarterly . These are converted to energy units using the conversions in the Units and"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "description": "The main subject of the passage.",
+          "enum": [
+            "heating_cooling",
+            "hot_water",
+            "appliances",
+            "statistics",
+            "other"
+          ],
+          "title": "Topic",
+          "type": "string"
+        },
+        "terms": {
+          "description": "Exact phrases from the passage; an empty list is allowed, but empty strings are not.",
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Terms",
+          "type": "array"
+        },
+        "evidence": {
+          "description": "One exact quote copied from the supplied passage.",
+          "maxLength": 350,
+          "minLength": 12,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "terms",
+        "evidence"
+      ],
+      "title": "Metadata",
+      "type": "object"
+    },
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 3170205,
+      "num_ctx": 8192,
+      "num_predict": 900
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-11-05T18:24:25.950663415Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"topic\": \"statistics\",\n  \"terms\": [\"statistics\", \"data sources\", \"data series\"],\n  \"evidence\": \"These are converted to energy units using the conversions in the Units and\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 6161514572,
+    "load_duration": 1230448,
+    "prompt_eval_count": 236,
+    "prompt_eval_cached_count": 99,
+    "prompt_eval_duration": 3089709000,
+    "eval_count": 45,
+    "eval_duration": 3056147000
+  },
+  "seconds": 6.163845553994179,
+  "model_info": {
+    "model": "qwen2.5:3b",
+    "parameter_size": "3.1B",
+    "digest": "49cc1c2b0c1159c0f8111fd6d3ddf748313545cc511c468404d0336dd4de85dd"
+  }
+}

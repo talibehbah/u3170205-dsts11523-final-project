@@ -1,0 +1,37 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "The recommended setting for thermostats is 60°C for storage hot water systems and no more than 50°C on instantane- ous systems.",
+    "citations": [
+      {
+        "chunk_id": "energy_002_p02_00000",
+        "quote": "Get the temperature right The recommended setting for thermostats is 60°C for storage hot water systems and no more than 50°C on instantane- ous systems."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Get the temperature right The recommended setting for thermostats is 60°C for storage hot water systems and no more than 50°C on instantane- ous systems.",
+        "similarity": 1.0,
+        "chunk_id": "energy_002_p02_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 1.0,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_002_p02_00000",
+      "energy_006_p22_00000",
+      "energy_006_p30_01925",
+      "energy_002_p04_01284",
+      "energy_001_p01_01933"
+    ],
+    "query": "suggested temperature limit for instantaneous hot water systems in Australia for household use maintenance and safety guidelines office of the chief metrologist australia office of the chief metrologist australia office of the chief metrologist australia office of the chief metrologist australia",
+    "seconds": 47.694634867992136,
+    "wall_seconds": 47.68945410600281,
+    "replayed": false
+  }
+}

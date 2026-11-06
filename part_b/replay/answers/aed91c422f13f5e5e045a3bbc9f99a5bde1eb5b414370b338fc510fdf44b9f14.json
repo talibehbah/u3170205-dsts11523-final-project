@@ -1,0 +1,24 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "The provided passages do not contain any specific information about electricity bills or individual electricity consumption, which is necessary to determine an exact bill for next month. The passages focus on statistics and trends in electricity generation and consumption in Australia, but do not provide details about individual electricity usage or billing information.",
+    "citations": [],
+    "accepted": false,
+    "checks": [],
+    "copy_ratio": 0.03773584905660377,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p19_00000",
+      "energy_006_p22_00000",
+      "energy_006_p30_01285",
+      "energy_006_p21_02571",
+      "energy_006_p30_00645"
+    ],
+    "query": "exact electricity bill next month for Australian household",
+    "seconds": 49.51456366000639,
+    "wall_seconds": 49.511364713005605,
+    "replayed": false
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "The Australian Energy Statistics (AES) dataset classifies energy information by energy types, industries, and physical use of fuels according to activity type, rather than industry of ownership. It covers all types of energy and all parts of the economy, providing detailed statistics and balances of energy consumption, production, and trade; by state and territory, fuel and industry; in energy content units and volume or mass units. The AES uses a modified Australian and New Zealand Standard Industry Classification (ANZSIC) classification structure to better represent energy flows throughout the economy and for consistency with international energy statistics conventions.",
+    "citations": [
+      {
+        "chunk_id": "energy_006_p07_00000",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy. It provides information on energy supply and use in Australia, to support decision making in government, industry and more broadly."
+      },
+      {
+        "chunk_id": "energy_006_p03_00000",
+        "quote": "The AES provides detailed statistics and balances of energy consumption, production and trade; by state and territory, fuel and industry; in energy content units and volume or mass units. Concepts, definitions and presentation align as closely as"
+      },
+      {
+        "chunk_id": "energy_006_p12_00000",
+        "quote": "Industry classifications in the AES generally follow the 2006 edition of the Australian and New Zealand Standard Industry Classification (ANZSIC). However, to better represent energy flows throughout the economy and for consistency with international energy statistics conventions, the AES uses a modified ANZSIC classification structure. This structure contains additional classes in some in dustries, particularly energy intensive industries, and it aggregates energy use in other classes where appropriate."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy. It provides information on energy supply and use in Australia, to support decision making in government, industry and more broadly.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p07_00000",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "The AES provides detailed statistics and balances of energy consumption, production and trade; by state and territory, fuel and industry; in energy content units and volume or mass units. Concepts, definitions and presentation align as closely as",
+        "similarity": 0.4702842377260982,
+        "chunk_id": "energy_006_p03_00000",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "Industry classifications in the AES generally follow the 2006 edition of the Australian and New Zealand Standard Industry Classification (ANZSIC). However, to better represent energy flows throughout the economy and for consistency with international energy statistics conventions, the AES uses a modified ANZSIC classification structure. This structure contains additional classes in some in dustries, particularly energy intensive industries, and it aggregates energy use in other classes where appropriate.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p12_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.18556701030927836,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p07_00000",
+      "energy_006_p03_00000",
+      "energy_006_p09_00000",
+      "energy_006_p31_00000",
+      "energy_006_p12_00000"
+    ],
+    "query": "Australian Energy Statistics dataset classification",
+    "seconds": 72.24949505500263,
+    "wall_seconds": 72.24580746800348,
+    "replayed": false
+  }
+}

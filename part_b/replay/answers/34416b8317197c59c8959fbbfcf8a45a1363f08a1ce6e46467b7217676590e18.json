@@ -1,0 +1,37 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "The recommended fridge temperature range is between 3 and 4 degrees Celsius for the fridge, and minus 15 to minus 18 degrees Celsius for the freezer.",
+    "citations": [
+      {
+        "chunk_id": "energy_005_p01_01926",
+        "quote": "Run your fridge efficiently. Clean and defrost your fridge and ensure it is set to the right temperature— between 3 and 4 degrees Celsius for the fridge, and minus 15 to minus 18 degrees Celsius for the freezer."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Run your fridge efficiently. Clean and defrost your fridge and ensure it is set to the right temperature— between 3 and 4 degrees Celsius for the fridge, and minus 15 to minus 18 degrees Celsius for the freezer.",
+        "similarity": 1.0,
+        "chunk_id": "energy_005_p01_01926",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.7692307692307693,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_005_p01_01926",
+      "energy_001_p01_01933",
+      "energy_002_p02_00000",
+      "energy_004_p02_02571",
+      "energy_006_p26_01929"
+    ],
+    "query": "recommended fridge temperature range in Australia",
+    "seconds": 49.30438710199087,
+    "wall_seconds": 49.30040552999708,
+    "replayed": false
+  }
+}

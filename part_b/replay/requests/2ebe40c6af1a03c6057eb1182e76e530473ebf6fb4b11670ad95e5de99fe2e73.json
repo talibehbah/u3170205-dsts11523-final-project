@@ -1,0 +1,88 @@
+{
+  "origin": "ollama_live",
+  "endpoint": "/api/chat",
+  "request": {
+    "model": "qwen2.5:3b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Label the main subject of the supplied passage with one topic, up to five exact terms, and one exact evidence quote. Topic meanings: heating_cooling covers heating or cooling rooms, insulation and draught-proofing; hot_water covers heating water, showers and hot-water systems; appliances covers household appliances and their energy ratings; statistics covers national energy datasets, definitions, production, consumption and trade; other covers passages whose main subject does not fit those categories."
+      },
+      {
+        "role": "user",
+        "content": "cycle systems. A reverse cycle heating system can heat your house quickly and easily and will cost less to run than gas heating or other electric heating systems. Reverse cycle systems are efficient as they extract heat energy from outside ambient air and transfer this energy into your home in the form of heating, rather than directly heating the air (like a resistance heater would). Although it does not seem like cold air has much heat energy, air at 0\u00b0C still has over 90% of the heat energy of air at 40\u00b0C and therefore has plenty of heat to extract. This is achieved with a heat pump, which uses a compressor, expansion valve and heat exchangers to absorb and transfer this heat energy into your house. When cooling is needed, the heating cycle simply works in reverse \u2013 giving the system"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "description": "The main subject of the passage.",
+          "enum": [
+            "heating_cooling",
+            "hot_water",
+            "appliances",
+            "statistics",
+            "other"
+          ],
+          "title": "Topic",
+          "type": "string"
+        },
+        "terms": {
+          "description": "Exact phrases from the passage; an empty list is allowed, but empty strings are not.",
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Terms",
+          "type": "array"
+        },
+        "evidence": {
+          "description": "One exact quote copied from the supplied passage.",
+          "maxLength": 350,
+          "minLength": 12,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "topic",
+        "terms",
+        "evidence"
+      ],
+      "title": "Metadata",
+      "type": "object"
+    },
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 3170205,
+      "num_ctx": 8192,
+      "num_predict": 900
+    }
+  },
+  "response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-11-05T18:23:25.316620296Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"topic\": \"heating_cooling\",\n  \"terms\": [\"reverse cycle heating system\", \"heat pump\", \"compressor\", \"expansion valve\", \"heat exchangers\"],\n  \"evidence\": \"A reverse cycle heating system can heat your house quickly and easily and will cost less to run than gas heating or other electric heating systems.\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9029847133,
+    "load_duration": 1405458,
+    "prompt_eval_count": 266,
+    "prompt_eval_cached_count": 99,
+    "prompt_eval_duration": 3784870000,
+    "eval_count": 76,
+    "eval_duration": 5225997000
+  },
+  "seconds": 9.03197908999573,
+  "model_info": {
+    "model": "qwen2.5:3b",
+    "parameter_size": "3.1B",
+    "digest": "49cc1c2b0c1159c0f8111fd6d3ddf748313545cc511c468404d0336dd4de85dd"
+  }
+}

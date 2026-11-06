@@ -1,0 +1,59 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "Standby power can be used by household products such as microwaves, televisions, and gaming consoles, which can account for 10% of your electricity bill. Household products that use standby power include appliances like televisions, microwaves, and gaming consoles that continue to use power even when they are not in use. This can be reduced by turning off appliances at the wall when they are not in use.",
+    "citations": [
+      {
+        "chunk_id": "energy_001_p01_01293",
+        "quote": "Standby power used by products like microwaves, televisions and gaming consoles can account for 10% of your electricity bill. If it's got a little light or clock - it's using power."
+      },
+      {
+        "chunk_id": "energy_001_p01_00645",
+        "quote": "Standby power used by products like microwaves, televisions"
+      },
+      {
+        "chunk_id": "energy_002_p02_01920",
+        "quote": "By making simple changes you can reduce costs. Reduce standby power Many appliances use power when left on, even if not in use. This can account for 3% of household electricity consumption, so most can be switched off at the power point."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "not found",
+        "quote": "Standby power used by products like microwaves, televisions and gaming consoles can account for 10% of your electricity bill. If it's got a little light or clock - it's using power.",
+        "similarity": 0.7530120481927711,
+        "chunk_id": "energy_001_p01_01293",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "Standby power used by products like microwaves, televisions",
+        "similarity": 0.8194444444444444,
+        "chunk_id": "energy_001_p01_00645",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "By making simple changes you can reduce costs. Reduce standby power Many appliances use power when left on, even if not in use. This can account for 3% of household electricity consumption, so most can be switched off at the power point.",
+        "similarity": 1.0,
+        "chunk_id": "energy_002_p02_01920",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.22388059701492538,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_002_p02_01920",
+      "energy_001_p01_01293",
+      "energy_001_p01_00645",
+      "energy_004_p01_01293",
+      "energy_002_p02_01276"
+    ],
+    "query": "household products that use standby power, alternatives to reduce energy consumption in standby mode, standby power usage comparison table, benefits of turning off electronics when not in use, standby power consumption calculator, energy-efficient standby power devices comparison, how to identify if",
+    "seconds": 64.66188428799796,
+    "wall_seconds": 64.65879652299918,
+    "replayed": false
+  }
+}

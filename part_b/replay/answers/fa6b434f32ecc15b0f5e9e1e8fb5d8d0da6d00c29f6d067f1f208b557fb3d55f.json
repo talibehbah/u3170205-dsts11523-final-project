@@ -1,0 +1,17 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "label": "Clarify",
+    "status": "needs_clarification",
+    "answer": "Historical Australian energy data can vary due to changes in measurement standards, data collection methods, and the availability of historical records.",
+    "citations": [],
+    "checks": [],
+    "accepted": false,
+    "retrieved": [],
+    "copy_ratio": 0.0,
+    "seconds": 7.890818187996047,
+    "wall_seconds": 7.884406924000359,
+    "replayed": false,
+    "query": "What are the different data sources and methods used in historical Australian energy statistics?"
+  }
+}

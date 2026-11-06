@@ -1,0 +1,12 @@
+{
+  "experiment": "fresh 15-section prompt comparison",
+  "development_sections": 15,
+  "source_diagnostic_folder": "/home/cbah/projects/uc-11523-dsts/.agent_workspace/part_b_support/metadata_diagnostic/20261105T182235Z",
+  "model": "qwen2.5:3b",
+  "seed": 3170205,
+  "temperature": 0,
+  "schema_hash": "edb990055cae2991079acf41b71a60de6300d9f17f0aee50a14cc81bb9f3c47a",
+  "prompt_hash": "1f9e430abcf79358d3550dd915b514619030a32bc9d3470d8b1a4b0816a7f0db",
+  "gold_hash": "77f285e33710270967befcc0c60142dcf0d3c76d58c630d46ff54f851b628e7e",
+  "selection": "highest macro-F1, then all-check rate, then fewer prompt tokens"
+}

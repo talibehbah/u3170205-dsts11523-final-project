@@ -1,0 +1,59 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "needs_clarification",
+    "answer": "The provided passages do not contain specific information about an exact electricity bill for next month. They discuss general energy-saving tips and laws protecting customers, but do not provide details about individual bills.",
+    "citations": [
+      {
+        "chunk_id": "energy_001_p01_00645",
+        "quote": "Choosing efficient appliances Household appliances can account for up to one third of your energy bill. If you're buying a new fridge, freezer, television, washing machine, clothes dryer, dishwasher or air-conditioner, look for the Energy Rating Label— the more stars, the less energy the product will use. High star-rated models can cost a little more, but choosing a cheaper less energy-efficient product could end up costing more in the long run. This is because running costs over the product's lifetime can add up to more than any savings made on the original purchase price. Using appliances wisely 'Standby power' used by products like microwaves, televisions"
+      },
+      {
+        "chunk_id": "energy_001_p01_00000",
+        "quote": "1 5 bright ideas for saving energy and money in your home | energy.gov.au 5 bright ideas for saving energy and money in your home As power prices rise, many of us are looking for ways to use less energy at home. The good news is there are many simple, no-cost things you can do right now. By trying some of these ideas and making a few changes to everyday habits, you could save money and help the environment without sacrificing comfort. Minimising hot water use Hot water is responsible for around 25% of the average household energy bill. Ways to reduce this include washing clothes in cold water and waiting until there is a full load, only running the dishwasher when it's full, fitting a low-flow showerhead (it will pay for itself in no time) and keeping showers short. Choosing efficient"
+      },
+      {
+        "chunk_id": "energy_001_p01_01293",
+        "quote": "Using appliances wisely 'Standby power' used by products like microwaves, televisions and gaming consoles can account for 10% of your electricity bill. If it's got a little light or clock - it's using power. Running costs can be reduced by turning off appliances at the wall when they are not in use, getting rid of any additional fridges and freezers that are not needed, and drying clothes on the line rather than the dryer. Heating and cooling efficiently For each degree heating or cooling is increased, energy use will increase by about 5% to 10%. To keep your bills in control, think about setting your heating thermostat to 18 to 20C in winter and to 25 to 27C in summer. You can make the most of the energy you're using by"
+      }
+    ],
+    "accepted": false,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Choosing efficient appliances Household appliances can account for up to one third of your energy bill. If you're buying a new fridge, freezer, television, washing machine, clothes dryer, dishwasher or air-conditioner, look for the Energy Rating Label— the more stars, the less energy the product will use. High star-rated models can cost a little more, but choosing a cheaper less energy-efficient product could end up costing more in the long run. This is because running costs over the product's lifetime can add up to more than any savings made on the original purchase price. Using appliances wisely 'Standby power' used by products like microwaves, televisions",
+        "similarity": 1.0,
+        "chunk_id": "energy_001_p01_00645",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "1 5 bright ideas for saving energy and money in your home | energy.gov.au 5 bright ideas for saving energy and money in your home As power prices rise, many of us are looking for ways to use less energy at home. The good news is there are many simple, no-cost things you can do right now. By trying some of these ideas and making a few changes to everyday habits, you could save money and help the environment without sacrificing comfort. Minimising hot water use Hot water is responsible for around 25% of the average household energy bill. Ways to reduce this include washing clothes in cold water and waiting until there is a full load, only running the dishwasher when it's full, fitting a low-flow showerhead (it will pay for itself in no time) and keeping showers short. Choosing efficient",
+        "similarity": 1.0,
+        "chunk_id": "energy_001_p01_00000",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "Using appliances wisely 'Standby power' used by products like microwaves, televisions and gaming consoles can account for 10% of your electricity bill. If it's got a little light or clock - it's using power. Running costs can be reduced by turning off appliances at the wall when they are not in use, getting rid of any additional fridges and freezers that are not needed, and drying clothes on the line rather than the dryer. Heating and cooling efficiently For each degree heating or cooling is increased, energy use will increase by about 5% to 10%. To keep your bills in control, think about setting your heating thermostat to 18 to 20C in winter and to 25 to 27C in summer. You can make the most of the energy you're using by",
+        "similarity": 1.0,
+        "chunk_id": "energy_001_p01_01293",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.030303030303030304,
+    "consistent": false,
+    "label": "Clarify",
+    "retrieved": [
+      "energy_002_p03_01286",
+      "energy_004_p01_01937",
+      "energy_001_p01_01293",
+      "energy_001_p01_00000",
+      "energy_001_p01_00645"
+    ],
+    "query": "Exact electricity bill for next month in my area",
+    "seconds": 96.20184486999642,
+    "wall_seconds": 96.19878614299523,
+    "replayed": false
+  }
+}

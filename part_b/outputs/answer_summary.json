@@ -1,0 +1,16 @@
+{
+  "answerable_n": 24,
+  "unanswerable_n": 6,
+  "answerable_accepted_gold_cited_percent": 41.66666666666667,
+  "unanswerable_insufficient_evidence_percent": 83.33333333333334,
+  "median_copy_ratio": 0.2837209302325581,
+  "median_model_seconds": 51.713418533996446,
+  "median_wall_seconds": 51.707861780501844,
+  "verification_counts": {
+    "exact": 26,
+    "relaxed": 1,
+    "cleaned": 0,
+    "matched": 1,
+    "not found": 4
+  }
+}

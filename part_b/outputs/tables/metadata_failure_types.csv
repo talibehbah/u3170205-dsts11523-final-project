@@ -1,0 +1,10 @@
+version,failure_type,count
+V1,format failure,0
+V1,unsupported evidence,13
+V1,wrong value,2
+V2,format failure,0
+V2,unsupported evidence,7
+V2,wrong value,8
+V3,format failure,0
+V3,unsupported evidence,8
+V3,wrong value,7

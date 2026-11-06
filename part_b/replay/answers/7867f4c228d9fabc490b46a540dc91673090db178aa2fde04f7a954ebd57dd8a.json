@@ -1,0 +1,37 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "Households should consult an expert about insulation installation, as mentioned in the passage: 'Start by doing some research about insulation and installation options; then talk to an expert to find out what's best for your home, climate and individual circumstances.'",
+    "citations": [
+      {
+        "chunk_id": "energy_004_p02_02571",
+        "quote": "are sitting in rooms that are colder than they need to be. There are many types of insulation available and their suitability depends on where you live, the type of roof, and whether you need to keep winter heat in or summer heat out or both. Start by doing some research about insulation and installation options; then talk to an expert to find out what's best for your home, climate and individual circumstances. It's important to have insulation installed safely according to Australian standards and by someone with expert knowledge."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "are sitting in rooms that are colder than they need to be. There are many types of insulation available and their suitability depends on where you live, the type of roof, and whether you need to keep winter heat in or summer heat out or both. Start by doing some research about insulation and installation options; then talk to an expert to find out what's best for your home, climate and individual circumstances. It's important to have insulation installed safely according to Australian standards and by someone with expert knowledge.",
+        "similarity": 1.0,
+        "chunk_id": "energy_004_p02_02571",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.625,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_004_p02_02571",
+      "energy_006_p22_00000",
+      "energy_006_p22_01291",
+      "energy_002_p03_01286",
+      "energy_004_p02_00000"
+    ],
+    "query": "who should households consult for insulation installation in Australia? household energy documents out-of-corpus questions search first never invent factual energy questions include personal current future and out-of-corpus questions set reply to an empty string for direct replies write no more than",
+    "seconds": 61.94376956600172,
+    "wall_seconds": 61.93896287000098,
+    "replayed": false
+  }
+}

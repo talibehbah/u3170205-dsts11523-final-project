@@ -1,0 +1,31 @@
+id,answerable,status,label,accepted,gold_retrieved,gold_cited,verification_types,copy_ratio,seconds,wall_seconds,replayed
+Q01,True,answered,From the documents,True,True,True,"[""exact""]",1.0,115.2972342389985,115.29356207299861,False
+Q02,True,answered,From the documents,True,True,False,"[""exact""]",0.7555555555555555,53.768325234996155,53.76009676400281,False
+Q04,True,answered,From the documents,True,True,True,"[""exact"", ""exact"", ""exact""]",0.23076923076923078,54.193308122994495,54.189103793003596,False
+Q07,True,answered,From the documents,True,True,True,"[""exact"", ""relaxed"", ""exact""]",0.2,88.80427770200185,88.79895206401125,False
+Q09,True,answered,From the documents,True,True,True,"[""exact""]",0.3,41.06733945400629,41.06290965699009,False
+Q10,True,insufficient_evidence,From the documents,False,True,False,"[""not found"", ""matched"", ""exact""]",0.4166666666666667,17.86130307399435,17.858413226000266,False
+Q12,True,answered,From the documents,True,True,False,"[""exact""]",1.0,49.65851183299674,49.65562679700088,False
+Q14,True,answered,From the documents,True,False,False,"[""exact""]",1.0,58.123002278996864,58.11716760399577,False
+Q18,True,answered,From the documents,True,True,True,"[""exact""]",0.3333333333333333,45.305961664998904,45.2993467579945,False
+Q19,True,answered,From the documents,True,True,True,"[""exact""]",0.8260869565217391,21.975287876004586,21.97122148500057,False
+Q23,True,answered,From the documents,True,False,False,"[""exact""]",0.15384615384615385,42.57131420400401,42.56766143599816,False
+Q24,True,answered,From the documents,True,True,False,"[""exact""]",0.3684210526315789,55.77358345600078,55.769716837996384,False
+Q29,True,insufficient_evidence,From the documents,False,True,False,"[""not found"", ""exact""]",0.15,85.47235460599768,85.46767303699744,False
+Q30,True,answered,Chat,False,False,False,[],0.0,2.938886903997627,2.933882954996079,False
+Q31,True,insufficient_evidence,From the documents,False,True,False,"[""exact"", ""not found""]",0.26744186046511625,43.324992882990045,43.321492472998216,False
+Q32,True,answered,From the documents,True,True,True,"[""exact""]",0.625,61.94376956600172,61.93896287000098,False
+Q35,True,answered,From the documents,True,True,True,"[""exact""]",0.36363636363636365,13.951105080996058,13.947820860004867,False
+Q37,True,answered,From the documents,True,False,False,"[""exact""]",1.0,47.694634867992136,47.68945410600281,False
+Q39,True,answered,From the documents,True,True,True,"[""exact""]",0.7692307692307693,59.50846168900898,59.504842210997595,False
+Q40,True,insufficient_evidence,From the documents,False,False,False,[],0.05714285714285714,56.01441571999749,56.010409176989924,False
+Q42,True,answered,From the documents,True,True,True,"[""exact""]",0.5192307692307693,31.867311841997434,31.86353904599673,False
+Q43,True,answered,From the documents,True,False,False,"[""exact"", ""exact""]",1.0,75.37165316000755,75.36728108799434,False
+Q46,True,insufficient_evidence,From the documents,False,True,False,"[""not found""]",0.10714285714285714,81.65851501299767,81.65505737399508,False
+Q50,True,answered,From the documents,True,False,False,"[""exact"", ""exact""]",0.07407407407407407,100.18518027399841,100.18192032899242,False
+U01,False,insufficient_evidence,From the documents,False,False,False,[],0.03773584905660377,49.51456366000639,49.511364713005605,False
+U02,False,insufficient_evidence,From the documents,False,False,False,[],0.034482758620689655,8.69062773999758,8.685433301012381,False
+U03,False,insufficient_evidence,From the documents,False,False,False,[],0.08695652173913043,55.30555986899708,55.30135047000658,False
+U04,False,answered,Chat,False,False,False,[],0.0,2.7686495069938246,2.7524769960000413,False
+U05,False,insufficient_evidence,From the documents,False,False,False,[],0.0784313725490196,11.220709830988199,11.215782357001444,False
+U06,False,insufficient_evidence,From the documents,False,False,False,[],0.08695652173913043,58.7303521510039,58.72630516100617,False

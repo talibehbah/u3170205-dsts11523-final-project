@@ -1,0 +1,37 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "According to the passages, hot water represents around 25% of the average household energy bill. This information is directly stated in the first passage provided, which says, 'Hot water is responsible for around 25% of the average household energy bill.' ",
+    "citations": [
+      {
+        "chunk_id": "energy_001_p01_00000",
+        "quote": "Hot water is responsible for around 25% of the average household energy bill."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Hot water is responsible for around 25% of the average household energy bill.",
+        "similarity": 1.0,
+        "chunk_id": "energy_001_p01_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.275,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_001_p01_00000",
+      "energy_002_p02_00000",
+      "energy_006_p18_00647",
+      "energy_002_p02_00632",
+      "energy_001_p01_01293"
+    ],
+    "query": "proportion of household energy bill hot water usage",
+    "seconds": 36.78533176898782,
+    "wall_seconds": 36.78146631199343,
+    "replayed": false
+  }
+}

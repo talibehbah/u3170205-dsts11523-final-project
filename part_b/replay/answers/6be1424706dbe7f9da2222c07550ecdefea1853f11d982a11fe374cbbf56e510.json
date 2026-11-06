@@ -1,0 +1,48 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "According to the provided passages, up to 50% of home energy can be used by cooling and/or heating, depending on the climate zone. For example, in winter, setting your heating thermostat to 18°C to 20°C and in summer, setting your cooling to 25°C to 27°C can help reduce energy use. Every degree increase in heating or cooling can increase energy use by around 5 to 10%.",
+    "citations": [
+      {
+        "chunk_id": "energy_002_p01_00633",
+        "quote": "Heating and cooling Up to 50% of home energy can be used by cooling and/or heating, depending on the climate zone. Control your climate In winter, set your heating between 18°C and 20°C. In summer, set your cooling between 25°C and 27°C. For every degree you increase heating and cooling you increase energy use between 5% and 10%"
+      },
+      {
+        "chunk_id": "energy_004_p01_00648",
+        "quote": "In cooler regions, set your heating thermostat to 18–20 degrees Celsius. In warmer climates, set your cooling to 25–27 degrees Celsius. These changes pay off: every degree you increase your heating and cooling increases energy use by around 5 to 10 per cent."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Heating and cooling Up to 50% of home energy can be used by cooling and/or heating, depending on the climate zone. Control your climate In winter, set your heating between 18°C and 20°C. In summer, set your cooling between 25°C and 27°C. For every degree you increase heating and cooling you increase energy use between 5% and 10%",
+        "similarity": 1.0,
+        "chunk_id": "energy_002_p01_00633",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "In cooler regions, set your heating thermostat to 18–20 degrees Celsius. In warmer climates, set your cooling to 25–27 degrees Celsius. These changes pay off: every degree you increase your heating and cooling increases energy use by around 5 to 10 per cent.",
+        "similarity": 1.0,
+        "chunk_id": "energy_004_p01_00648",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.2727272727272727,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_002_p01_00633",
+      "energy_004_p01_00648",
+      "energy_002_p01_02562",
+      "energy_004_p01_00000",
+      "energy_001_p01_01933"
+    ],
+    "query": "impact of climate on home heating and cooling energy usage, home energy consumption by season, climate zones and energy usage comparison, HVAC energy efficiency ratings by climate type, home energy savings from efficient heating and cooling systems, home energy use comparison between hot and cold cl",
+    "seconds": 73.01885833899723,
+    "wall_seconds": 73.01441104899277,
+    "replayed": false
+  }
+}

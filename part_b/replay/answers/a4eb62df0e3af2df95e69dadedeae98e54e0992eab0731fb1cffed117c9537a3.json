@@ -1,0 +1,17 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "label": "Clarify",
+    "status": "needs_clarification",
+    "answer": "Ventilation is crucial for fresh air, temperature regulation, and reducing humidity. Blocking it can lead to health issues.",
+    "citations": [],
+    "checks": [],
+    "accepted": false,
+    "retrieved": [],
+    "copy_ratio": 0.0,
+    "seconds": 8.080876185995294,
+    "wall_seconds": 8.075526911998168,
+    "replayed": false,
+    "query": "Why should ventilation not be blocked in some rooms? What are the benefits of proper ventilation?"
+  }
+}

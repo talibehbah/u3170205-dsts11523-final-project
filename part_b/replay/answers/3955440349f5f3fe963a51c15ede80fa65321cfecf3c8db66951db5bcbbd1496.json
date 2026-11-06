@@ -1,0 +1,59 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "Draught-proofing can potentially reduce an energy bill by up to a quarter.",
+    "citations": [
+      {
+        "chunk_id": "energy_001_p01_01933",
+        "quote": "draught-proofing can save up to a quarter of your heating bills."
+      },
+      {
+        "chunk_id": "energy_004_p02_00637",
+        "quote": "Make sure you measure the gap between the window and the frame so the strip is the right width to do the job properly. If you have sliding sash windows, it's best to fit brush strips or consult a professional."
+      },
+      {
+        "chunk_id": "energy_002_p01_01270",
+        "quote": "Draught-proofing is a cheap and easy way to keep your home comfortable and save up to a quarter of your heating and cooling costs."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "not found",
+        "quote": "draught-proofing can save up to a quarter of your heating bills.",
+        "similarity": 0.5520361990950227,
+        "chunk_id": "energy_001_p01_01933",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "Make sure you measure the gap between the window and the frame so the strip is the right width to do the job properly. If you have sliding sash windows, it's best to fit brush strips or consult a professional.",
+        "similarity": 1.0,
+        "chunk_id": "energy_004_p02_00637",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "Draught-proofing is a cheap and easy way to keep your home comfortable and save up to a quarter of your heating and cooling costs.",
+        "similarity": 0.45,
+        "chunk_id": "energy_002_p01_01270",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.4166666666666667,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_004_p02_00637",
+      "energy_001_p01_01933",
+      "energy_002_p01_01270",
+      "energy_004_p02_00000",
+      "energy_001_p01_01293"
+    ],
+    "query": "how much can draught-proofing reduce energy bills",
+    "seconds": 60.670590658992296,
+    "wall_seconds": 60.66680514300242,
+    "replayed": false
+  }
+}

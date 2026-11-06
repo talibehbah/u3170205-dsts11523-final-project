@@ -1,0 +1,24 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "The provided passages do not contain any specific information about recommended freezer temperature ranges. They cover topics such as insulation, energy savings, hot water heating, and energy consumption data, but do not address freezer temperatures.",
+    "citations": [],
+    "accepted": false,
+    "checks": [],
+    "copy_ratio": 0.05714285714285714,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_004_p02_02571",
+      "energy_001_p01_01933",
+      "energy_006_p22_00000",
+      "energy_002_p02_00000",
+      "energy_006_p16_00000"
+    ],
+    "query": "recommended freezer temperature range in Australia for household use, personal use, current and future considerations, out-of-corpus questions about freezer temperatures in Australia, never invent answers, search first, set reply to empty string, reply with no more than 60 words, use clarify only if",
+    "seconds": 56.01441571999749,
+    "wall_seconds": 56.010409176989924,
+    "replayed": false
+  }
+}

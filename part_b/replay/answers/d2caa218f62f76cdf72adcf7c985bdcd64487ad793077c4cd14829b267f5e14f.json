@@ -1,0 +1,59 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "25%",
+    "citations": [
+      {
+        "chunk_id": "energy_001_p01_00000",
+        "quote": "Minimising hot water use Hot water is responsible for around 25% of the average household energy bill. Ways to reduce this include washing clothes in cold water and waiting until there is a full load, only running the dishwasher when it's full, fitting a low-flow showerhead (it will pay for itself in no time) and keeping showers short."
+      },
+      {
+        "chunk_id": "energy_006_p18_00647",
+        "quote": "Solar hot water Solar hot water energy production is assumed to be equal to consumption. Use of solar energy for hot water is based on Renewable Energy Certificates, as reported by the CER. The certificates are converted into yearly energy consumption, taking into account the deeming period of ten years for small-scale Renewable Energy Certificates."
+      },
+      {
+        "chunk_id": "energy_006_p22_01291",
+        "quote": "in the Australian National Accounts: State Accounts . Commercial electricity estimates are subject to electricity supply and use balance considerations. Commercial solar hot water and wood consumption are trend estimates from historical baselines based on Clean Energy Regulator and climate data, respectively . Most other fuel consumption is estimated based on consumption in NGERS."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Minimising hot water use Hot water is responsible for around 25% of the average household energy bill. Ways to reduce this include washing clothes in cold water and waiting until there is a full load, only running the dishwasher when it's full, fitting a low-flow showerhead (it will pay for itself in no time) and keeping showers short.",
+        "similarity": 1.0,
+        "chunk_id": "energy_001_p01_00000",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "Solar hot water Solar hot water energy production is assumed to be equal to consumption. Use of solar energy for hot water is based on Renewable Energy Certificates, as reported by the CER. The certificates are converted into yearly energy consumption, taking into account the deeming period of ten years for small-scale Renewable Energy Certificates.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p18_00647",
+        "known_source": true
+      },
+      {
+        "type": "exact",
+        "quote": "in the Australian National Accounts: State Accounts . Commercial electricity estimates are subject to electricity supply and use balance considerations. Commercial solar hot water and wood consumption are trend estimates from historical baselines based on Clean Energy Regulator and climate data, respectively . Most other fuel consumption is estimated based on consumption in NGERS.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p22_01291",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 1.0,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p22_00000",
+      "energy_001_p01_00000",
+      "energy_006_p18_00647",
+      "energy_006_p22_01291",
+      "energy_006_p25_00000"
+    ],
+    "query": "proportion of average household energy bill hot water represents in Australia",
+    "seconds": 70.30670709400147,
+    "wall_seconds": 70.30422312900191,
+    "replayed": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "According to the passage, up to 50% of home energy can be used by cooling and/or heating, depending on the climate zone. For example, in winter, setting your heating between 18°C and 20°C, and in summer, setting your cooling between 25°C and 27°C, can increase energy use by around 5 to 10% for every degree you increase heating and cooling.",
+    "citations": [
+      {
+        "chunk_id": "energy_002_p01_00633",
+        "quote": "Heating and cooling Up to 50% of home energy can be used by cooling and/or heating, depending on the climate zone."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "Heating and cooling Up to 50% of home energy can be used by cooling and/or heating, depending on the climate zone.",
+        "similarity": 1.0,
+        "chunk_id": "energy_002_p01_00633",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.3,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_002_p01_00633",
+      "energy_006_p22_00000",
+      "energy_004_p01_00648",
+      "energy_006_p30_01925",
+      "energy_004_p02_00000"
+    ],
+    "query": "impact of climate on home heating and cooling energy usage, including savings potential and costs comparison across different regions of Australia.",
+    "seconds": 41.06733945400629,
+    "wall_seconds": 41.06290965699009,
+    "replayed": false
+  }
+}

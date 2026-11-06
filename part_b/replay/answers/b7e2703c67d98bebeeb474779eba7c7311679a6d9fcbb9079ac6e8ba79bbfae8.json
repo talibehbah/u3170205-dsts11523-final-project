@@ -1,0 +1,17 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "label": "Chat",
+    "status": "answered",
+    "answer": "",
+    "citations": [],
+    "checks": [],
+    "accepted": false,
+    "retrieved": [],
+    "copy_ratio": 0.0,
+    "seconds": 2.7686495069938246,
+    "wall_seconds": 2.7524769960000413,
+    "replayed": false,
+    "query": "What is the serial number of my air conditioner?"
+  }
+}

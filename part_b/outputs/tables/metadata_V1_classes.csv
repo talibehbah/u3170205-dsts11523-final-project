@@ -1,0 +1,6 @@
+topic,precision,recall,F1,support
+heating_cooling,0.0,0.0,0.0,4
+hot_water,0.0,0.0,0.0,3
+appliances,0.0,0.0,0.0,3
+statistics,0.0,0.0,0.0,3
+other,0.0,0.0,0.0,2

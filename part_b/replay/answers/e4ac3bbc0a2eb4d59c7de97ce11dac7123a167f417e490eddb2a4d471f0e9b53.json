@@ -1,0 +1,24 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "insufficient_evidence",
+    "answer": "The provided passages do not contain any information about electricity retailers or their pricing in Canberra. They focus on the benefits and installation of reverse cycle heating and cooling systems, as well as details about the Sustainable Household Scheme in the ACT. There is no mention of electricity retailers or their costs, making it impossible to determine which retailer is cheapest in Canberra today.",
+    "citations": [],
+    "accepted": false,
+    "checks": [],
+    "copy_ratio": 0.078125,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_003_p02_00642",
+      "energy_003_p05_00647",
+      "energy_003_p04_00643",
+      "energy_003_p01_00000",
+      "energy_003_p06_00000"
+    ],
+    "query": "cheapest electricity retailer in Canberra today",
+    "seconds": 51.21072713700414,
+    "wall_seconds": 51.20438022000599,
+    "replayed": false
+  }
+}

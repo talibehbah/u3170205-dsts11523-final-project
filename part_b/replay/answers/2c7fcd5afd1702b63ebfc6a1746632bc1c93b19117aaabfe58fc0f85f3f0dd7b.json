@@ -1,0 +1,59 @@
+{
+  "origin": "ollama_live",
+  "result": {
+    "status": "answered",
+    "answer": "The Australian Energy Statistics (AES) dataset measures energy supply and use in Australia, covering all types of energy and all parts of the economy. It provides detailed statistics and balances of energy consumption, production and trade; by state and territory, fuel and industry; in energy content units and volume or mass units.",
+    "citations": [
+      {
+        "chunk_id": "energy_006_p07_00000",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy. It provides information on energy supply and use in Australia, to support decision making in government, industry and more broadly."
+      },
+      {
+        "chunk_id": "energy_006_p03_00000",
+        "quote": "The AES provides detailed statistics and balances of energy consumption, production and trade; by state and territory, fuel and industry; in energy content units and volume or mass units."
+      },
+      {
+        "chunk_id": "energy_006_p16_00000",
+        "quote": "Data collected under the National Greenhouse and Energy Reporting Scheme (NGERS) have been the main energy consumption data source for the AES since 2011. Under the National Greenhouse and Energy Reporting Act 2007, businesses that consume and/or produce above a minimum level of energy are subject to mandatory reporting requirements."
+      }
+    ],
+    "accepted": true,
+    "checks": [
+      {
+        "type": "exact",
+        "quote": "The Australian Energy Statistics (AES) is the authoritative and official source of annual energy statistics for Australia, covering all types of energy and all parts of the economy. It provides information on energy supply and use in Australia, to support decision making in government, industry and more broadly.",
+        "similarity": 1.0,
+        "chunk_id": "energy_006_p07_00000",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "The AES provides detailed statistics and balances of energy consumption, production and trade; by state and territory, fuel and industry; in energy content units and volume or mass units.",
+        "similarity": 0.5426829268292683,
+        "chunk_id": "energy_006_p03_00000",
+        "known_source": true
+      },
+      {
+        "type": "not found",
+        "quote": "Data collected under the National Greenhouse and Energy Reporting Scheme (NGERS) have been the main energy consumption data source for the AES since 2011. Under the National Greenhouse and Energy Reporting Act 2007, businesses that consume and/or produce above a minimum level of energy are subject to mandatory reporting requirements.",
+        "similarity": 0.6976744186046512,
+        "chunk_id": "energy_006_p16_00000",
+        "known_source": true
+      }
+    ],
+    "copy_ratio": 0.5192307692307693,
+    "consistent": true,
+    "label": "From the documents",
+    "retrieved": [
+      "energy_006_p07_00000",
+      "energy_006_p03_00000",
+      "energy_006_p16_00000",
+      "energy_006_p09_00000",
+      "energy_006_p30_00000"
+    ],
+    "query": "What does the Australian Energy Statistics dataset measure?",
+    "seconds": 68.8441719669936,
+    "wall_seconds": 68.84074586100178,
+    "replayed": false
+  }
+}
