@@ -5,7 +5,7 @@
   "selection_rule": "highest MRR, then hit@5, hit@3 and hit@1; ties prefer large chunks, dense then BM25 then hybrid, then filtered",
   "rewrite": true,
   "corpus_hash": "47e0e234801cef0c533d08339d12f4818202623023327b8bb45e56a6482e1f5f",
-  "gold_hash": "d372f543e2353d86fe488df408451e6c9129eb11f434e7f0bff3a2b4499fed92",
+  "gold_hash": "ccee87eabd9381c06e5f492fff35a63a17965d70083b64c5bc30a296fa2fedbc",
   "metadata_prompt_hash": "1f9e430abcf79358d3550dd915b514619030a32bc9d3470d8b1a4b0816a7f0db",
   "embed_model": "nomic-embed-text",
   "chat_model": "qwen2.5:3b"
