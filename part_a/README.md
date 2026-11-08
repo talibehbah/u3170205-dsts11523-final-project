@@ -2,9 +2,45 @@
 
 Student ID: **3170205**
 
-I analysed 3,000 historical Sydney restaurant listings and used the 2,053 rated listings to build regression and classification models.
+Part A analyses 3,000 historical Sydney restaurant listings and uses the 2,053 rated listings to build regression and classification models.
 
-## Run with Docker Compose
+## Quick start
+
+From the repository root, run the complete Docker demonstration:
+
+```bash
+cd part_a
+docker build --tag 3170205-part-a:v1.0 .
+python reset_docker_run.py
+docker compose run pipeline
+docker compose run predict
+```
+
+The first service allocates the data, runs the full workflow and saves results under `docker_run/`. The second service loads the saved model without training and saves predictions under `docker_run/predictions/`. The stopped containers remain available for inspection. The detailed local, notebook, prediction-check and direct-Docker instructions follow below.
+
+## Project files
+
+```text
+part_a/
+├── data/raw/                 supplied CSV and GeoJSON
+├── data/allocated/           student allocation and manifest
+├── notebooks/                step-by-step analysis notebook
+├── src/                      shared workflow, pipeline and prediction code
+├── outputs/                  saved tables, figures and HTML plots
+├── models/                   fitted pipeline and metadata
+├── examples/                 prediction inputs, references and outputs
+├── Dockerfile                Part A runtime image
+├── compose.yaml              pipeline and prediction services
+└── reset_docker_run.py       demonstration reset script
+```
+
+The raw CSV, GeoJSON and `src/allocate_data.py` remain unchanged. The allocation uses student ID `3170205`, 3,000 rows and the model seed recorded in `data/allocated/allocation_manifest.json`.
+
+The notebook covers A1–A9: audit and EDA; six questions and plots; coordinate screening and suburb mapping; interactive Plotly charts; the shared stratified split and leakage-safe preprocessing; baseline, linear, gradient-descent and nonlinear regression; classification; PCA; feature importance; and SHAP. The saved outputs include the audit, split IDs, model tables, residuals, confusion matrices, PCA plots, importance tables and SHAP plots.
+
+The regression target is the historical restaurant rating. The classification target is 1 for a rating of 3.5 or higher and 0 otherwise. `record_id`, `title` and rating-derived values are not predictors. Missing target values are excluded rather than imputed, and the same seeded stratified 80/20 split is used for both models.
+
+## Docker Compose details
 
 Start Docker and open a terminal in the repository root. Python is also needed to run the reset script.
 
@@ -15,6 +51,8 @@ cd part_a
 Run all commands below from `part_a/`.
 
 The Part A `.env` file sets `COMPOSE_IGNORE_ORPHANS=1` so Compose does not show an orphan-container warning when the stopped pipeline container remains for inspection. It contains no secrets, credentials or API codes.
+
+Docker Compose is used because it keeps the full pipeline and prediction-only demonstration on the same tested image, with the required read-only inputs and writable output folders already defined. It also gives the lecturer two short, repeatable commands and leaves the completed containers available for inspection. The `.env` file only controls this Compose warning setting; it contains no passwords, tokens or private configuration.
 
 ### 1. Build the image
 
@@ -64,7 +102,7 @@ Results are saved under `docker_run/`: cleaned data, figures, HTML plots and tab
 docker compose run predict
 ```
 
-For prediction, I use the saved gradient-boosting regression pipeline in `models/`. This command reads `examples/normal_input.csv` and predicts with that model, without training again. It can run without running the pipeline command first.
+Prediction uses the saved gradient-boosting regression pipeline in `models/`. This command reads `examples/normal_input.csv` and predicts with that model, without training again. It can run without running the pipeline command first.
 
 The console shows the restaurant inputs, actual ratings, predictions and errors:
 
@@ -105,9 +143,20 @@ docker compose run predict /app/src/predict.py --input /input/examples/missing_c
 
 The script stops with exit status **1** and an error naming the missing `cost` column. No prediction file is created.
 
+The same checks can be run locally from `part_a/` after the model and examples exist:
+
+```bash
+python reset_docker_run.py
+python src/predict.py --input examples/missing_cost_input.csv --model models/gradient_boosting_regression_pipeline.joblib --output docker_run/predictions/local_missing_cost_predictions.csv
+python src/predict.py --input examples/unseen_subzone_input.csv --model models/gradient_boosting_regression_pipeline.joblib --output docker_run/predictions/local_unseen_subzone_predictions.csv
+python src/predict.py --input examples/missing_cost_column_input.csv --model models/gradient_boosting_regression_pipeline.joblib --output docker_run/predictions/local_missing_cost_column_predictions.csv
+```
+
+The first two commands produce predictions. The third exits with status **1** and names the missing `cost` column.
+
 ## Run locally and compare predictions
 
-For a local run, use Python 3.14.7 and install the packages:
+Run the following commands from `part_a/`. Use Python 3.14.7 and install the packages:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -135,6 +184,12 @@ The local and Docker predictions matched exactly: the maximum absolute differenc
 ## Notebook analysis
 
 All analysis is in the [restaurant analysis notebook](notebooks/part_a_restaurant_analysis.ipynb), covering the data audit, EDA, maps, modelling, PCA, feature importance and SHAP. It can be opened and run in VS Code or JupyterLab using the packages in `requirements-notebook.txt`. The Docker pipeline runs independently of the notebook.
+
+From `part_a/`, open it in JupyterLab with:
+
+```bash
+jupyter lab notebooks/part_a_restaurant_analysis.ipynb
+```
 
 ## Direct Docker commands
 

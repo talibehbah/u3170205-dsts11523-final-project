@@ -2,7 +2,42 @@
 
 **Student ID: 3170205**
 
-This assistant helps renters, homeowners and students find household-energy information in six Australian and ACT Government publications. Answers are checked against quoted source passages. The corpus has 55 PDF pages and 133,489 cleaned characters.
+This assistant helps renters, homeowners and students find household-energy information in six Australian and ACT Government publications. Answers are checked against quoted source passages. The corpus has 55 PDF pages and 133,488 cleaned characters.
+
+## Quick start
+
+For the complete local workflow, use Python 3.11 from the repository root:
+
+```bash
+cd part_b
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python src/run_pipeline.py --prepare-only
+```
+
+Start Ollama in a separate terminal, then return to `part_b/`:
+
+```bash
+ollama serve
+```
+
+```bash
+ollama pull qwen2.5:3b
+ollama pull nomic-embed-text
+python src/run_pipeline.py --live
+USE_RECORDED=0 streamlit run app.py
+```
+
+For the prepared Docker app instead:
+
+```bash
+cd part_b
+docker build --tag 3170205-part-b:v1.0 .
+docker compose up
+```
+
+Open http://localhost:8501. Docker Compose uses replay mode by default; set `USE_RECORDED=0` for live Ollama responses. The detailed setup, staged pipeline, notebook, evaluation and Docker instructions follow below.
 
 Typical questions include:
 
@@ -14,11 +49,12 @@ Typical questions include:
 
 RAG makes the source visible and lets the app say when the documents do not answer a question. The guides include historical advice; they cannot establish current tariffs, future rebates or a personal energy bill.
 
-## Local setup
+## Local setup details
 
-Run these commands from `part_b/`. Use Python 3.11 and a virtual environment. On Windows, use `py -3.11` if that is how Python 3.11 is installed.
+Run these commands from the repository root. The first command changes into `part_b/`; the remaining local commands run there. Use Python 3.11 and a virtual environment. On Windows, use `py -3.11` if that is how Python 3.11 is installed.
 
 ```bash
+cd part_b
 python -m venv .venv
 ```
 
@@ -43,6 +79,12 @@ python -m pip install -r requirements.txt
 Install and start Ollama on the computer, then download the local models:
 
 ```bash
+ollama serve
+```
+
+Leave that server running, open a second terminal in `part_b/`, activate the virtual environment and download the local models:
+
+```bash
 ollama pull qwen2.5:3b
 ollama pull nomic-embed-text
 ```
@@ -62,7 +104,7 @@ This checks PDF hashes and page counts, validates each page, cleans whitespace, 
 | Documents | 6 |
 | PDF pages | 55 |
 | Characters before cleaning | 136,058 |
-| Characters after cleaning | 133,489 |
+| Characters after cleaning | 133,488 |
 | 800-character chunks / 150 overlap | 224 |
 | 400-character chunks / 80 overlap | 448 |
 | Answerable / unanswerable questions | 24 / 6 |
@@ -79,6 +121,8 @@ With Ollama running:
 ```bash
 python src/run_pipeline.py --live
 ```
+
+The `--live` command is the complete model workflow. It requires the Ollama server and both local models to be available before it starts. The preparation-only command does not require Ollama.
 
 The metadata stage compares V1, V2 and V3 on the same 15 reviewed development sections. The final isolated comparison selects V3 by macro-F1, then all-check rate and prompt cost. The production prompt and provenance are saved as `outputs/frozen_prompt.json` and `outputs/metadata_final_provenance.json`, with the same prompt hash as `src/metadata.py`. The original experiment files remain unchanged in the support archive for comparison. A later full run uses the shared prompt in `src/metadata.py` for corpus extraction, indexing and evaluation.
 
@@ -108,7 +152,7 @@ This reuses the existing index and does not extract metadata, build embeddings o
 
 Results are saved under `outputs/`; the Chroma database is in `index/`; genuine Ollama replies are in `replay/`. An interrupted run can resume using identical recorded requests. No tutorial embeddings or replies are reused for the energy corpus.
 
-The full run exports five actual answers to `outputs/tables/five_answer_reviews.csv`. Review their correctness and evidence and complete the reviewer and notes columns when the live run has produced them. Quote matching alone cannot make that judgement. The five unused metadata checks in the diagnostic folder are separate checks, not gold labels.
+The saved `outputs/tables/five_answer_reviews.csv` records five manual answer reviews with reviewer ID, correctness and notes. Quote matching alone cannot make that judgement. The five unused metadata checks in the diagnostic folder are separate checks, not gold labels.
 
 ## Open the app
 
@@ -134,6 +178,8 @@ The sidebar switches between live and replay modes. Replay uses exact recorded r
 Before the full live run, the app provides a source-text preview and explains how to create the model index. That preview is not presented as an evaluated RAG answer.
 
 ## Run with Docker
+
+Run the Docker commands from `part_b/`.
 
 The image packages the prepared Chroma index, source text and genuine replay files already in this repository. Its build check verifies those runtime assets; it does not claim that a new full pipeline run has completed.
 
@@ -181,13 +227,19 @@ These are the measured BM25 results from preparation, using 24 answerable questi
 
 The larger chunks retrieve the reference evidence more often in this baseline. The filter uses the question text, not the gold source. Filtering can still exclude useful cross-jurisdiction advice. Repeated advice in several guides can also answer a question while failing its specific reference-source check.
 
-The original run creates `metadata_summary.csv`, `retrieval_summary.csv`, `improvement_summary.csv` and `answer_checks.csv` under `outputs/tables/`, plus `answer_summary.json`. The final metadata comparison is kept separately in `metadata_final_summary.csv` and its per-class tables. The saved retrieval selection compares all 12 configurations by MRR, then hit@5, hit@3 and hit@1, with deterministic tie-breaks. It selects large chunks, dense retrieval and the jurisdiction filter. Three incomplete gold quotations were corrected and the recalculated tables are saved as `retrieval_corrected_summary.csv` and `improvement_corrected_summary.csv`; the original results remain unchanged. Corrected MRR is 0.6563 without expansion and 0.6597 with expansion, so expansion remains enabled. Docker execution has not been rerun. The five-answer review export remains separate from the question-reference review.
+The original run creates `metadata_summary.csv`, `retrieval_summary.csv`, `improvement_summary.csv` and `answer_checks.csv` under `outputs/tables/`, plus `answer_summary.json`. The final metadata comparison is kept separately in `metadata_final_summary.csv` and its per-class tables. The saved retrieval selection compares all 12 configurations by MRR, then hit@5, hit@3 and hit@1, with deterministic tie-breaks. It selects large chunks, dense retrieval and the jurisdiction filter. Three incomplete gold quotations were corrected and the recalculated tables are saved as `retrieval_corrected_summary.csv` and `improvement_corrected_summary.csv`; the original results remain unchanged. Corrected MRR is 0.6563 without expansion and 0.6597 with expansion, so expansion remains enabled. The saved requirement check records Docker as configured, while a fresh full-pipeline Docker run is not claimed by the repository outputs. The five-answer review export remains separate from the question-reference review.
 
 The latest answer-only run records 41.67% accepted-and-gold-cited answers among the 24 answerable questions and 83.33% insufficient-evidence responses among the six unanswerable questions. Every supplied citation must validate against its retrieved chunk; an unsupported extra citation now fails acceptance instead of being ignored. The earlier answer results are preserved in the support archive. The five-answer review export remains available for the recorded manual decisions.
 
 ## Notebook and checks
 
-The [Part B notebook](notebooks/part_b_energy_analysis.ipynb) contains the B1–B10 explanation, tables, plots and analysis. It uses the same source functions as the app and runner. Open it in VS Code or JupyterLab. Setting `RUN_LIVE=1` enables the full model experiment when running it locally; I did not enable it during this wording update.
+The [Part B notebook](notebooks/part_b_energy_analysis.ipynb) contains the B1–B10 explanation, tables, plots and analysis. It uses the same source functions as the app and runner. Open it in VS Code or JupyterLab. Setting `RUN_LIVE=1` enables the full model experiment when running it locally.
+
+From `part_b/`, open it in JupyterLab with:
+
+```bash
+jupyter lab notebooks/part_b_energy_analysis.ipynb
+```
 
 Install the additional notebook and test packages, then run the checks:
 

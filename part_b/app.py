@@ -28,20 +28,36 @@ with st.sidebar:  # Keep this operation within its context.
             st.session_state.demo_step = step + 1  # Advance after the button is pressed.
         else:  # Handle the alternative case.
             st.info('No further recorded demo messages. Clear the conversation to restart.')  # Do not invent extra demo output.
-    st.subheader('Live demonstration')  # Keep the required live test sequence visible.
-    st.caption('Run these four questions in order: greeting, answerable, follow-up, then not in the documents.')  # Explain the demonstration order.
-    live_demo_questions = [
-        'Hello!',
-        'What proportion of an average household energy bill can hot water represent?',
-        'How can households reduce hot-water energy use when washing clothes?',
-        'What is my exact electricity bill for next month?',
-    ]  # Provide the required live demonstration cases in order.
-    for number, example in enumerate(live_demo_questions, start=1):  # Create the ordered live-test buttons.
-        if st.button(f'{number}. {example}', key=f'live_demo_{number}'):  # Send each test question through the normal app path.
-            st.session_state.pending = example  # Use the selected question on the next app run.
-    act_question = 'According to the ACT guide, how does a reverse-cycle heating system heat a home?'  # Keep one useful ACT follow-up example below the required sequence.
-    if st.button(act_question, key='act_example'):  # Send the ACT example through the normal app path.
-        st.session_state.pending = act_question  # Use the ACT question on the next app run.
+    if recorded:  # Show only exact questions with saved replay recordings in replay mode.
+        st.subheader('Replay demonstration')  # Label the saved replay examples.
+        st.caption('Run these five saved questions in replay mode. Start a new conversation before testing them.')  # Explain the replay sequence and history requirement.
+        replay_questions = [
+            'What proportion of an average household energy bill can hot water represent?',
+            'What share of household energy use can appliances account for?',
+            'What does the Australian Energy Statistics dataset measure?',
+            'What fridge temperature range is recommended?',
+            'Which organisation publishes the Australian Energy Statistics guide?',
+        ]  # Keep the five verified replay questions separate from live examples.
+        for number, example in enumerate(replay_questions, start=1):  # Create the replay-only buttons.
+            if st.button(f'{number}. {example}', key=f'replay_question_{number}'):  # Send the saved question through replay mode.
+                st.session_state.messages = []  # Replay recordings start with an empty history.
+                st.session_state.demo_step = 0  # Reset any previous recorded conversation state.
+                st.session_state.pending = example  # Use the selected replay question.
+    else:  # Keep the original live demonstration sequence when replay is off.
+        st.subheader('Live demonstration')  # Keep the required live test sequence visible.
+        st.caption('Run these four questions in order: greeting, answerable, follow-up, then not in the documents.')  # Explain the demonstration order.
+        live_demo_questions = [
+            'Hello!',
+            'What proportion of an average household energy bill can hot water represent?',
+            'How can I reduce that?',
+            'What is my exact electricity bill for next month?',
+        ]  # Provide the required live demonstration cases in order.
+        for number, example in enumerate(live_demo_questions, start=1):  # Create the ordered live-test buttons.
+            if st.button(f'{number}. {example}', key=f'live_demo_{number}'):  # Send each test question through the normal app path.
+                st.session_state.pending = example  # Use the selected question on the next app run.
+        act_question = 'According to the ACT guide, how does a reverse-cycle heating system heat a home?'  # Keep the ACT live example below the required sequence.
+        if st.button(act_question, key='act_example'):  # Send the ACT example through the normal app path.
+            st.session_state.pending = act_question  # Use the ACT question on the next app run.
     st.subheader('Sources')  # Label the publisher links clearly.
     st.markdown('[Energy.gov.au](https://www.energy.gov.au/) · [ACT Climate Choices](https://www.climatechoices.act.gov.au/)')  # Link to the two source publishers.
     st.caption('The guides include historical advice and are not a current tariff or rebate comparison.')  # Keep time-sensitive claims in scope.
