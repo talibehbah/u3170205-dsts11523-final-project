@@ -10,6 +10,7 @@ from pathlib import Path
 
 DIRECTORIES = ("allocation", "outputs", "models", "examples", "predictions")
 DIRECT_CONTAINER_NAMES = {"3170205-part-a-pipeline", "3170205-part-a-predict"}
+LOCAL_GENERATED_FILES = ("examples/local_predictions.csv",)
 
 
 def is_link(path: Path) -> bool:
@@ -99,6 +100,12 @@ def reset_docker_run() -> tuple[Path, int]:
         run_directory.mkdir()
 
     removed_containers = remove_docker_containers()
+    for relative_path in LOCAL_GENERATED_FILES:
+        generated_file = script_directory / relative_path
+        if os.path.lexists(generated_file):
+            if is_link(generated_file) or not generated_file.is_file():
+                raise RuntimeError(f"Refusing to remove unexpected path: {generated_file}")
+            generated_file.unlink()
     for name in DIRECTORIES:
         target = run_directory / name
         if os.path.lexists(target) and is_link(target):
