@@ -28,17 +28,22 @@ with st.sidebar:  # Keep this operation within its context.
             st.session_state.demo_step = step + 1  # Advance after the button is pressed.
         else:  # Handle the alternative case.
             st.info('No further recorded demo messages. Clear the conversation to restart.')  # Do not invent extra demo output.
-    st.markdown('[Energy.gov.au](https://www.energy.gov.au/) · [ACT Climate Choices](https://www.climatechoices.act.gov.au/)')  # Link to the two source publishers.
-    examples = [
+    st.subheader('Live demonstration')  # Keep the required live test sequence visible.
+    st.caption('Run these four questions in order: greeting, answerable, follow-up, then not in the documents.')  # Explain the demonstration order.
+    live_demo_questions = [
+        'Hello!',
         'What proportion of an average household energy bill can hot water represent?',
+        'How can households reduce hot-water energy use when washing clothes?',
         'What is my exact electricity bill for next month?',
-        'According to the ACT guide, how does a reverse-cycle heating system heat a home?',
-        'What share of household energy use can appliances account for?',
-        'Which household products can use standby power?',
-    ]  # Offer three additional source-supported questions, including an ACT example.
-    for number, example in enumerate(examples):  # Create one button for each example.
-        if st.button(example, key=f'example_{number}'):  # Send the selected example as a question.
-            st.session_state.pending = example  # Send button questions through the same app engine.
+    ]  # Provide the required live demonstration cases in order.
+    for number, example in enumerate(live_demo_questions, start=1):  # Create the ordered live-test buttons.
+        if st.button(f'{number}. {example}', key=f'live_demo_{number}'):  # Send each test question through the normal app path.
+            st.session_state.pending = example  # Use the selected question on the next app run.
+    act_question = 'According to the ACT guide, how does a reverse-cycle heating system heat a home?'  # Keep one useful ACT follow-up example below the required sequence.
+    if st.button(act_question, key='act_example'):  # Send the ACT example through the normal app path.
+        st.session_state.pending = act_question  # Use the ACT question on the next app run.
+    st.subheader('Sources')  # Label the publisher links clearly.
+    st.markdown('[Energy.gov.au](https://www.energy.gov.au/) · [ACT Climate Choices](https://www.climatechoices.act.gov.au/)')  # Link to the two source publishers.
     st.caption('The guides include historical advice and are not a current tariff or rebate comparison.')  # Keep time-sensitive claims in scope.
 @st.cache_resource  # Apply the decorator to the function below.
 def load_assistant(recorded):  # Load assistant.
